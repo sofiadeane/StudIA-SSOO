@@ -42,6 +42,9 @@ jobs:
       - name: Ingestion unit tests
         run: npm run test:ingest
 
+      - name: Transcript catalog unit tests
+        run: npm run test:catalog
+
       - name: Production build
         run: npm run build
 

@@ -32,6 +32,7 @@ REPORT = ROOT / "audits/source-extraction-report.md"
 SCHEMA_VERSION = "source-manifest-v1"
 EXTRACTOR_VERSION = "source-ingestion-v2"
 EXCLUDED_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
+EXCLUDED_DIRS = {"notebooklm"}
 SUPPORTED = {".pdf", ".pptx", ".docx", ".vtt", ".srt"}
 
 
@@ -62,7 +63,7 @@ def source_id(relative_path: str, provenance: str) -> str:
 
 
 def is_excluded(path: Path) -> bool:
-    return any(part in EXCLUDED_NAMES or part.startswith("._") for part in path.parts)
+    return any(part in EXCLUDED_NAMES or part in EXCLUDED_DIRS or part.startswith("._") for part in path.parts)
 
 
 def discover() -> list[tuple[Path, RootSpec]]:
@@ -290,7 +291,7 @@ def write_outputs(manifest: dict[str, Any], records: list[dict[str, Any]]) -> No
     fields = ["source_id", "relative_path", "original_filename", "format", "size_bytes", "sha256", "provenance", "extraction_status", "change_status", "error_count", "visual_review_count"]
     rows = [{**{key: record[key] for key in fields[:9]}, "error_count": len(record["errors"]), "visual_review_count": len(record["visual_review"])} for record in records]
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", newline="", delete=False, dir=INVENTORY.parent) as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
         temporary = stream.name

@@ -66,6 +66,8 @@ Fusionar videos, corregir términos técnicos, resumir todo en una transcripció
 - `reports/transcript-comparison-by-topic.md`
 - `audits/transcript-conversion-report.md`
 
+Los 32 bundles Markdown existentes bajo `sources/shared/transcripciones/notebooklm/` son la representación NotebookLM ya preparada y validada. No se crearán 188 copias individuales redundantes; los índices apuntarán a esos bundles.
+
 ## Criterios de aceptación
 
 - Given 188 pares idénticos, When se verifica el corpus, Then se registran 188 pares válidos y 188 IDs únicos.

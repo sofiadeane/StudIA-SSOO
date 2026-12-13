@@ -1,0 +1,669 @@
+{
+  "schema_version": 1,
+  "classification_status": "preliminary_title_candidate",
+  "topics": [
+    {
+      "topic_candidate": "1c2023",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "3AcyLlIHGNQ"
+      ]
+    },
+    {
+      "topic_candidate": "1era",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "96fc8sB6hjk",
+        "SxHBRZh3MPA"
+      ]
+    },
+    {
+      "topic_candidate": "arquitectura",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Ii21d202G0U",
+        "fdWKpL721sk",
+        "LnMaG1YKXm0",
+        "HqFfb2H80_o",
+        "JoDsp702Cyg"
+      ]
+    },
+    {
+      "topic_candidate": "arquitecturas",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "b60eLXf6Mpw",
+        "Sl1_oIqrd6M"
+      ]
+    },
+    {
+      "topic_candidate": "breve",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "3ReAv3zKv7s",
+        "tYMHiStls5o"
+      ]
+    },
+    {
+      "topic_candidate": "básica",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "tdmVFWWOLqU",
+        "v9ObN0_eATI",
+        "ie3MR18Vqhk"
+      ]
+    },
+    {
+      "topic_candidate": "computadoras",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Ii21d202G0U"
+      ]
+    },
+    {
+      "topic_candidate": "conceptos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "sGY9ywIJf0k"
+      ]
+    },
+    {
+      "topic_candidate": "concurrencia",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "QrRLuqh-VnE",
+        "ue86t2QhuPA",
+        "y44C7kjJLv0",
+        "VhYdz3kywnc",
+        "dSdDYhMp2YI",
+        "SFIZSngJjFE",
+        "xwZcWcDuDuc",
+        "JxDKC9NGsIo",
+        "EOPSoI2dU8s",
+        "MV_JQyfJ--o",
+        "SSi_x4ke-i0",
+        "6Fe5qszUMI8",
+        "VHwbzwmSDCU",
+        "QlmxLmbn4Dg"
+      ]
+    },
+    {
+      "topic_candidate": "consejos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uHBHoimpiWk"
+      ]
+    },
+    {
+      "topic_candidate": "consulta",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "qGh2twzkqTE",
+        "-aRKhRFDgTQ",
+        "NeRuj9vhzqs",
+        "GyVXhSFYtlU",
+        "CDfk40yh8tw",
+        "i0Y5weUKznw",
+        "gS2mx_53wrc"
+      ]
+    },
+    {
+      "topic_candidate": "cursos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "skfdb-k2BZg"
+      ]
+    },
+    {
+      "topic_candidate": "deadlock",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "fA5hQwXLiQE",
+        "o3CNjBgefrc",
+        "xlzxhi-2r9A",
+        "N4QFKdjRKkk",
+        "kmwsLJWDzcQ",
+        "dZzqyfmiyOM",
+        "EsYfHuYGHjo",
+        "6Fe5qszUMI8",
+        "VHwbzwmSDCU",
+        "jGc3Lg2seis",
+        "2r1wgt_GyxU",
+        "CFeuQm91Gho",
+        "CezUH8tH9dg",
+        "H7WuCKoUPvw",
+        "SzLDl-bTcFo",
+        "hafMttF0650",
+        "14lry8hCRVQ",
+        "Vn31xbbmE4o",
+        "Lb6SBLTwh0s",
+        "_cZCKUnRwKE"
+      ]
+    },
+    {
+      "topic_candidate": "ejercicio",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "YEOUaZJESt4",
+        "QlmxLmbn4Dg"
+      ]
+    },
+    {
+      "topic_candidate": "file",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "SxHBRZh3MPA"
+      ]
+    },
+    {
+      "topic_candidate": "filesystem",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uMpdf6yKhQg",
+        "Vij-GvwJutA",
+        "ZrzVGbnxyd4",
+        "wp-vhZC9p3c",
+        "kEst0hJaZlM",
+        "o40tDjSm_OU",
+        "7B_bX5LIq2s",
+        "83w7LFh2ilk",
+        "aKtGID2t7OM",
+        "ZR809wLmXDQ",
+        "Ms6pzuwFqvk",
+        "qjA0FAJXkSg",
+        "PNej6KoN2U0",
+        "gGltV0OhpyE",
+        "fwSsNsINLmU",
+        "btat_AKxElc",
+        "gxJY0TtAufw",
+        "krVgcksPCsM",
+        "4Nht2nMiaHI",
+        "uc2yWyxIRfw",
+        "jR4PcYWSy_Y",
+        "-mW463_YCNo",
+        "1twtNJpnX44",
+        "FtmOI96wPs8",
+        "9kAuaPow_LY",
+        "HZToO1F865w"
+      ]
+    },
+    {
+      "topic_candidate": "fisica",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "gfZ7L56aW6I",
+        "ACjVM3iZ88Y",
+        "dQP8QdZWzlo",
+        "QPGcfhPOdiE"
+      ]
+    },
+    {
+      "topic_candidate": "flesystem",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "hFiS7l7bhNw",
+        "Vcbo1XygNs4"
+      ]
+    },
+    {
+      "topic_candidate": "física",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "EUEE3r4T4p4",
+        "Sp2vYBI5668"
+      ]
+    },
+    {
+      "topic_candidate": "hilos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "nYomQBKYYhI",
+        "5b09raDZDJ8",
+        "fdWKpL721sk",
+        "LnMaG1YKXm0",
+        "b6JUs4-wUK0",
+        "pci85gNOM24",
+        "wLyyjrCXJ7A",
+        "p6xtVpGlktg",
+        "2-T_fBwq_3w",
+        "yrAXK1Q9cUE",
+        "nOHYKmPnCcY",
+        "FjrDG-uG8co",
+        "HqFfb2H80_o",
+        "JoDsp702Cyg",
+        "Sl1_oIqrd6M",
+        "_32ygFJ23ZM",
+        "sqRCcuaD1kM",
+        "PkA6ImCcs3Q",
+        "1eAMiRUOk4o",
+        "oJ-JtVNHSL4",
+        "YXw2lgxFMAs"
+      ]
+    },
+    {
+      "topic_candidate": "intro",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "c-VeQK0xj_M",
+        "XbDK7dpOR8M",
+        "zPnXBbmPzY8",
+        "E95lEhXoQLI",
+        "K7MlJ5GkY1s",
+        "eFqvxXOtbIk",
+        "AMHmKqSCowk",
+        "b1LHsAYZWAE"
+      ]
+    },
+    {
+      "topic_candidate": "introducción",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Jk8WPz7YYCE",
+        "R2CaDVi8Gts",
+        "U8lP3gdEWa8",
+        "X1y6ULoIJYU",
+        "UYZlJTH1E4o"
+      ]
+    },
+    {
+      "topic_candidate": "jueves",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "SSi_x4ke-i0",
+        "jGc3Lg2seis",
+        "2r1wgt_GyxU",
+        "CFeuQm91Gho",
+        "CezUH8tH9dg",
+        "uc2yWyxIRfw",
+        "jR4PcYWSy_Y",
+        "1twtNJpnX44",
+        "HqFfb2H80_o",
+        "_32ygFJ23ZM",
+        "LsXQXfYPngA",
+        "Ar_-n8oTyiQ",
+        "tvqsVtpblKw",
+        "OOlMirpEvEc",
+        "6ekhmVgRvI4",
+        "Fy1DyGRtMJQ",
+        "3ReAv3zKv7s",
+        "1eAMiRUOk4o",
+        "skfdb-k2BZg",
+        "1StgZmnVvEc",
+        "YXw2lgxFMAs",
+        "PLCbd2B7vdM"
+      ]
+    },
+    {
+      "topic_candidate": "k3052",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "tdmVFWWOLqU",
+        "v9ObN0_eATI",
+        "ie3MR18Vqhk",
+        "Skfq0-NWfAE",
+        "kRqmoszcFqk"
+      ]
+    },
+    {
+      "topic_candidate": "k3572",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "hFiS7l7bhNw",
+        "Vcbo1XygNs4"
+      ]
+    },
+    {
+      "topic_candidate": "kerneles",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "nYomQBKYYhI"
+      ]
+    },
+    {
+      "topic_candidate": "kernels",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "b60eLXf6Mpw",
+        "fdWKpL721sk",
+        "LnMaG1YKXm0",
+        "yrAXK1Q9cUE",
+        "HqFfb2H80_o",
+        "JoDsp702Cyg",
+        "Sl1_oIqrd6M",
+        "_32ygFJ23ZM",
+        "1eAMiRUOk4o",
+        "oJ-JtVNHSL4",
+        "YXw2lgxFMAs"
+      ]
+    },
+    {
+      "topic_candidate": "martes",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "nYomQBKYYhI",
+        "H7WuCKoUPvw",
+        "SzLDl-bTcFo",
+        "hafMttF0650",
+        "4Nht2nMiaHI",
+        "-mW463_YCNo",
+        "nOHYKmPnCcY",
+        "JoDsp702Cyg",
+        "sqRCcuaD1kM",
+        "azkHr9yWgJA",
+        "Cs0no2N1lCY",
+        "hRg-xF8k0Wc",
+        "p05Syklmz8U",
+        "PkA6ImCcs3Q",
+        "tYMHiStls5o",
+        "oJ-JtVNHSL4",
+        "skfdb-k2BZg",
+        "OZu3mYhFW1c",
+        "HZToO1F865w",
+        "vGDBzO1LyYA",
+        "QPGcfhPOdiE",
+        "mP6ZFlTmPN4"
+      ]
+    },
+    {
+      "topic_candidate": "materia",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Jk8WPz7YYCE",
+        "R2CaDVi8Gts",
+        "U8lP3gdEWa8",
+        "X1y6ULoIJYU",
+        "UYZlJTH1E4o"
+      ]
+    },
+    {
+      "topic_candidate": "memoria",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "8MtvrP0nH8I",
+        "iiEyJ3Z4YSk",
+        "zGBftl4UxDw",
+        "7pO34vzSdU8",
+        "4eH-eQxyejA",
+        "r3IYh1wJahs",
+        "rpAGAq8cw4g",
+        "gfZ7L56aW6I",
+        "Pdos6sZ30DU",
+        "ebt1z5yA4rk",
+        "cwYQMbEtDeE",
+        "JQvvizgRDs0",
+        "OIECdz6ANfE",
+        "EUEE3r4T4p4",
+        "Sp2vYBI5668",
+        "0HAV_zLAzM4",
+        "HvaHWIudgps",
+        "6jpLTD2-_no",
+        "8VrS-URvBP8",
+        "azkHr9yWgJA",
+        "ACjVM3iZ88Y",
+        "LsXQXfYPngA",
+        "Cs0no2N1lCY",
+        "dQP8QdZWzlo",
+        "vGDBzO1LyYA",
+        "1StgZmnVvEc",
+        "QPGcfhPOdiE",
+        "mP6ZFlTmPN4",
+        "owutx0LRIe0",
+        "jW2RSHE-qS8"
+      ]
+    },
+    {
+      "topic_candidate": "microkernels",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "b6JUs4-wUK0",
+        "pci85gNOM24",
+        "wLyyjrCXJ7A",
+        "p6xtVpGlktg"
+      ]
+    },
+    {
+      "topic_candidate": "operativos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "c-VeQK0xj_M",
+        "XbDK7dpOR8M",
+        "zPnXBbmPzY8",
+        "E95lEhXoQLI",
+        "K7MlJ5GkY1s",
+        "eFqvxXOtbIk",
+        "AMHmKqSCowk",
+        "b1LHsAYZWAE",
+        "zAPskv-brcA"
+      ]
+    },
+    {
+      "topic_candidate": "organizar",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uHBHoimpiWk"
+      ]
+    },
+    {
+      "topic_candidate": "otros",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uHBHoimpiWk"
+      ]
+    },
+    {
+      "topic_candidate": "parcial",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "YEOUaZJESt4",
+        "qGh2twzkqTE",
+        "GyVXhSFYtlU",
+        "i0Y5weUKznw",
+        "KtY1OI4Jrvw",
+        "VF3Kqz1lKjA",
+        "v4MSSl6qFEQ"
+      ]
+    },
+    {
+      "topic_candidate": "planificacio",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "M-QV6IyXnww"
+      ]
+    },
+    {
+      "topic_candidate": "planificacion",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "M99_7csIq0I",
+        "NwaSSS-eF-U",
+        "wQTPd31WrM0",
+        "hRg-xF8k0Wc",
+        "dWb1JP_9D0o",
+        "Fy1DyGRtMJQ"
+      ]
+    },
+    {
+      "topic_candidate": "planificación",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "KG_tmmWesY4",
+        "OL7Sc5eBysQ",
+        "g9XbDQe4IQY",
+        "U-huaK6PI28",
+        "x-uqTevOP6A",
+        "PywyH6wVVug",
+        "p05Syklmz8U",
+        "Ar_-n8oTyiQ",
+        "tvqsVtpblKw",
+        "OOlMirpEvEc",
+        "PkA6ImCcs3Q",
+        "PLCbd2B7vdM",
+        "tdmVFWWOLqU",
+        "v9ObN0_eATI",
+        "ie3MR18Vqhk"
+      ]
+    },
+    {
+      "topic_candidate": "procesos",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "nECCu1Am9kY",
+        "96fc8sB6hjk",
+        "0WXVB4KYoWM",
+        "A9SxUuBUYUA",
+        "p5zCF7rI6As",
+        "XpuoDw9a1iY",
+        "Z2eQVyTEqJY",
+        "bitpZCpeo1s",
+        "std131t2jLs",
+        "vyBzibyYTvo",
+        "fTQRrK5HDrA",
+        "BhbloHNIRLc",
+        "T605piYjd-4",
+        "6ekhmVgRvI4",
+        "3AcyLlIHGNQ",
+        "Fy1DyGRtMJQ",
+        "skfdb-k2BZg"
+      ]
+    },
+    {
+      "topic_candidate": "proyecto",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uHBHoimpiWk"
+      ]
+    },
+    {
+      "topic_candidate": "práctica",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "kmSN-dPhBqQ",
+        "kfIphrBYIBg",
+        "SVxZ0e1pY3w",
+        "EsYfHuYGHjo",
+        "QlmxLmbn4Dg",
+        "OZu3mYhFW1c",
+        "Lb6SBLTwh0s",
+        "_cZCKUnRwKE",
+        "owutx0LRIe0",
+        "jW2RSHE-qS8",
+        "hFiS7l7bhNw",
+        "Vcbo1XygNs4",
+        "tdmVFWWOLqU",
+        "v9ObN0_eATI",
+        "ie3MR18Vqhk",
+        "Skfq0-NWfAE",
+        "kRqmoszcFqk",
+        "KtY1OI4Jrvw",
+        "VF3Kqz1lKjA"
+      ]
+    },
+    {
+      "topic_candidate": "real",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "r3IYh1wJahs",
+        "rpAGAq8cw4g",
+        "_32ygFJ23ZM",
+        "sqRCcuaD1kM",
+        "LsXQXfYPngA",
+        "3ReAv3zKv7s",
+        "tYMHiStls5o",
+        "mP6ZFlTmPN4"
+      ]
+    },
+    {
+      "topic_candidate": "repaso",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Ii21d202G0U",
+        "zAPskv-brcA",
+        "6Fe5qszUMI8",
+        "VHwbzwmSDCU",
+        "OZu3mYhFW1c"
+      ]
+    },
+    {
+      "topic_candidate": "resolución",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "YEOUaZJESt4",
+        "KtY1OI4Jrvw",
+        "VF3Kqz1lKjA",
+        "v4MSSl6qFEQ"
+      ]
+    },
+    {
+      "topic_candidate": "sincronización",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "Skfq0-NWfAE",
+        "kRqmoszcFqk"
+      ]
+    },
+    {
+      "topic_candidate": "sistemas",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "c-VeQK0xj_M",
+        "XbDK7dpOR8M",
+        "zPnXBbmPzY8",
+        "E95lEhXoQLI",
+        "K7MlJ5GkY1s",
+        "eFqvxXOtbIk",
+        "AMHmKqSCowk",
+        "b1LHsAYZWAE",
+        "zAPskv-brcA",
+        "3ReAv3zKv7s",
+        "tYMHiStls5o"
+      ]
+    },
+    {
+      "topic_candidate": "system",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "SxHBRZh3MPA"
+      ]
+    },
+    {
+      "topic_candidate": "teoria",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "SVxZ0e1pY3w"
+      ]
+    },
+    {
+      "topic_candidate": "tiempo",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "_32ygFJ23ZM",
+        "sqRCcuaD1kM",
+        "3ReAv3zKv7s",
+        "tYMHiStls5o"
+      ]
+    },
+    {
+      "topic_candidate": "tips",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "uHBHoimpiWk"
+      ]
+    },
+    {
+      "topic_candidate": "virtual",
+      "classification_status": "preliminary_title_candidate",
+      "videos": [
+        "7pO34vzSdU8",
+        "4eH-eQxyejA",
+        "Pdos6sZ30DU",
+        "ebt1z5yA4rk",
+        "cwYQMbEtDeE",
+        "0HAV_zLAzM4",
+        "HvaHWIudgps",
+        "6jpLTD2-_no",
+        "8VrS-URvBP8",
+        "Cs0no2N1lCY"
+      ]
+    }
+  ]
+}

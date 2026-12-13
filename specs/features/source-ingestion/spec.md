@@ -33,6 +33,8 @@ Construir un pipeline local, reproducible e idempotente que inventaríe fuentes 
 
 La primera ejecución de este prompt es solo diseño. No se crearán scripts, manifest ni derivados hasta aprobar explícitamente este paquete G1.
 
+`sources/shared/transcripciones/notebooklm/` es una zona de derivados preparada para NotebookLM; no forma parte del corpus original y queda excluida del descubrimiento G1.
+
 ## Invariantes de seguridad y trazabilidad
 
 - Ningún archivo original se modifica, mueve, renombra o elimina.

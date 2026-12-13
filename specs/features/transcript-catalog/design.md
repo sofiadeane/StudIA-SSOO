@@ -5,7 +5,7 @@
 
 ## Solución propuesta
 
-Pipeline separado de G1: validar pares → seleccionar canónico por video → parsear cues → generar Markdown y catálogo → construir índice de fragmentos → registrar comparaciones como análisis, no como fuente primaria.
+Pipeline separado de G1: validar pares → seleccionar canónico por video → parsear cues → validar los bundles Markdown ya preparados y su catálogo → construir índice de localizadores → registrar comparaciones como análisis, no como fuente primaria.
 
 ## Flujo de datos
 
@@ -26,7 +26,7 @@ flowchart LR
 
 Cada registro de `video-catalog.json` contendrá `video_id`, `title`, `original_subtitle_path`, `alias_subtitle_path`, `canonical_subtitle_path`, `sha256`, `language`, `turn`, `class_number`, `metadata_status`, `metadata_evidence`, `markdown_path` y `topic_status`.
 
-Cada fragmento tendrá `video_id`, `source_id`, `start`, `end`, `text`, `markdown_path`, `classification_status` (`preliminary`, `verified`, `pending_review`) y, si corresponde, tema y subtema.
+Cada fragmento tendrá `video_id`, `source_id`, `cue_index`, `start`, `end`, `bundle`, `classification_status` (`preliminary`, `verified`, `pending_review`) y, si corresponde, tema y subtema. El texto fiel no se duplica en el índice: se conserva en el bundle NotebookLM indicado por `bundle`.
 
 Los pares se relacionarán con `byte_identical_alias_of`; nunca se borrará el alias ni se tratarán videos con IDs distintos como duplicados.
 
@@ -39,7 +39,7 @@ El ID de YouTube se extrae solo del nombre si cumple el patrón explícito de 11
 | Ruta | Cambio tras aprobación | Motivo |
 |---|---|---|
 | `scripts/` | nuevo parser/catalogador | conversión reproducible |
-| `sources/shared/transcripciones/normalizadas/transcripts-md/` | nuevos derivados | Markdown por video |
+| `sources/shared/transcripciones/notebooklm/` | existente, reutilizado | 32 bundles Markdown compatibles con NotebookLM |
 | `knowledge-base/normalized/` | nuevos índices | catálogo e índices |
 | `reports/transcript-comparison-by-topic.md` | nuevo reporte | comparación auditable |
 | `audits/transcript-conversion-report.md` | nuevo reporte | pares, errores y conteos |
@@ -47,7 +47,7 @@ El ID de YouTube se extrae solo del nombre si cumple el patrón explícito de 11
 
 ## Idempotencia
 
-Las salidas usan `video_id` estable y escritura atómica. Se regeneran solo si cambia el hash del canónico o la versión del conversor; no se agregan duplicados en índices. El análisis comparativo se versiona como derivado y no reemplaza el texto fuente.
+Las salidas usan `video_id` estable y escritura determinista. Los bundles preparados no se regeneran ni eliminan; el validador/indexador puede ejecutarse repetidamente sin duplicar bundles ni índices. El análisis comparativo se versiona como derivado y no reemplaza el texto fuente.
 
 ## Estrategia de tests
 

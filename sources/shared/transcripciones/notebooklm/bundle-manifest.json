@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "limits": {
+    "max_words": 350000,
+    "max_bytes": 157286400
+  },
+  "bundle_count": 32,
+  "video_count": 188,
+  "bundles": [
+    {
+      "filename": "transcript-bundle-01.md",
+      "video_count": 6,
+      "word_count": 323079,
+      "byte_count": 2480613,
+      "youtube_ids": [
+        "nYomQBKYYhI",
+        "c-VeQK0xj_M",
+        "XbDK7dpOR8M",
+        "zPnXBbmPzY8",
+        "E95lEhXoQLI",
+        "K7MlJ5GkY1s"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-02.md",
+      "video_count": 6,
+      "word_count": 313333,
+      "byte_count": 2409054,
+      "youtube_ids": [
+        "eFqvxXOtbIk",
+        "AMHmKqSCowk",
+        "Jk8WPz7YYCE",
+        "R2CaDVi8Gts",
+        "U8lP3gdEWa8",
+        "X1y6ULoIJYU"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-03.md",
+      "video_count": 8,
+      "word_count": 337210,
+      "byte_count": 2573581,
+      "youtube_ids": [
+        "UYZlJTH1E4o",
+        "sGY9ywIJf0k",
+        "b1LHsAYZWAE",
+        "Ii21d202G0U",
+        "uMpdf6yKhQg",
+        "8MtvrP0nH8I",
+        "iiEyJ3Z4YSk",
+        "zGBftl4UxDw"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-04.md",
+      "video_count": 9,
+      "word_count": 338297,
+      "byte_count": 2552994,
+      "youtube_ids": [
+        "7pO34vzSdU8",
+        "Vij-GvwJutA",
+        "4eH-eQxyejA",
+        "ZrzVGbnxyd4",
+        "wp-vhZC9p3c",
+        "kEst0hJaZlM",
+        "o40tDjSm_OU",
+        "kmSN-dPhBqQ",
+        "kfIphrBYIBg"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-05.md",
+      "video_count": 5,
+      "word_count": 303748,
+      "byte_count": 2308020,
+      "youtube_ids": [
+        "SVxZ0e1pY3w",
+        "nECCu1Am9kY",
+        "zAPskv-brcA",
+        "96fc8sB6hjk",
+        "0WXVB4KYoWM"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-06.md",
+      "video_count": 6,
+      "word_count": 305566,
+      "byte_count": 2327848,
+      "youtube_ids": [
+        "A9SxUuBUYUA",
+        "p5zCF7rI6As",
+        "XpuoDw9a1iY",
+        "Z2eQVyTEqJY",
+        "bitpZCpeo1s",
+        "std131t2jLs"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-07.md",
+      "video_count": 6,
+      "word_count": 344053,
+      "byte_count": 2602370,
+      "youtube_ids": [
+        "vyBzibyYTvo",
+        "KG_tmmWesY4",
+        "fTQRrK5HDrA",
+        "M99_7csIq0I",
+        "NwaSSS-eF-U",
+        "wQTPd31WrM0"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-08.md",
+      "video_count": 8,
+      "word_count": 290419,
+      "byte_count": 2205740,
+      "youtube_ids": [
+        "M-QV6IyXnww",
+        "OL7Sc5eBysQ",
+        "g9XbDQe4IQY",
+        "U-huaK6PI28",
+        "BhbloHNIRLc",
+        "T605piYjd-4",
+        "b60eLXf6Mpw",
+        "5b09raDZDJ8"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-09.md",
+      "video_count": 6,
+      "word_count": 293043,
+      "byte_count": 2244144,
+      "youtube_ids": [
+        "fdWKpL721sk",
+        "LnMaG1YKXm0",
+        "b6JUs4-wUK0",
+        "pci85gNOM24",
+        "wLyyjrCXJ7A",
+        "p6xtVpGlktg"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-10.md",
+      "video_count": 7,
+      "word_count": 316409,
+      "byte_count": 2456283,
+      "youtube_ids": [
+        "x-uqTevOP6A",
+        "PywyH6wVVug",
+        "2-T_fBwq_3w",
+        "QrRLuqh-VnE",
+        "ue86t2QhuPA",
+        "y44C7kjJLv0",
+        "VhYdz3kywnc"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-11.md",
+      "video_count": 7,
+      "word_count": 336278,
+      "byte_count": 2557009,
+      "youtube_ids": [
+        "dSdDYhMp2YI",
+        "SFIZSngJjFE",
+        "xwZcWcDuDuc",
+        "fA5hQwXLiQE",
+        "r3IYh1wJahs",
+        "rpAGAq8cw4g",
+        "o3CNjBgefrc"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-12.md",
+      "video_count": 6,
+      "word_count": 307148,
+      "byte_count": 2334917,
+      "youtube_ids": [
+        "xlzxhi-2r9A",
+        "N4QFKdjRKkk",
+        "gfZ7L56aW6I",
+        "Pdos6sZ30DU",
+        "ebt1z5yA4rk",
+        "cwYQMbEtDeE"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-13.md",
+      "video_count": 5,
+      "word_count": 324607,
+      "byte_count": 2475500,
+      "youtube_ids": [
+        "yrAXK1Q9cUE",
+        "JxDKC9NGsIo",
+        "7B_bX5LIq2s",
+        "83w7LFh2ilk",
+        "aKtGID2t7OM"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-14.md",
+      "video_count": 9,
+      "word_count": 337864,
+      "byte_count": 2558318,
+      "youtube_ids": [
+        "ZR809wLmXDQ",
+        "Ms6pzuwFqvk",
+        "qjA0FAJXkSg",
+        "JQvvizgRDs0",
+        "OIECdz6ANfE",
+        "EUEE3r4T4p4",
+        "Sp2vYBI5668",
+        "0HAV_zLAzM4",
+        "HvaHWIudgps"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-15.md",
+      "video_count": 6,
+      "word_count": 345187,
+      "byte_count": 2613220,
+      "youtube_ids": [
+        "EOPSoI2dU8s",
+        "MV_JQyfJ--o",
+        "PNej6KoN2U0",
+        "gGltV0OhpyE",
+        "kmwsLJWDzcQ",
+        "fwSsNsINLmU"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-16.md",
+      "video_count": 10,
+      "word_count": 345167,
+      "byte_count": 2619113,
+      "youtube_ids": [
+        "btat_AKxElc",
+        "6jpLTD2-_no",
+        "8VrS-URvBP8",
+        "tv-obNlDocs",
+        "go8uFiUu0k4",
+        "gxJY0TtAufw",
+        "krVgcksPCsM",
+        "YEOUaZJESt4",
+        "dZzqyfmiyOM",
+        "EsYfHuYGHjo"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-17.md",
+      "video_count": 6,
+      "word_count": 310938,
+      "byte_count": 2381838,
+      "youtube_ids": [
+        "SSi_x4ke-i0",
+        "6Fe5qszUMI8",
+        "VHwbzwmSDCU",
+        "jGc3Lg2seis",
+        "2r1wgt_GyxU",
+        "CFeuQm91Gho"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-18.md",
+      "video_count": 4,
+      "word_count": 290528,
+      "byte_count": 2201142,
+      "youtube_ids": [
+        "CezUH8tH9dg",
+        "H7WuCKoUPvw",
+        "SzLDl-bTcFo",
+        "hafMttF0650"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-19.md",
+      "video_count": 3,
+      "word_count": 255479,
+      "byte_count": 1929882,
+      "youtube_ids": [
+        "14lry8hCRVQ",
+        "Vn31xbbmE4o",
+        "SxHBRZh3MPA"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-20.md",
+      "video_count": 3,
+      "word_count": 298562,
+      "byte_count": 2259033,
+      "youtube_ids": [
+        "4Nht2nMiaHI",
+        "uc2yWyxIRfw",
+        "jR4PcYWSy_Y"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-21.md",
+      "video_count": 5,
+      "word_count": 337156,
+      "byte_count": 2557380,
+      "youtube_ids": [
+        "-mW463_YCNo",
+        "1twtNJpnX44",
+        "FtmOI96wPs8",
+        "nOHYKmPnCcY",
+        "FjrDG-uG8co"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-22.md",
+      "video_count": 4,
+      "word_count": 310198,
+      "byte_count": 2353521,
+      "youtube_ids": [
+        "HqFfb2H80_o",
+        "JoDsp702Cyg",
+        "Sl1_oIqrd6M",
+        "_32ygFJ23ZM"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-23.md",
+      "video_count": 4,
+      "word_count": 309651,
+      "byte_count": 2383270,
+      "youtube_ids": [
+        "sqRCcuaD1kM",
+        "azkHr9yWgJA",
+        "ACjVM3iZ88Y",
+        "LsXQXfYPngA"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-24.md",
+      "video_count": 3,
+      "word_count": 282434,
+      "byte_count": 2074705,
+      "youtube_ids": [
+        "Cs0no2N1lCY",
+        "dQP8QdZWzlo",
+        "hRg-xF8k0Wc"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-25.md",
+      "video_count": 5,
+      "word_count": 337219,
+      "byte_count": 2530875,
+      "youtube_ids": [
+        "dWb1JP_9D0o",
+        "p05Syklmz8U",
+        "Ar_-n8oTyiQ",
+        "tvqsVtpblKw",
+        "OOlMirpEvEc"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-26.md",
+      "video_count": 3,
+      "word_count": 324314,
+      "byte_count": 2451965,
+      "youtube_ids": [
+        "PkA6ImCcs3Q",
+        "6ekhmVgRvI4",
+        "3AcyLlIHGNQ"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-27.md",
+      "video_count": 6,
+      "word_count": 295657,
+      "byte_count": 2288147,
+      "youtube_ids": [
+        "Fy1DyGRtMJQ",
+        "QlmxLmbn4Dg",
+        "3ReAv3zKv7s",
+        "tYMHiStls5o",
+        "1eAMiRUOk4o",
+        "oJ-JtVNHSL4"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-28.md",
+      "video_count": 8,
+      "word_count": 311002,
+      "byte_count": 2383778,
+      "youtube_ids": [
+        "skfdb-k2BZg",
+        "qGh2twzkqTE",
+        "-aRKhRFDgTQ",
+        "NeRuj9vhzqs",
+        "GyVXhSFYtlU",
+        "CDfk40yh8tw",
+        "i0Y5weUKznw",
+        "gS2mx_53wrc"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-29.md",
+      "video_count": 4,
+      "word_count": 341339,
+      "byte_count": 2591241,
+      "youtube_ids": [
+        "OZu3mYhFW1c",
+        "9kAuaPow_LY",
+        "HZToO1F865w",
+        "vGDBzO1LyYA"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-30.md",
+      "video_count": 6,
+      "word_count": 335961,
+      "byte_count": 2565890,
+      "youtube_ids": [
+        "1StgZmnVvEc",
+        "QPGcfhPOdiE",
+        "mP6ZFlTmPN4",
+        "uHBHoimpiWk",
+        "YXw2lgxFMAs",
+        "PLCbd2B7vdM"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-31.md",
+      "video_count": 11,
+      "word_count": 342456,
+      "byte_count": 2566323,
+      "youtube_ids": [
+        "Lb6SBLTwh0s",
+        "_cZCKUnRwKE",
+        "owutx0LRIe0",
+        "jW2RSHE-qS8",
+        "hFiS7l7bhNw",
+        "Vcbo1XygNs4",
+        "tdmVFWWOLqU",
+        "v9ObN0_eATI",
+        "ie3MR18Vqhk",
+        "Skfq0-NWfAE",
+        "kRqmoszcFqk"
+      ]
+    },
+    {
+      "filename": "transcript-bundle-32.md",
+      "video_count": 3,
+      "word_count": 95416,
+      "byte_count": 715576,
+      "youtube_ids": [
+        "KtY1OI4Jrvw",
+        "VF3Kqz1lKjA",
+        "v4MSSl6qFEQ"
+      ]
+    }
+  ]
+}
