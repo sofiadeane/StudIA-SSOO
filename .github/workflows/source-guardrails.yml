@@ -1,0 +1,61 @@
+name: Source guardrails
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  corpus-guardrails:
+    name: Protect source corpus and provenance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reject tracked macOS system files
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-files -z | grep -zEq '(^|/)\.DS_Store$'; then
+            echo 'Tracked .DS_Store files are forbidden. Remove them from Git; do not delete originals from disk.' >&2
+            exit 1
+          fi
+
+      - name: Reject source deletions
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${{ github.event_name }}" != "pull_request" ]]; then
+            echo 'Source deletion check is enforced on pull requests.'
+            exit 0
+          fi
+          deleted="$(git diff --name-status --diff-filter=D "${{ github.event.pull_request.base.sha }}"..."${{ github.sha }}" -- sources || true)"
+          if [[ -n "$deleted" ]]; then
+            echo 'Original source files must not be deleted:' >&2
+            echo "$deleted" >&2
+            exit 1
+          fi
+
+      - name: Reject generated outputs inside sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          if find sources -type f \( -name '*.json' -o -name '*.md' \) -path '*/extracted/*' -o -path '*/normalized/*' | grep -q .; then
+            echo 'Extracted/normalized material must live outside sources/.' >&2
+            exit 1
+          fi
+
+      - name: Validate historical checksum format when present
+        shell: bash
+        run: |
+          set -euo pipefail
+          file=audits/source-checksums.sha256
+          [[ -f "$file" ]] || { echo "$file not present; skipping."; exit 0; }
+          awk 'NF != 2 || $1 !~ /^[0-9a-fA-F]{64}$/ { bad=1; print "Invalid checksum line " NR ": " $0 > "/dev/stderr" } END { exit bad }' "$file"
+
