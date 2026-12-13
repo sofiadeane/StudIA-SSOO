@@ -1,0 +1,446 @@
+sources/.DS_Store
+sources/personal/.DS_Store
+sources/personal/sofia/SSOO for dummies.pdf
+sources/shared/.DS_Store
+sources/shared/finales/.DS_Store
+sources/shared/finales/Final 2017-02-07.pdf
+sources/shared/finales/Final 2017-02-14.pdf
+sources/shared/finales/Final 2017-05-26.pdf
+sources/shared/finales/Final 2017-07-25.pdf
+sources/shared/finales/Final 2017-12-05.pdf
+sources/shared/finales/Final 2017-19-12.pdf
+sources/shared/finales/Final 2018-02-06.pdf
+sources/shared/finales/Final 2018-02-20.pdf
+sources/shared/finales/Final 2018-06-07 .pdf
+sources/shared/finales/Final 2018-12-11.pdf
+sources/shared/finales/Final 2018-12-18.pdf
+sources/shared/finales/Final 2019-02-12.pdf
+sources/shared/finales/Final 2019-02-19.pdf
+sources/shared/finales/Final 2019-05-23.pdf
+sources/shared/finales/Final 2019-07-16.pdf
+sources/shared/finales/Final 2019-12-03.pdf
+sources/shared/finales/Final 2019-12-10.pdf
+sources/shared/finales/Final 2019-12-17.pdf
+sources/shared/finales/Final 2020-02-11.pdf
+sources/shared/finales/Final 2022-05-26.pdf
+sources/shared/finales/Final 2022-08-02.pdf
+sources/shared/finales/Final 2022-09-07.pdf
+sources/shared/finales/Final 2022-12-06.pdf
+sources/shared/finales/Final 2022-12-21.pdf
+sources/shared/finales/Final 2023-02-14.pdf
+sources/shared/finales/Final 2023-02-28.pdf
+sources/shared/finales/Final 2023-03-07.pdf
+sources/shared/finales/Final 2023-04-25.pdf
+sources/shared/finales/Final 2023-05-23.pdf
+sources/shared/finales/Final 2023-07-25.pdf
+sources/shared/finales/Final 2023-08-01.pdf
+sources/shared/finales/Final 2023-09-27.pdf
+sources/shared/finales/Final 2023-12-12.pdf
+sources/shared/finales/Final 2023-12-19.pdf
+sources/shared/finales/Final 2024-02-20.pdf
+sources/shared/finales/Final 2024-02-27.pdf
+sources/shared/finales/Final 2024-03-05.pdf
+sources/shared/finales/Final 2024-05-10.pdf
+sources/shared/finales/Final 2024-07-23.pdf
+sources/shared/finales/Final 2024-07-30.pdf
+sources/shared/finales/Final 2025-02-11.pdf
+sources/shared/finales/Final 2025-02-18.pdf
+sources/shared/finales/Final 2025-02-25.pdf
+sources/shared/finales/Final 2025-05-20.pdf
+sources/shared/finales/Final 2025-07-15.pdf
+sources/shared/finales/Final 2025-07-29.pdf
+sources/shared/finales/Final 2025-09-25.pdf
+sources/shared/finales/Final 2025-12-02.pdf
+sources/shared/finales/Final 2025-12-09.pdf
+sources/shared/finales/Final 2025-12-16.pdf
+sources/shared/finales/Final 2026-02-10.pdf
+sources/shared/finales/Final 2026-02-24.pdf
+sources/shared/finales/Final 2026-05-19.pdf
+sources/shared/finales/Final 2026-07-14.pdf
+sources/shared/material-catedra/.DS_Store
+sources/shared/material-catedra/Guia Ejercios/Ejercicios de parcial_v1.0.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia ejercicios Concurrencia - 2024 - NEW.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia ejercicios Deadlock - 2016.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia ejercicios File System - 2016.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia ejercicios Memoria - 2016.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia ejercicios Sincronizacion - 2016.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia_ejercicios_Entrada_Salida_-_2012.pdf
+sources/shared/material-catedra/Guia Ejercios/Guia_ejercicios_Planificacion-CPU-2016.pdf
+sources/shared/programa/.DS_Store
+sources/shared/programa/programa sintetico y analitico.pdf
+sources/shared/transcripciones/originales/Clase - Hilos y Arq. Kerneles (Martes noche) [nYomQBKYYhI].es-orig.vtt
+sources/shared/transcripciones/originales/Clase - Hilos y Arq. Kerneles (Martes noche) [nYomQBKYYhI].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 1⧸2 [c-VeQK0xj_M].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 1⧸2 [c-VeQK0xj_M].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 1⧸3 [XbDK7dpOR8M].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 1⧸3 [XbDK7dpOR8M].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 2⧸2 [zPnXBbmPzY8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 2⧸2 [zPnXBbmPzY8].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 2⧸3 [E95lEhXoQLI].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 2⧸3 [E95lEhXoQLI].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 3⧸3 [K7MlJ5GkY1s].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro HW & Sistemas Operativos 3⧸3 [K7MlJ5GkY1s].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2 [eFqvxXOtbIk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2 [eFqvxXOtbIk].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 [AMHmKqSCowk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 [AMHmKqSCowk].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [Jk8WPz7YYCE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [Jk8WPz7YYCE].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [R2CaDVi8Gts].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [R2CaDVi8Gts].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [U8lP3gdEWa8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [U8lP3gdEWa8].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [X1y6ULoIJYU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Introducción a la materia [X1y6ULoIJYU].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 1⧸3 - Introducción a la materia [UYZlJTH1E4o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 1⧸3 - Introducción a la materia [UYZlJTH1E4o].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 2⧸3 - Conceptos de HW [sGY9ywIJf0k].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 2⧸3 - Conceptos de HW [sGY9ywIJf0k].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos [b1LHsAYZWAE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos [b1LHsAYZWAE].es.vtt
+sources/shared/transcripciones/originales/Clase 1 - Repaso Arquitectura de Computadoras [Ii21d202G0U].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 1 - Repaso Arquitectura de Computadoras [Ii21d202G0U].es.vtt
+sources/shared/transcripciones/originales/Clase 10 - Filesystem 3⧸3 [uMpdf6yKhQg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 10 - Filesystem 3⧸3 [uMpdf6yKhQg].es.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 1⧸3 - Memoria [8MtvrP0nH8I].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 1⧸3 - Memoria [8MtvrP0nH8I].es.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 2⧸3 - Memoria [iiEyJ3Z4YSk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 2⧸3 - Memoria [iiEyJ3Z4YSk].es.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 3⧸3 - Memoria [zGBftl4UxDw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 10 - Parte 3⧸3 - Memoria [zGBftl4UxDw].es.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 1⧸2 - Memoria virtual [7pO34vzSdU8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 1⧸2 - Memoria virtual [7pO34vzSdU8].es.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 1⧸3 - Filesystem (1⧸5) [Vij-GvwJutA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 1⧸3 - Filesystem (1⧸5) [Vij-GvwJutA].es.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 2⧸2 - Memoria virtual [4eH-eQxyejA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 2⧸2 - Memoria virtual [4eH-eQxyejA].es.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 2⧸3 - Filesystem (2⧸5) [ZrzVGbnxyd4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 2⧸3 - Filesystem (2⧸5) [ZrzVGbnxyd4].es.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 3⧸3 - Filesystem (3⧸5) [wp-vhZC9p3c].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 11 - Parte 3⧸3 - Filesystem (3⧸5) [wp-vhZC9p3c].es.vtt
+sources/shared/transcripciones/originales/Clase 12 - Parte 1⧸2 - Filesystem (4⧸5) [kEst0hJaZlM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 12 - Parte 1⧸2 - Filesystem (4⧸5) [kEst0hJaZlM].es.vtt
+sources/shared/transcripciones/originales/Clase 12 - Parte 2⧸2 - Filesystem (5⧸5) [o40tDjSm_OU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 12 - Parte 2⧸2 - Filesystem (5⧸5) [o40tDjSm_OU].es.vtt
+sources/shared/transcripciones/originales/Clase 13 - Parte 1⧸2 - Práctica de FS [kmSN-dPhBqQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 13 - Parte 1⧸2 - Práctica de FS [kmSN-dPhBqQ].es.vtt
+sources/shared/transcripciones/originales/Clase 13 - Parte 2⧸2 - Práctica de FS [kfIphrBYIBg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 13 - Parte 2⧸2 - Práctica de FS [kfIphrBYIBg].es.vtt
+sources/shared/transcripciones/originales/Clase 14 - E⧸S - Teoria⧸Práctica [SVxZ0e1pY3w].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 14 - E⧸S - Teoria⧸Práctica [SVxZ0e1pY3w].es.vtt
+sources/shared/transcripciones/originales/Clase 2 -  Procesos 3⧸3 [nECCu1Am9kY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 -  Procesos 3⧸3 [nECCu1Am9kY].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos [zAPskv-brcA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos [zAPskv-brcA].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Parte 2⧸2 - Procesos (1era parte) [96fc8sB6hjk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Parte 2⧸2 - Procesos (1era parte) [96fc8sB6hjk].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [0WXVB4KYoWM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [0WXVB4KYoWM].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [A9SxUuBUYUA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [A9SxUuBUYUA].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [p5zCF7rI6As].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 1⧸3 [p5zCF7rI6As].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [XpuoDw9a1iY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [XpuoDw9a1iY].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [Z2eQVyTEqJY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [Z2eQVyTEqJY].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [bitpZCpeo1s].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 2⧸3 [bitpZCpeo1s].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 3⧸3 [std131t2jLs].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 3⧸3 [std131t2jLs].es.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 3⧸3 [vyBzibyYTvo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 2 - Procesos 3⧸3 [vyBzibyYTvo].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Parte 1⧸2 - Planificación (1⧸3) [KG_tmmWesY4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Parte 1⧸2 - Planificación (1⧸3) [KG_tmmWesY4].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Parte 2⧸2 - Procesos (2da parte) [fTQRrK5HDrA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Parte 2⧸2 - Procesos (2da parte) [fTQRrK5HDrA].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 1⧸3 [M99_7csIq0I].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 1⧸3 [M99_7csIq0I].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 2⧸3 [NwaSSS-eF-U].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 2⧸3 [NwaSSS-eF-U].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 3⧸3 [wQTPd31WrM0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificacion 3⧸3 [wQTPd31WrM0].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 2⧸2 [M-QV6IyXnww].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 2⧸2 [M-QV6IyXnww].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 1⧸2 [OL7Sc5eBysQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 1⧸2 [OL7Sc5eBysQ].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 1⧸2 [g9XbDQe4IQY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 1⧸2 [g9XbDQe4IQY].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 2⧸2 [U-huaK6PI28].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Planificación 2⧸2 [U-huaK6PI28].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Procesos 1⧸2 [BhbloHNIRLc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Procesos 1⧸2 [BhbloHNIRLc].es.vtt
+sources/shared/transcripciones/originales/Clase 3 - Procesos 2⧸2 [T605piYjd-4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 3 - Procesos 2⧸2 [T605piYjd-4].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Arquitecturas de Kernels [b60eLXf6Mpw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Arquitecturas de Kernels [b60eLXf6Mpw].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos [5b09raDZDJ8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos [5b09raDZDJ8].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Arquitectura de Kernels (1⧸2) [fdWKpL721sk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Arquitectura de Kernels (1⧸2) [fdWKpL721sk].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Arquitectura de Kernels (2⧸2) [LnMaG1YKXm0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Arquitectura de Kernels (2⧸2) [LnMaG1YKXm0].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Microkernels 1⧸2 [b6JUs4-wUK0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Microkernels 1⧸2 [b6JUs4-wUK0].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Microkernels 2⧸2 [pci85gNOM24].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos y Microkernels 2⧸2 [pci85gNOM24].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos ⧸ Microkernels 1⧸2 [wLyyjrCXJ7A].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos ⧸ Microkernels 1⧸2 [wLyyjrCXJ7A].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos ⧸ Microkernels 2⧸2 [p6xtVpGlktg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Hilos ⧸ Microkernels 2⧸2 [p6xtVpGlktg].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 1⧸3 - Planificación (2⧸3) [x-uqTevOP6A].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 1⧸3 - Planificación (2⧸3) [x-uqTevOP6A].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 2⧸3 - Planificación (3⧸3) [PywyH6wVVug].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 2⧸3 - Planificación (3⧸3) [PywyH6wVVug].es.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 3⧸3 - Hilos (1⧸2) [2-T_fBwq_3w].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 4 - Parte 3⧸3 - Hilos (1⧸2) [2-T_fBwq_3w].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸2 [QrRLuqh-VnE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸2 [QrRLuqh-VnE].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸2 [ue86t2QhuPA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸2 [ue86t2QhuPA].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸3 [y44C7kjJLv0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 1⧸3 [y44C7kjJLv0].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸2 [VhYdz3kywnc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸2 [VhYdz3kywnc].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸2 [dSdDYhMp2YI].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸2 [dSdDYhMp2YI].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸3 [SFIZSngJjFE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 2⧸3 [SFIZSngJjFE].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 3⧸3 [xwZcWcDuDuc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Concurrencia 3⧸3 [xwZcWcDuDuc].es.vtt
+sources/shared/transcripciones/originales/Clase 5 - Deadlock (1⧸1) [fA5hQwXLiQE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 5 - Deadlock (1⧸1) [fA5hQwXLiQE].es.vtt
+sources/shared/transcripciones/originales/Clase 6 -  Memoria real 1⧸2 [r3IYh1wJahs].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 -  Memoria real 1⧸2 [r3IYh1wJahs].es.vtt
+sources/shared/transcripciones/originales/Clase 6 -  Memoria real 2⧸2 [rpAGAq8cw4g].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 -  Memoria real 2⧸2 [rpAGAq8cw4g].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock 1⧸2 [o3CNjBgefrc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock 1⧸2 [o3CNjBgefrc].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock 2⧸2 [xlzxhi-2r9A].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock 2⧸2 [xlzxhi-2r9A].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock [N4QFKdjRKkk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Deadlock [N4QFKdjRKkk].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria Fisica [gfZ7L56aW6I].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria Fisica [gfZ7L56aW6I].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 1⧸3 [Pdos6sZ30DU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 1⧸3 [Pdos6sZ30DU].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 2⧸3 [ebt1z5yA4rk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 2⧸3 [ebt1z5yA4rk].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 3⧸3 [cwYQMbEtDeE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Memoria virtual 3⧸3 [cwYQMbEtDeE].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2) [yrAXK1Q9cUE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2) [yrAXK1Q9cUE].es.vtt
+sources/shared/transcripciones/originales/Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3) [JxDKC9NGsIo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3) [JxDKC9NGsIo].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem (1⧸1) [7B_bX5LIq2s].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem (1⧸1) [7B_bX5LIq2s].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 1⧸5 [83w7LFh2ilk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 1⧸5 [83w7LFh2ilk].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 2⧸5 [aKtGID2t7OM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 2⧸5 [aKtGID2t7OM].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 3⧸5 [ZR809wLmXDQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 3⧸5 [ZR809wLmXDQ].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 4⧸5 [Ms6pzuwFqvk].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 4⧸5 [Ms6pzuwFqvk].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 5⧸5 [qjA0FAJXkSg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Filesystem 5⧸5 [qjA0FAJXkSg].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria 1⧸2 [JQvvizgRDs0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria 1⧸2 [JQvvizgRDs0].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria 2⧸2 [OIECdz6ANfE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria 2⧸2 [OIECdz6ANfE].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria física 1⧸4 [EUEE3r4T4p4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria física 1⧸4 [EUEE3r4T4p4].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria física 2⧸4 [Sp2vYBI5668].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria física 2⧸4 [Sp2vYBI5668].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria virtual 3⧸4 [0HAV_zLAzM4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria virtual 3⧸4 [0HAV_zLAzM4].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria virtual 4⧸4 [HvaHWIudgps].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Memoria virtual 4⧸4 [HvaHWIudgps].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3) [EOPSoI2dU8s].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3) [EOPSoI2dU8s].es.vtt
+sources/shared/transcripciones/originales/Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3) [MV_JQyfJ--o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3) [MV_JQyfJ--o].es.vtt
+sources/shared/transcripciones/originales/Clase 8  - Filesystem 1⧸4 [PNej6KoN2U0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8  - Filesystem 1⧸4 [PNej6KoN2U0].es.vtt
+sources/shared/transcripciones/originales/Clase 8  - Filesystem 2⧸4 [gGltV0OhpyE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8  - Filesystem 2⧸4 [gGltV0OhpyE].es.vtt
+sources/shared/transcripciones/originales/Clase 8 - Deadlock [kmwsLJWDzcQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8 - Deadlock [kmwsLJWDzcQ].es.vtt
+sources/shared/transcripciones/originales/Clase 8 - Filesystem 3⧸4 [fwSsNsINLmU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8 - Filesystem 3⧸4 [fwSsNsINLmU].es.vtt
+sources/shared/transcripciones/originales/Clase 8 - Filesystem 4⧸4 [btat_AKxElc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8 - Filesystem 4⧸4 [btat_AKxElc].es.vtt
+sources/shared/transcripciones/originales/Clase 8 - Memoria virtual 1⧸2 [6jpLTD2-_no].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8 - Memoria virtual 1⧸2 [6jpLTD2-_no].es.vtt
+sources/shared/transcripciones/originales/Clase 8 - Memoria virtual 2⧸2 [8VrS-URvBP8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 8 - Memoria virtual 2⧸2 [8VrS-URvBP8].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - E⧸S 1⧸2 [tv-obNlDocs].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - E⧸S 1⧸2 [tv-obNlDocs].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - E⧸S 2⧸2 [go8uFiUu0k4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - E⧸S 2⧸2 [go8uFiUu0k4].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - Filesystem 1⧸3 [gxJY0TtAufw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - Filesystem 1⧸3 [gxJY0TtAufw].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - Filesystem 2⧸3 [krVgcksPCsM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - Filesystem 2⧸3 [krVgcksPCsM].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial [YEOUaZJESt4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial [YEOUaZJESt4].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 2⧸3 - Deadlock (1⧸2) [dZzqyfmiyOM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 2⧸3 - Deadlock (1⧸2) [dZzqyfmiyOM].es.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2) [EsYfHuYGHjo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2) [EsYfHuYGHjo].es.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Parte 2) (Jueves noche) [SSi_x4ke-i0].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Parte 2) (Jueves noche) [SSi_x4ke-i0].es.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2 [6Fe5qszUMI8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2 [6Fe5qszUMI8].es.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2 [VHwbzwmSDCU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2 [VHwbzwmSDCU].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (Jueves noche) [jGc3Lg2seis].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (Jueves noche) [jGc3Lg2seis].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [2r1wgt_GyxU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [2r1wgt_GyxU].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [CFeuQm91Gho].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [CFeuQm91Gho].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [CezUH8tH9dg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (jueves noche) [CezUH8tH9dg].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [H7WuCKoUPvw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [H7WuCKoUPvw].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [SzLDl-bTcFo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [SzLDl-bTcFo].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [hafMttF0650].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock (martes noche) [hafMttF0650].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock [14lry8hCRVQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock [14lry8hCRVQ].es.vtt
+sources/shared/transcripciones/originales/Clase Deadlock [Vn31xbbmE4o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Deadlock [Vn31xbbmE4o].es.vtt
+sources/shared/transcripciones/originales/Clase File System (1era parte) [SxHBRZh3MPA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase File System (1era parte) [SxHBRZh3MPA].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem (Parte 1) (Martes noche) [4Nht2nMiaHI].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem (Parte 1) (Martes noche) [4Nht2nMiaHI].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (Jueves noche) [uc2yWyxIRfw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (Jueves noche) [uc2yWyxIRfw].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (Jueves) [jR4PcYWSy_Y].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (Jueves) [jR4PcYWSy_Y].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (martes) [-mW463_YCNo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 1 (martes) [-mW463_YCNo].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 2 (jueves noche) [1twtNJpnX44].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem - Parte 2 (jueves noche) [1twtNJpnX44].es.vtt
+sources/shared/transcripciones/originales/Clase Filesystem 1⧸2 [FtmOI96wPs8].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Filesystem 1⧸2 [FtmOI96wPs8].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos - Martes noche [nOHYKmPnCcY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos - Martes noche [nOHYKmPnCcY].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos [FjrDG-uG8co].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos [FjrDG-uG8co].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitectura de Kernels (Jueves noche) [HqFfb2H80_o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitectura de Kernels (Jueves noche) [HqFfb2H80_o].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitectura de Kernels (Martes noche) [JoDsp702Cyg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitectura de Kernels (Martes noche) [JoDsp702Cyg].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitecturas de Kernels [Sl1_oIqrd6M].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos y Arquitecturas de Kernels [Sl1_oIqrd6M].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) [_32ygFJ23ZM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) [_32ygFJ23ZM].es.vtt
+sources/shared/transcripciones/originales/Clase Hilos ⧸ Tiempo Real (martes noche) [sqRCcuaD1kM].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Hilos ⧸ Tiempo Real (martes noche) [sqRCcuaD1kM].es.vtt
+sources/shared/transcripciones/originales/Clase Memoria (parte 1) (Martes noche) [azkHr9yWgJA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Memoria (parte 1) (Martes noche) [azkHr9yWgJA].es.vtt
+sources/shared/transcripciones/originales/Clase Memoria Fisica [ACjVM3iZ88Y].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Memoria Fisica [ACjVM3iZ88Y].es.vtt
+sources/shared/transcripciones/originales/Clase Memoria Real (Jueves noche) [LsXQXfYPngA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Memoria Real (Jueves noche) [LsXQXfYPngA].es.vtt
+sources/shared/transcripciones/originales/Clase Memoria Virtual (Martes noche) [Cs0no2N1lCY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Memoria Virtual (Martes noche) [Cs0no2N1lCY].es.vtt
+sources/shared/transcripciones/originales/Clase Memoria fisica [dQP8QdZWzlo].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Memoria fisica [dQP8QdZWzlo].es.vtt
+sources/shared/transcripciones/originales/Clase Planificacion (Parte 2) (Martes noche) [hRg-xF8k0Wc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificacion (Parte 2) (Martes noche) [hRg-xF8k0Wc].es.vtt
+sources/shared/transcripciones/originales/Clase Planificacion [dWb1JP_9D0o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificacion [dWb1JP_9D0o].es.vtt
+sources/shared/transcripciones/originales/Clase Planificación (2da parte) - Martes noche [p05Syklmz8U].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificación (2da parte) - Martes noche [p05Syklmz8U].es.vtt
+sources/shared/transcripciones/originales/Clase Planificación (Parte 1 de 2) (Jueves noche) [Ar_-n8oTyiQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificación (Parte 1 de 2) (Jueves noche) [Ar_-n8oTyiQ].es.vtt
+sources/shared/transcripciones/originales/Clase Planificación (Parte 2 de 2) (Jueves noche) [tvqsVtpblKw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificación (Parte 2 de 2) (Jueves noche) [tvqsVtpblKw].es.vtt
+sources/shared/transcripciones/originales/Clase Planificación (jueves noche) [OOlMirpEvEc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificación (jueves noche) [OOlMirpEvEc].es.vtt
+sources/shared/transcripciones/originales/Clase Planificación (parte 2) y Hilos (martes noche) [PkA6ImCcs3Q].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Planificación (parte 2) y Hilos (martes noche) [PkA6ImCcs3Q].es.vtt
+sources/shared/transcripciones/originales/Clase Procesos (Parte 2) (Jueves noche) [6ekhmVgRvI4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Procesos (Parte 2) (Jueves noche) [6ekhmVgRvI4].es.vtt
+sources/shared/transcripciones/originales/Clase Procesos 1C2023 [3AcyLlIHGNQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Procesos 1C2023 [3AcyLlIHGNQ].es.vtt
+sources/shared/transcripciones/originales/Clase Procesos y Planificacion (Jueves Noche) [Fy1DyGRtMJQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Procesos y Planificacion (Jueves Noche) [Fy1DyGRtMJQ].es.vtt
+sources/shared/transcripciones/originales/Clase Práctica - Concurrencia (ejercicio 8) [QlmxLmbn4Dg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase Práctica - Concurrencia (ejercicio 8) [QlmxLmbn4Dg].es.vtt
+sources/shared/transcripciones/originales/Clase breve de Sistemas de Tiempo Real (jueves noche) [3ReAv3zKv7s].es-orig.vtt
+sources/shared/transcripciones/originales/Clase breve de Sistemas de Tiempo Real (jueves noche) [3ReAv3zKv7s].es.vtt
+sources/shared/transcripciones/originales/Clase breve de Sistemas de Tiempo Real (martes noche) [tYMHiStls5o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase breve de Sistemas de Tiempo Real (martes noche) [tYMHiStls5o].es.vtt
+sources/shared/transcripciones/originales/Clase de Hilos y Arq. De Kernels (jueves noche) [1eAMiRUOk4o].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de Hilos y Arq. De Kernels (jueves noche) [1eAMiRUOk4o].es.vtt
+sources/shared/transcripciones/originales/Clase de Hilos y Arq. de Kernels (martes noche) [oJ-JtVNHSL4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de Hilos y Arq. de Kernels (martes noche) [oJ-JtVNHSL4].es.vtt
+sources/shared/transcripciones/originales/Clase de Procesos (parte 2) - Cursos martes⧸jueves. [skfdb-k2BZg].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de Procesos (parte 2) - Cursos martes⧸jueves. [skfdb-k2BZg].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta (2do parcial) [qGh2twzkqTE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta (2do parcial) [qGh2twzkqTE].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta 1⧸2 [-aRKhRFDgTQ].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta 1⧸2 [-aRKhRFDgTQ].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta 2⧸2 [NeRuj9vhzqs].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta 2⧸2 [NeRuj9vhzqs].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 1⧸2 (2do parcial) [GyVXhSFYtlU].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 1⧸2 (2do parcial) [GyVXhSFYtlU].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 1⧸2 [CDfk40yh8tw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 1⧸2 [CDfk40yh8tw].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 2⧸2 (2do parcial) [i0Y5weUKznw].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 2⧸2 (2do parcial) [i0Y5weUKznw].es.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 2⧸2 [gS2mx_53wrc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de consulta Parte 2⧸2 [gS2mx_53wrc].es.vtt
+sources/shared/transcripciones/originales/Clase de repaso práctica (Martes noche) [OZu3mYhFW1c].es-orig.vtt
+sources/shared/transcripciones/originales/Clase de repaso práctica (Martes noche) [OZu3mYhFW1c].es.vtt
+sources/shared/transcripciones/originales/Clase filesystem (parte 1) [9kAuaPow_LY].es-orig.vtt
+sources/shared/transcripciones/originales/Clase filesystem (parte 1) [9kAuaPow_LY].es.vtt
+sources/shared/transcripciones/originales/Clase filesystem - Parte 1 (martes) [HZToO1F865w].es-orig.vtt
+sources/shared/transcripciones/originales/Clase filesystem - Parte 1 (martes) [HZToO1F865w].es.vtt
+sources/shared/transcripciones/originales/Clase memoria - Parte 1 (martes noche) [vGDBzO1LyYA].es-orig.vtt
+sources/shared/transcripciones/originales/Clase memoria - Parte 1 (martes noche) [vGDBzO1LyYA].es.vtt
+sources/shared/transcripciones/originales/Clase memoria - parte 1 (jueves noche) [1StgZmnVvEc].es-orig.vtt
+sources/shared/transcripciones/originales/Clase memoria - parte 1 (jueves noche) [1StgZmnVvEc].es.vtt
+sources/shared/transcripciones/originales/Clase memoria fisica (martes noche) [QPGcfhPOdiE].es-orig.vtt
+sources/shared/transcripciones/originales/Clase memoria fisica (martes noche) [QPGcfhPOdiE].es.vtt
+sources/shared/transcripciones/originales/Clase memoria real (martes noche) [mP6ZFlTmPN4].es-orig.vtt
+sources/shared/transcripciones/originales/Clase memoria real (martes noche) [mP6ZFlTmPN4].es.vtt
+sources/shared/transcripciones/originales/Consejos para organizar el proyecto para el TP y otros tips [uHBHoimpiWk].es-orig.vtt
+sources/shared/transcripciones/originales/Consejos para organizar el proyecto para el TP y otros tips [uHBHoimpiWk].es.vtt
+sources/shared/transcripciones/originales/Hilos y Arq. de kernels (jueves noche) [YXw2lgxFMAs].es-orig.vtt
+sources/shared/transcripciones/originales/Hilos y Arq. de kernels (jueves noche) [YXw2lgxFMAs].es.vtt
+sources/shared/transcripciones/originales/Planificación - 2da parte (jueves noche) [PLCbd2B7vdM].es-orig.vtt
+sources/shared/transcripciones/originales/Planificación - 2da parte (jueves noche) [PLCbd2B7vdM].es.vtt
+sources/shared/transcripciones/originales/Práctica de Deadlock 1⧸2 [Lb6SBLTwh0s].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica de Deadlock 1⧸2 [Lb6SBLTwh0s].es.vtt
+sources/shared/transcripciones/originales/Práctica de Deadlock 2⧸2 [_cZCKUnRwKE].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica de Deadlock 2⧸2 [_cZCKUnRwKE].es.vtt
+sources/shared/transcripciones/originales/Práctica de Memoria 1⧸2 [owutx0LRIe0].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica de Memoria 1⧸2 [owutx0LRIe0].es.vtt
+sources/shared/transcripciones/originales/Práctica de Memoria 2⧸2 [jW2RSHE-qS8].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica de Memoria 2⧸2 [jW2RSHE-qS8].es.vtt
+sources/shared/transcripciones/originales/Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) [hFiS7l7bhNw].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) [hFiS7l7bhNw].es.vtt
+sources/shared/transcripciones/originales/Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) [Vcbo1XygNs4].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) [Vcbo1XygNs4].es.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 [tdmVFWWOLqU].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 [tdmVFWWOLqU].es.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 [v9ObN0_eATI].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 [v9ObN0_eATI].es.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 [ie3MR18Vqhk].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 [ie3MR18Vqhk].es.vtt
+sources/shared/transcripciones/originales/Práctica： Sincronización K3052⧸53 Parte 1⧸2 [Skfq0-NWfAE].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Sincronización K3052⧸53 Parte 1⧸2 [Skfq0-NWfAE].es.vtt
+sources/shared/transcripciones/originales/Práctica： Sincronización K3052⧸53 Parte 2⧸2 [kRqmoszcFqk].es-orig.vtt
+sources/shared/transcripciones/originales/Práctica： Sincronización K3052⧸53 Parte 2⧸2 [kRqmoszcFqk].es.vtt
+sources/shared/transcripciones/originales/Resolución (a nivel general) de la práctica del 1er Parcial [KtY1OI4Jrvw].es-orig.vtt
+sources/shared/transcripciones/originales/Resolución (a nivel general) de la práctica del 1er Parcial [KtY1OI4Jrvw].es.vtt
+sources/shared/transcripciones/originales/Resolución (a nivel general) de la práctica del 2do Parcial [VF3Kqz1lKjA].es-orig.vtt
+sources/shared/transcripciones/originales/Resolución (a nivel general) de la práctica del 2do Parcial [VF3Kqz1lKjA].es.vtt
+sources/shared/transcripciones/originales/Resolución 1er Parcial [v4MSSl6qFEQ].es-orig.vtt
+sources/shared/transcripciones/originales/Resolución 1er Parcial [v4MSSl6qFEQ].es.vtt

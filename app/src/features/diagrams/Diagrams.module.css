@@ -1,0 +1,386 @@
+.figure {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: var(--s-4) var(--s-5) var(--s-5);
+  box-shadow: var(--shadow-1);
+}
+.caption {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-lg);
+  margin-bottom: var(--s-3);
+}
+.muted {
+  color: var(--ink-mute);
+  font-size: var(--fs-sm);
+}
+.btnRow {
+  display: flex;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+
+/* ── Mapa ───────────────────────────────────────── */
+.mapScroll {
+  overflow-x: auto;
+}
+.mapSvg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.edge line {
+  stroke: var(--line-strong);
+  stroke-width: 1.6;
+  transition: stroke var(--t-fast), opacity var(--t-fast);
+}
+.edge[data-active='true'] line {
+  stroke: var(--relation-c);
+  stroke-width: 2.4;
+}
+.edge[data-dim='true'] {
+  opacity: 0.3;
+}
+.edgeLabel {
+  font-size: 11px;
+  font-style: italic;
+  fill: var(--relation-ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+}
+.node rect {
+  fill: var(--sem-bg);
+  stroke: var(--sem-c);
+  stroke-width: 1.8;
+  transition: opacity var(--t-fast);
+}
+.node[role='button'] {
+  cursor: pointer;
+}
+.node[data-active='true'] rect {
+  stroke-width: 3.2;
+}
+.node[data-dim='true'] {
+  opacity: 0.4;
+}
+.node:focus-visible rect {
+  stroke: var(--brand);
+  stroke-width: 3.5;
+}
+.node:focus {
+  outline: none;
+}
+.nodeText {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--sem-ink);
+}
+.mapDetail {
+  margin-top: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--paper);
+  font-size: var(--fs-sm);
+  min-height: 46px;
+}
+
+/* ── Secuencia ──────────────────────────────────── */
+.seqScroll {
+  overflow-x: auto;
+}
+.seq {
+  position: relative;
+}
+.seqActors {
+  display: grid;
+  gap: var(--s-2);
+}
+.actor {
+  text-align: center;
+  padding: var(--s-2) var(--s-2);
+  border-radius: var(--r-sm);
+  background: var(--sem-bg);
+  color: var(--sem-ink);
+  border: 1.5px solid var(--sem-c);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+}
+.seqBody {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: var(--s-3) 0 var(--s-2);
+}
+.lifeline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 2px dashed var(--line-strong);
+}
+.msg {
+  position: relative;
+  height: 46px;
+  transition: opacity var(--t-med);
+}
+.msg[data-visible='false'] {
+  opacity: 0.08;
+}
+.msgNum {
+  position: absolute;
+  left: 0;
+  top: 12px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--ink-mute);
+}
+.arrowRow {
+  position: absolute;
+  top: 26px;
+  height: 0;
+  border-top: 2px solid var(--ink-soft);
+}
+.arrowRow[data-reply='true'] {
+  border-top-style: dashed;
+  border-top-color: var(--code-c);
+}
+.arrowRow::after {
+  content: '';
+  position: absolute;
+  top: -7px;
+  border: 6px solid transparent;
+}
+.arrowRow[data-dir='right']::after {
+  right: -2px;
+  border-left: 9px solid var(--ink-soft);
+  border-right: 0;
+}
+.arrowRow[data-dir='left']::after {
+  left: -2px;
+  border-right: 9px solid var(--ink-soft);
+  border-left: 0;
+}
+.arrowRow[data-reply='true'][data-dir='right']::after {
+  border-left-color: var(--code-c);
+}
+.arrowRow[data-reply='true'][data-dir='left']::after {
+  border-right-color: var(--code-c);
+}
+.msgLabel {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  background: var(--card);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+.msg[data-current='true'] .msgLabel {
+  background: var(--activity-bg);
+  color: var(--activity-ink);
+  font-weight: 700;
+}
+.msg[data-current='true'] .arrowRow {
+  border-top-color: var(--activity-c);
+  border-top-width: 3px;
+}
+.seqControls {
+  display: grid;
+  gap: var(--s-3);
+  margin-top: var(--s-3);
+}
+.seqNote {
+  padding: var(--s-3) var(--s-4);
+  background: var(--activity-bg);
+  border-radius: var(--r-md);
+  font-size: var(--fs-sm);
+}
+.seqNotes {
+  margin: var(--s-3) 0 0;
+  padding-left: var(--s-5);
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+  display: grid;
+  gap: 4px;
+}
+
+/* ── Flujo ──────────────────────────────────────── */
+.flowBody {
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) 1fr;
+  gap: var(--s-5);
+  align-items: start;
+}
+.flowBody[data-horizontal='true'] {
+  grid-template-columns: 1fr;
+}
+.flowNodes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.flowNodes[data-horizontal='true'] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+}
+.flowItem {
+  display: grid;
+  justify-items: stretch;
+}
+.flowItem[data-horizontal='true'] {
+  display: flex;
+  align-items: center;
+}
+.flowNode {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  border: 1.5px solid var(--sem-c);
+  background: var(--sem-bg);
+  color: var(--sem-ink);
+  cursor: pointer;
+  transition:
+    transform var(--t-fast),
+    opacity var(--t-fast),
+    box-shadow var(--t-fast);
+}
+.flowNode:hover {
+  transform: translateX(2px);
+}
+.flowNode[data-active='true'] {
+  box-shadow: 0 0 0 3px var(--sem-c);
+}
+.flowNode[data-dim='true'] {
+  opacity: 0.45;
+}
+.flowLabel {
+  font-weight: 750;
+}
+.flowSub {
+  font-size: var(--fs-xs);
+  font-family: var(--font-mono);
+  opacity: 0.85;
+}
+.flowEdge {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 2px 0 2px var(--s-5);
+  color: var(--ink-mute);
+  font-weight: 700;
+}
+.flowEdge[data-horizontal='true'] {
+  padding: 0 var(--s-2);
+  flex-direction: column;
+  gap: 0;
+}
+.flowEdge em {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--relation-ink);
+}
+.flowPanel {
+  min-height: 160px;
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--r-md);
+  background: var(--paper);
+  display: grid;
+  gap: var(--s-3);
+  align-content: start;
+  position: sticky;
+  top: var(--s-4);
+}
+.flowPanel h4 {
+  font-size: var(--fs-lg);
+}
+.flowEmpty {
+  display: grid;
+  gap: var(--s-3);
+  justify-items: start;
+}
+.stepBadge {
+  justify-self: start;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  background: var(--activity-bg);
+  color: var(--activity-ink);
+}
+
+@media (max-width: 760px) {
+  .flowBody {
+    grid-template-columns: 1fr;
+  }
+  .flowPanel {
+    position: static;
+  }
+}
+
+/* ── Ciclo ─────────────────────────────────────── */
+.cycleCenter {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-weight: 750;
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--relation-ink);
+}
+.cycleNode {
+  cursor: pointer;
+}
+.cycleNode rect {
+  fill: var(--sem-bg);
+  stroke: var(--sem-c);
+  stroke-width: 1.5;
+  transition: fill var(--t-fast);
+}
+.cycleNode[data-active='true'] rect {
+  fill: var(--sem-c);
+}
+.cycleNode[data-active='true'] .cycleLabel {
+  color: #fff;
+}
+.cycleNode:focus-visible rect {
+  stroke-width: 3;
+}
+.cycleLabel {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.15;
+  padding: 0 8px;
+  color: var(--sem-ink);
+  font-weight: 650;
+}
+.cycleDetail {
+  margin-top: var(--s-3);
+  background: var(--paper);
+  border-radius: var(--r-md);
+  padding: var(--s-3) var(--s-4);
+  min-height: 64px;
+}
+.cycleLoop {
+  margin-top: 6px;
+  color: var(--relation-ink);
+  font-weight: 600;
+}

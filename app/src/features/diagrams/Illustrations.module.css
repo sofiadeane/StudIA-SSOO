@@ -1,0 +1,45 @@
+.figure {
+  margin: 0;
+  padding: var(--s-4) 0 var(--s-2);
+}
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-lg);
+  margin-bottom: var(--s-3);
+}
+.svg {
+  display: block;
+  width: 100%;
+  min-width: 620px;
+  height: auto;
+  overflow: visible;
+}
+.label {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--ink-mute);
+}
+.edge, .chip {
+  font-family: var(--font-body);
+  font-size: 12px;
+  fill: var(--ink-soft);
+}
+.chip {
+  font-family: var(--font-mono);
+  fill: var(--ink-mute);
+}
+.caption {
+  color: var(--ink-mute);
+  font-size: var(--fs-sm);
+  margin-top: var(--s-2);
+}
+@media (max-width: 720px) {
+  .svg { min-width: 600px; }
+}

@@ -1,0 +1,152 @@
+/*
+ * Design tokens — Studia · Curso intensivo DDS
+ *
+ * Identidad: estructura oscura (tinta azul noche) + lienzo cálido para leer,
+ * y siete colores SEMÁNTICOS vibrantes. Cada color significa siempre lo mismo
+ * y nunca va solo: siempre acompañado de ícono y/o etiqueta.
+ *
+ *   theory   azul     → teoría, definiciones formales
+ *   concept  violeta  → conceptos clave, términos del parcial
+ *   code     turquesa → implementación, código, TP
+ *   relation ámbar    → relaciones entre conceptos, comparaciones
+ *   warning  coral    → errores frecuentes, advertencias
+ *   activity magenta  → actividades, desafíos, ejercicios
+ *   mastery  verde    → evaluación, dominio demostrado
+ *
+ * Cada semántico tiene: -c (fuerte, para bordes/íconos), -bg (fondo suave),
+ * -ink (texto sobre el fondo suave, contraste AA).
+ */
+:root {
+  /* Estructura */
+  --night: #12142b;
+  --night-2: #1c1f3d;
+  --night-3: #2a2e57;
+  --night-ink: #e9eaf6;
+  --night-mute: #a3a7c9;
+
+  /* Lienzo */
+  --paper: #f7f5f0;
+  --paper-2: #eeebe3;
+  --card: #ffffff;
+  --ink: #17182b;
+  --ink-soft: #3b3d57;
+  --ink-mute: #6a6c84;
+  --line: #dedbd2;
+  --line-strong: #c4c0b4;
+
+  /* Semánticos */
+  --theory-c: #3b5bdb;
+  --theory-bg: #e8edff;
+  --theory-ink: #1f348f;
+
+  --concept-c: #7b3fe4;
+  --concept-bg: #f1e9ff;
+  --concept-ink: #4a1d9a;
+
+  --code-c: #0b9488;
+  --code-bg: #dcf6f2;
+  --code-ink: #08574f;
+
+  --relation-c: #e08a00;
+  --relation-bg: #fff2d6;
+  --relation-ink: #7a4700;
+
+  --warning-c: #e5484d;
+  --warning-bg: #ffe8e6;
+  --warning-ink: #8f1d22;
+
+  --activity-c: #d6336c;
+  --activity-bg: #ffe6f0;
+  --activity-ink: #8c1a45;
+
+  --mastery-c: #2f9e44;
+  --mastery-bg: #e2f7e4;
+  --mastery-ink: #1b5e28;
+
+  /* Acento de marca (botón primario, foco) */
+  --brand: #5b5ff5;
+  --brand-2: #8b5cf6;
+  --brand-ink: #ffffff;
+
+  /* Estados de dominio (siempre con etiqueta) */
+  --st-none: #d9d6cc;
+  --st-reinforce: var(--warning-c);
+  --st-progress: var(--relation-c);
+  --st-demonstrated: var(--mastery-c);
+
+  /* Prioridades */
+  --p-fundamental: #e5484d;
+  --p-importante: #e08a00;
+  --p-complementario: #3b5bdb;
+  --p-contextual: #8a8ca3;
+
+  /* Tipografía */
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'DM Sans Variable', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: clamp(1.9rem, 3vw, 2.5rem);
+  --fs-hero: clamp(2.2rem, 4.2vw, 3.4rem);
+
+  /* Forma */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-xl: 26px;
+  --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgb(18 20 43 / 0.06), 0 1px 1px rgb(18 20 43 / 0.04);
+  --shadow-2: 0 8px 24px -10px rgb(18 20 43 / 0.22);
+  --shadow-3: 0 18px 50px -18px rgb(18 20 43 / 0.35);
+
+  /* Espaciado */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms;
+  --t-med: 240ms;
+
+  --sidebar-w: 260px;
+  --read-max: 760px;
+  --content-max: 1160px;
+
+  /* Alias para el explorador del TP (mapeados a la paleta semántica) */
+  --border: 1px solid var(--line);
+  --shadow-pop: var(--shadow-2);
+  --shadow-pop-sm: var(--shadow-1);
+  --line-soft: var(--line);
+  --cobalt: var(--theory-c);
+  --cobalt-deep: var(--theory-ink);
+  --cobalt-soft: var(--theory-bg);
+  --lime: var(--mastery-bg);
+  --lime-deep: var(--mastery-c);
+  --violet: var(--concept-c);
+  --violet-soft: var(--concept-bg);
+  --pink: var(--activity-bg);
+  --pink-deep: var(--activity-c);
+  --yellow: var(--relation-bg);
+  --mint: var(--code-bg);
+  --orange: var(--relation-c);
+  --red: var(--warning-c);
+
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-med: 0ms;
+  }
+}

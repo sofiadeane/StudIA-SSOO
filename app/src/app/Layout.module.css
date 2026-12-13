@@ -1,0 +1,462 @@
+.shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) 1fr;
+  min-height: 100vh;
+}
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  z-index: 100;
+  background: var(--card);
+  padding: 8px 14px;
+  border-radius: var(--r-sm);
+}
+.skip:focus {
+  left: 8px;
+}
+.topbar {
+  display: none;
+}
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  background: var(--night);
+  color: var(--night-ink);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-5) var(--s-4);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--fs-xl);
+  letter-spacing: -0.02em;
+}
+.brand small {
+  display: block;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--fs-xs);
+  letter-spacing: 0;
+  color: var(--night-mute);
+}
+.logo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: conic-gradient(from 200deg, var(--theory-c), var(--concept-c), var(--activity-c), var(--relation-c), var(--code-c), var(--theory-c));
+  color: #fff;
+  font-size: 1.3rem;
+  flex: none;
+}
+.nav {
+  display: grid;
+  gap: 2px;
+}
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: 9px var(--s-3);
+  border-radius: var(--r-md);
+  text-decoration: none;
+  color: var(--night-mute);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  transition:
+    background var(--t-fast),
+    color var(--t-fast);
+}
+.navItem:hover {
+  background: var(--night-2);
+  color: var(--night-ink);
+}
+.active {
+  background: var(--night-3);
+  color: #fff;
+}
+.navIcon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--night-2);
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: #c9b8ff;
+}
+.active .navIcon {
+  background: var(--brand);
+  color: #fff;
+}
+.side {
+  margin-top: auto;
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--night-2);
+  font-size: var(--fs-xs);
+}
+.sideRow {
+  display: flex;
+  justify-content: space-between;
+  color: var(--night-mute);
+}
+.sideRow b {
+  color: #fff;
+}
+.sideBar {
+  height: 6px;
+  border-radius: 99px;
+  background: var(--night-3);
+  overflow: hidden;
+}
+.sideBar span {
+  display: block;
+  height: 100%;
+  background: var(--mastery-c);
+}
+.main {
+  min-width: 0;
+  padding: var(--s-6) clamp(var(--s-4), 4vw, var(--s-8)) var(--s-8);
+  outline: none;
+}
+.main > * {
+  max-width: var(--content-max);
+  margin-inline: auto;
+}
+.loading {
+  display: grid;
+  place-items: center;
+  padding: 80px;
+}
+.spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  border-top-color: var(--brand);
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.scrim {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--s-3) var(--s-4);
+    background: var(--night);
+    color: var(--night-ink);
+  }
+  .brandSm {
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: var(--fs-lg);
+  }
+  .brandSm span {
+    color: var(--night-mute);
+    font-weight: 500;
+  }
+  .menuBtn {
+    border: 1px solid var(--night-3);
+    background: var(--night-2);
+    color: #fff;
+    border-radius: var(--r-sm);
+    padding: 6px 14px;
+    cursor: pointer;
+  }
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(300px, 86vw);
+    z-index: 40;
+    transform: translateX(-100%);
+    transition: transform var(--t-med) var(--ease-out);
+  }
+  .sidebar[data-open='true'] {
+    transform: none;
+  }
+  .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    background: rgb(18 20 43 / 0.45);
+    border: 0;
+  }
+  .main {
+    padding: var(--s-5) var(--s-4) var(--s-7);
+  }
+}
+.sync {
+  font-size: 0.72rem;
+  color: #9ff0e5;
+}
+.sync[data-status='solo-local'] {
+  color: #ffb3b5;
+}
+.sync[data-status='guardando'],
+.sync[data-status='cargando'] {
+  color: var(--night-mute);
+}
+
+/* ── Grilla 3×4 de módulos ── */
+.dotsWrap {
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-2) 0;
+  border-top: 1px solid var(--night-3);
+  border-bottom: 1px solid var(--night-3);
+}
+.dots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s-2);
+  justify-items: center;
+}
+.dot {
+  --p: 0%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  text-decoration: none;
+  background: conic-gradient(var(--mastery-c) var(--p), var(--night-3) 0);
+  transition: transform var(--t-fast);
+}
+.dot::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: var(--night-2);
+}
+.dot span {
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--night-mute);
+}
+.dot[data-started] span {
+  color: #fff;
+}
+.dot[data-full]::before {
+  background: var(--mastery-c);
+}
+.dot[data-full] span {
+  color: #fff;
+  font-size: 0.85rem;
+}
+.dot:hover,
+.dot:focus-visible {
+  transform: scale(1.08);
+}
+.dot:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.dot[aria-current='page'] {
+  box-shadow: 0 0 0 2px var(--night-2), 0 0 0 4px #9ff0e5;
+}
+
+/* ── Temporizador Pomodoro ── */
+.timer {
+  display: grid;
+  gap: var(--s-2);
+  margin-top: calc(-1 * var(--s-3));
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--night-2);
+  font-size: var(--fs-xs);
+}
+.timerClock {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+.timer[data-over] .timerClock {
+  color: #ffd27a;
+}
+.sideBar[data-phase='pausa'] span {
+  background: #9ff0e5;
+}
+.timer[data-over] .sideBar span {
+  background: #ffd27a;
+}
+.timerBtns {
+  display: flex;
+  gap: var(--s-2);
+}
+.timerBtns button,
+.toastBtns button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: var(--r-sm);
+  padding: 4px 10px;
+  border: 1px solid var(--night-3);
+  background: var(--night-3);
+  color: #fff;
+}
+.timerBtns button {
+  white-space: nowrap;
+}
+.timerBtns button:first-child {
+  flex: 1;
+}
+.timerBtns button:hover,
+.toastBtns button:hover {
+  border-color: var(--night-mute);
+}
+.toast {
+  position: fixed;
+  right: var(--s-5);
+  bottom: var(--s-5);
+  z-index: 50;
+  width: min(360px, calc(100vw - 32px));
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border-radius: var(--r-lg);
+  background: var(--night);
+  color: var(--night-ink);
+  box-shadow: var(--shadow-2);
+  border-left: 4px solid #ffd27a;
+  font-size: var(--fs-sm);
+}
+.toast[data-phase='pausa'] {
+  border-left-color: #9ff0e5;
+}
+.toast b {
+  color: #fff;
+}
+.toast p {
+  margin: 0;
+  color: var(--night-mute);
+}
+.toastBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.toastBtns button:first-child {
+  background: #ffd27a;
+  border-color: #ffd27a;
+  color: var(--night);
+}
+@media (max-width: 860px) {
+  .toast {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+/* Puntitos del ciclo de 4 pomodoros */
+.cycle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.cycle i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--night-3);
+}
+.cycle i[data-on] {
+  background: #ff8a7a;
+}
+.cycle b {
+  margin-left: 4px;
+  color: #fff;
+}
+
+/* Pausa larga (cada 4 pomodoros): cambia el color de toda la tarjeta */
+.timer {
+  transition: background var(--t-med), box-shadow var(--t-med);
+}
+.timer[data-long] {
+  background: linear-gradient(160deg, #6d4bd8, #3f2f8f);
+  box-shadow: 0 0 0 1px #b9a4ff inset;
+}
+.timer[data-long] .sideRow {
+  color: #e4dcff;
+}
+.timer[data-long] .sideBar {
+  background: rgb(255 255 255 / 0.18);
+}
+.timer[data-long] .sideBar span,
+.timer[data-long][data-over] .sideBar span {
+  background: #fff;
+}
+.timer[data-long] .cycle i[data-on] {
+  background: #fff;
+}
+.timer[data-long] .timerBtns button {
+  background: rgb(255 255 255 / 0.16);
+  border-color: rgb(255 255 255 / 0.3);
+}
+.timer[data-long] .timerBtns button:first-child {
+  background: #fff;
+  border-color: #fff;
+  color: #3f2f8f;
+}
+.toast[data-long] {
+  border-left-color: #b9a4ff;
+}
+
+/* Temporizador apagado ("para ir a dormir") */
+.timerOff {
+  justify-self: start;
+  font: inherit;
+  font-size: 0.72rem;
+  color: var(--night-mute);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.timerOff:hover {
+  color: #fff;
+}
+.timer[data-long] .timerOff {
+  color: #e4dcff;
+}
+.timer[data-off] {
+  opacity: 0.85;
+}
