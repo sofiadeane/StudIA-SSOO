@@ -1,0 +1,1230 @@
+{
+  "classification_policy": "NotebookLM es auxiliar; solo referencias locales explícitas entran como evidencia trazable",
+  "counts": {
+    "conflicting": 0,
+    "corroborated": 0,
+    "external_only": 0,
+    "pending_review": 69,
+    "single_source": 0,
+    "verified_primary": 46
+  },
+  "evidence": [
+    {
+      "classification": "verified_primary",
+      "evidence_id": "0069bb2420b1be134756",
+      "line": 112,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:05:00",
+        "video_ordinal": 152
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución de ejercicios prácticos de sincronización de procesos coordinados mediante código en C y llamadas POSIX (sem\\_wait, sem\\_post) Video 152, 00:05:00 \\- 00:45:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-5759f1cd8eac17f5b3ac60f5",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Práctica - Concurrencia (ejercicio 8) [QlmxLmbn4Dg].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "03f548919080388b2d19",
+      "line": 58,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:30:00",
+        "video_ordinal": 149
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Matriz comparativa de aislamiento de recursos entre procesos e hilos Video 001, 00:22:15; Video 149, 00:30:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-0382fee4e836dd75dcf0ae4d",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Procesos (Parte 2) (Jueves noche) [6ekhmVgRvI4].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "056249a8f3db46d9b370",
+      "line": 26,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Solución en fuente**: No provista en el PDF (se infiere de la teoría de la cátedra) 2\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "06478c1bec15aae3c206",
+      "line": 265,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "01:10:00",
+        "video_ordinal": 165
+      },
+      "reference": "* En la clase de repaso práctica del *Martes Noche* Video 165 — Clase de repaso práctica (Martes noche), Turno: martes noche, Timestamp: 01:10:00, se señala que si no se especifica un criterio de desempate en la consigna, el alumno puede optar por el criterio de PID menor, siempre que se deje explícitamente aclarado el supuesto en la resolución.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-c2895d5b50d622beddfc30ab",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase de repaso práctica (Martes noche) [OZu3mYhFW1c].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "06479e56ed1dc06f5fd8",
+      "line": 32,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* Final variante s/f (finales.pdf, Pág. 23, Ej. Teoría 1.1) 6",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "086a0b4886c8d528d48d",
+      "line": 26,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Concepto de Proceso:** Programa en ejecución, entidad activa vs. binario pasivo en disco. Estructura de memoria del proceso: Código/Texto, Datos estáticos/globales, Heap (memoria dinámica) y Stack/Pila (variables locales y llamadas).",
+      "report": "reports/notebooklm/raw/corpus de clases.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "0a871457f6b3115e0968",
+      "line": 99,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Penales del Dibu\"**: Final Resumen.pdf (Pág. 2, Ej. 2\\) 16",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "0e9aad4623c3c0e82842",
+      "line": 53,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1197b02dc39ee1652806",
+      "line": 22,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Interrupciones y Llamadas al Sistema (Syscalls),\"Mecanismo de hardware/software para alterar el flujo de ejecución normal del procesador para atender eventos del sistema o solicitudes de usuario 1, 6.\",Alta,\"Interrupt Dispatch Handler (IDH), Interrupciones enmascarables/no enmascarables, TRAP, Excepción 6.\",\"Ciclo de instrucción (Búsqueda, Decodificación, Ejecución) 1, 5, 6.\",\"Salvado de contexto en pila del sistema, cambio de modo usuario a kernel 1, 6.\",\"Análisis teóricos sobre si una syscall o interrupción implica siempre cambio de modo o cambio de proceso 1, 2, 6.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 2\\) 41; Resumen.pdf 1, 6; finales.pdf 2, 6.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1272f6d5514c11179650",
+      "line": 3,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "El presente inventario auxiliar clasifica y analiza los contenidos enseñados por la cátedra a partir de los documentos oficiales del programa, guías de ejercicios, resúmenes teóricos y exámenes finales recopilados 1-52.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1276bd6dda81b7ef30a5",
+      "line": 119,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Problema B: Detección de Deadlocks en Pseudocódigo con Espera Activa** (finales.pdf, Pág. 2, Ej. 1\\) 16",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "13e5d536ddf169a718e7",
+      "line": 49,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "5. **Instancia 3**: Final \"Constructora SRL\" (finales.pdf, Pág. 22, Ej. Práctico 1\\) 9",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1609c1eebe75e2436875",
+      "line": 69,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Instancia 4**: Final variante s/f (finales.pdf, Pág. 26, Ej. Práctico 1\\) 13",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "162b3270b8acfe17ef81",
+      "line": 27,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Procesos y Estructura de Memoria,\"Programa en ejecución caracterizado por una secuencia de instrucciones, estado actual y recursos asociados 1, 42\\. Representado por la Imagen de Proceso (PCB, Stack Usuario, Stack Sistema, Code/Data, Heap) 1.\",Alta,\"Process Control Block (PCB), PID, Cambio de Contexto, Multiprogramación 1, 42.\",\"Concepto de programa y memoria principal 1, 3, 42.\",\"Transiciones de estado; creación de procesos mediante fork() y sincronización con waitpid() 1, 23.\",\"Ejercicios teóricos sobre qué elementos comparte un proceso padre/hijo tras un fork() 1, 23.\",Teoría y Práctica,programa sintetico y analitico.pdf (Pág. 3\\) 42; Resumen.pdf 1; finales.pdf 23\\.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "1639ddc3b9da362250d2",
+      "line": 85,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:20:00",
+        "video_ordinal": 170
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Construcción paso a paso de Diagramas de Gantt para conjuntos de procesos con tiempos de llegada y ráfagas heterogéneos Video 023, 00:35:00; Video 147, 00:50:00; Video 170, 00:20:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-03d4da68a7d79ca2b66c928e",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase memoria fisica (martes noche) [QPGcfhPOdiE].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "16819a18ebcedb8d4446",
+      "line": 218,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:42:10",
+        "video_ordinal": 154
+      },
+      "reference": "* **Superficial / Mencionado:** Inversión de Prioridades y Protocolo de Herencia de Prioridad (*Priority Inheritance Protocol*) Video 154, 00:42:10.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-cedbc59db2b7345652ac3b05",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase breve de Sistemas de Tiempo Real (martes noche) [tYMHiStls5o].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "17c2284f61ce38584f13",
+      "line": 268,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:15:20",
+        "video_ordinal": 186
+      },
+      "reference": "* En las resoluciones prácticas de parciales Video 186 — Resolución (a nivel general) de la práctica del 1er Parcial, Timestamp: 00:15:20, se resuelve incorporando explícitamente un intervalo de tiempo (\\\\\\\\(C\\_{switch} \\= 1\\\\\\\\)) entre cada proceso, lo cual desplaza los tiempos de fin, respuesta y espera de todos los procesos subsiguientes.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-6db1165dc29611d0431e8d05",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Resolución (a nivel general) de la práctica del 1er Parcial [KtY1OI4Jrvw].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "190c503584c40465cbb2",
+      "line": 61,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Sistema de Archivos FAT (FAT16 / FAT32),\"Sistema basado en una Tabla de Asignación de Archivos (File Allocation Table) con asignación enlazada centralizada mediante clusters 1, 15, 20, 21.\",Muy Alta,\"Clusters, Entradas FAT, Directorio Raíz, Fragmentación Interna en Clusters 1, 15, 20, 21.\",\"Métodos de asignación de espacio libre 1, 3, 48.\",\"Recorrido de cadenas de clusters en la tabla FAT y cálculo del tamaño del volumen FAT 1, 15, 20, 21.\",\"Comparativas numéricas entre accesos a disco en FAT vs EXT2/UFS para el mismo archivo 1, 2, 15, 20, 21.\",Práctica,\"programa sintetico y analitico.pdf (Pág. 6\\) 48; SSOO for dummies.pdf 3; finales.pdf 2, 15, 20, 21.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "192d955d8f5e5f289c34",
+      "line": 71,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "195514cc9a39d912beae",
+      "line": 249,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 120
+      },
+      "reference": "* Las clases teóricas de Filesystem Video 035, Video 082, Video 120 explican la estructura del inodo de forma conceptual (punteros directos e indirectos).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-1cefe07c322a54ca63bb338a",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Deadlock (martes noche) [hafMttF0650].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1997d53512663711f495",
+      "line": 141,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "2. **Localización**: finales.pdf, Pág. 40, Ejercicio Práctico 1 22\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1b38efb56c3ec0ebb07a",
+      "line": 48,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "\"Paginación, Segmentación y Sistemas Mixtos\",\"Esquemas de organización de memoria. Paginación divide en bloques de tamaño fijo (páginas/marcos); Segmentación divide en bloques de tamaño variable lógicos 1, 3, 46.\",Muy Alta,\"Tabla de Páginas, Tabla de Segmentos, Segmentación Paginada, Paginación Jerárquica/Multinivel 1, 15, 46.\",\"Espacio de direcciones lógicas y físicas 1, 3, 46.\",\"Traducción de dirección lógica (Número de Página / Desplazamiento) a dirección física (Marco / Desplazamiento) 1, 15, 46.\",\"Ejercicios numéricos de conversión Hexadecimal/Binaria de direcciones lógicas a físicas en paginación multinivel 1, 2, 15.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 5-6) 46, 47; Resumen.pdf 1, 15; finales.pdf 2, 15.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "1bd02eccff9c6b10c0eb",
+      "line": 20,
+      "locator": {
+        "kind": "page",
+        "page_number": 4
+      },
+      "reference": "* Final 26/05/2022 (finales.pdf, Pág. 4, Ej. Teoría 1.4) 2",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md",
+      "source_id": "src-3171da8ae00722820f17e439",
+      "source_path": "sources/shared/finales/Final 2022-05-26.pdf"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "1d8c7a4c84a4570c27e2",
+      "line": 249,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 82
+      },
+      "reference": "* Las clases teóricas de Filesystem Video 035, Video 082, Video 120 explican la estructura del inodo de forma conceptual (punteros directos e indirectos).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-84c6ab7077b340702528f58c",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3) [JxDKC9NGsIo].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "1e21a592c1a286f31d4f",
+      "line": 267,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:20:00",
+        "video_ordinal": 24
+      },
+      "reference": "* En las clases teóricas de planificación Video 024, Timestamp: 00:20:00, los diagramas de Gantt se grafican asumiendo un tiempo de cambio de contexto nulo (\\\\\\\\(C\\_{switch} \\= 0\\\\\\\\)).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-7ca59ddc8a3ef9786c920d12",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 11 - Parte 2⧸3 - Filesystem (2⧸5) [ZrzVGbnxyd4].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "1f732b4c70eccc1fa220",
+      "line": 35,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Algoritmos de Planificación de CPU,\"Políticas para decidir qué proceso ingresa a la CPU de la cola de Listos 1, 18, 19, 43.\",Muy Alta,\"FIFO / FCFS, SJF (con/sin desalojo), Round Robin (RR), Virtual Round Robin (VRR), HRRN, Colas Multinivel (MLF) 1, 18, 19, 43.\",\"Ráfagas de CPU y E/S, concepto de desempate en colas 1, 18, 20.\",\"Cálculo de tiempos acumulados, respuesta, estimación de ráfagas \\\\\\\\(EST\\_{N+1} \\= \\\\alpha \\\\cdot TE\\_N \\+ (1-\\\\alpha) \\\\cdot EST\\_N\\\\\\\\) 1, 20, 21.\",\"Trazado completo de Diagramas de Gantt identificando algoritmos a partir de trazas de ejecución 1, 2, 18-21, 41, 42.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 4\\) 43; Resumen.pdf 1, 18-21; finales.pdf 2, 41, 42.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "22ce58d140df87174a39",
+      "line": 59,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "26a8f8e14ea2ba2c7a9d",
+      "line": 20,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "28ff29098d0629d4657f",
+      "line": 47,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Memoria Principal y Punteros,\"Gestión de direcciones de memoria físicas/lógicas. Uso de punteros y asignación dinámica (malloc, free, calloc) 1, 3.\",Media,\"Stack, Heap, Data/Code, Fragmentación interna/externa 1, 3.\",\"Arquitectura de memoria y registros de CPU 1, 3, 5.\",\"Traducción de direcciones y asignación continua/particionada 1, 3, 46.\",\"Ejercicios teóricos de cálculo de límites y desplazamientos en memoria real 1, 3.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 5\\) 46; Resumen.pdf 1, 3; SSOO for dummies.pdf 3.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "298eefba7d22b87b763d",
+      "line": 45,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "1. **Instancia 1**: Final variante s/f (finales.pdf, Pág. 11, Ej. Práctico 2\\) 8",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "314e94e7272b26e1f6d2",
+      "line": 8,
+      "locator": {
+        "kind": "page",
+        "page_number": 4
+      },
+      "reference": "* Final 26/05/2022 (finales.pdf, Pág. 4, Ej. Teoría 1.2) 2",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md",
+      "source_id": "src-3171da8ae00722820f17e439",
+      "source_path": "sources/shared/finales/Final 2022-05-26.pdf"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "32afb92ae7158240877d",
+      "line": 85,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:50:00",
+        "video_ordinal": 147
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Construcción paso a paso de Diagramas de Gantt para conjuntos de procesos con tiempos de llegada y ráfagas heterogéneos Video 023, 00:35:00; Video 147, 00:50:00; Video 170, 00:20:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-4bf44e5f43c1ed3d55785b8b",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Planificación (jueves noche) [OOlMirpEvEc].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "358c5258bd317d25173d",
+      "line": 160,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:40",
+        "video_ordinal": 177
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Traducción numérica de direcciones de memoria en hexadecimal/decimal y simulación paso a paso de reemplazo de páginas en cadenas de referencia Video 177, 00:00:40; Video 178, 00:00:30 \\- 00:50:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-c7f1fa69ff26d0c00a21c93e",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica de Memoria 1⧸2 [owutx0LRIe0].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "366d745daa91da6f85e1",
+      "line": 49,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Memoria Virtual y Reemplazo de Páginas,\"Permite ejecutar procesos cuyo tamaño excede la RAM mediante paginación por demanda 1, 46\\. Administra fallos de página (page faults) y área de intercambio (swap) 1, 46.\",Muy Alta,\"TLB (Translation Lookaside Buffer), Page Fault, Conjunto Residente, Thrashing (Sobrepaginación), Sustitución Local/Global 1, 15, 46.\",\"Paginación simple y estructuras de almacenamiento secundario 1, 3, 46.\",\"Algoritmos de Reemplazo: FIFO, LRU, Clock, Óptimo. Actualización de TLB y Bitmaps de marcos 1, 15, 46.\",\"Trazas de referencias a páginas evaluando aciertos/fallos en TLB, fallos de página y estado de marcos en RAM 1, 2, 15, 16.\",Práctica,\"programa sintetico y analitico.pdf (Pág. 5-6) 46, 47; Resumen.pdf 1, 15; finales.pdf 2, 15, 16.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "37f3e974e4e4a10abbca",
+      "line": 246,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 150
+      },
+      "reference": "* En la clase del *Martes Noche* Video 001, Video 150, el docente profundiza en el nivel de implementación de los hilos ULT vs. KLT a nivel de registros de CPU, cambiando el contexto en espacio de usuario mediante manipulación de la pila sin realizar llamadas al sistema.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-478a395b364e2b94b301b3d1",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Procesos 1C2023 [3AcyLlIHGNQ].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "3bb15d043977aae77c8e",
+      "line": 20,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:32:10",
+        "video_ordinal": 14
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Diagramado del flujo paso a paso de una *syscall*: ejecución en espacio de usuario \\\\\\\\(\\\\rightarrow\\\\\\\\) disparo de interrupción de software \\\\\\\\(\\\\rightarrow\\\\\\\\) cambio a modo kernel \\\\\\\\(\\\\rightarrow\\\\\\\\) atención en tabla de vectores de interrupción \\\\\\\\(\\\\rightarrow\\\\\\\\) retorno a modo usuario Video 008, 00:57:26; Video 014, 00:32:10.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-121e28354bfefb684f484a18",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 1 - Parte 2⧸3 - Conceptos de HW [sGY9ywIJf0k].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "3d2a2a8a942bb2de167f",
+      "line": 63,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Instancia 1**: Final variante s/f (finales.pdf, Pág. 11, Ej. Práctico 1\\) 8",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "3ebe8eacb21e4cab182e",
+      "line": 257,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:45:10",
+        "video_ordinal": 148
+      },
+      "reference": "* En la clase del *Martes Noche* Video 148 — Clase Planificación (parte 2\\) y Hilos (martes noche), Turno: martes noche, Timestamp: 00:45:10, se aclara explícitamente que si la ráfaga de CPU de un proceso finaliza en el mismo instante exacto en que vence el quantum de Round Robin, el proceso pasa al estado Bloqueado o Terminado sin ingresar a la cola de listos por desalojo.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-9e783c003c06c788bb27302c",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Planificación (parte 2) y Hilos (martes noche) [PkA6ImCcs3Q].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "4947248b97d8a3a03993",
+      "line": 255,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "01:14:36",
+        "video_ordinal": 30
+      },
+      "reference": "* En la *Clase 14 de E/S* Video 030 — Clase 14 \\- E/S \\- Teoría/Práctica, Timestamp: 01:14:36, se brinda una aclaración puntual sobre el comportamiento de LOOK: *\"LOOK no avanza obligatoriamente hasta el extremo físico del disco como SCAN; si no hay más solicitudes pendientes en la dirección actual, invierte su sentido de recorrido inmediatamente\"*.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-8a13dd8e2d00a4f9c35f454b",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 14 - E⧸S - Teoria⧸Práctica [SVxZ0e1pY3w].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "498c319c4e29d2d2b76f",
+      "line": 40,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Condiciones de Carrera y Sección Crítica,\"Ocurre cuando múltiples procesos/hilos modifican datos compartidos y el resultado depende del orden de ejecución 1, 31\\. La sección crítica debe garantizar exclusión mutua 1, 31.\",Muy Alta,\"Exclusión mutua, Espera limitada, Secciones críticas, Espera activa vs. Bloqueo 1, 31, 32.\",\"Conceptos de hilos, procesos y memoria compartida 1, 24, 31.\",\"Soluciones por SW (Peterson, Dekker), HW (Test\\&Set, Deshabilitar interrupciones) y SO (Semáforos, Monitores) 1, 31, 32.\",\"Pseudocódigo para corregir fallos de concurrencia o explicar condiciones necesarias 1, 2, 31, 32, 51.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 4-5) 44, 45; Resumen.pdf 1, 31, 32; finales.pdf 2, 51.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "4b6ca39391940c31fefd",
+      "line": 38,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:35:10",
+        "video_ordinal": 155
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Análisis de traza de ejecución de código en C utilizando fork() (evaluación del valor de retorno: 0 en el hijo, PID del hijo en el padre, \\<0 en caso de error) y construcción del árbol de procesos resultante Video 018, 00:42:15; Video 155, 00:35:10.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-159c87e4ebaca1cb1167de39",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase de Hilos y Arq. De Kernels (jueves noche) [1eAMiRUOk4o].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "4bf80c6b3a34f2cffaab",
+      "line": 85,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Macarena\"**: Final Resumen.pdf (Pág. 1, Ej. 3\\) 1",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "50c37f4cd4455e138a0f",
+      "line": 34,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Niveles de Planificación,\"Clasificación según el plazo de decisión: Largo Plazo (Admisión / Grado de multiprogramación), Mediano Plazo (Swapping), Corto Plazo (Dispatching / CPU) 1, 16, 17, 43.\",Alta,\"Grado de multiprogramación, Quantum, Ráfagas CPU/IO bound, Desalojo (Apropiativo) 1, 16, 17, 43.\",\"Estados de procesos y colas de listos/bloqueados 1, 14, 16.\",\"Criterios de decisión (Throughput, Tiempo de espera, Minimizar Starvation/Overhead) 1, 16, 17.\",\"Comparativas entre planificadores en preguntas teóricas de examen 1, 2, 48.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 4\\) 43; Resumen.pdf 1, 16, 17; finales.pdf 2, 48.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "52ea38e4f03bf627971b",
+      "line": 15,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Solución en fuente**: No se incluye resolución explícita oficial en las fuentes (se debe responder según la teoría de la cátedra) 2\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "553f78f5445b2fb5a316",
+      "line": 33,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "57ff3993d2c9ee52a4f7",
+      "line": 44,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Concepto de Hilo:** Unidad mínima de ejecución programable dentro de un proceso (proceso ligero / *lightweight process*).",
+      "report": "reports/notebooklm/raw/corpus de clases.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "587ff8decd9ec89c7b5b",
+      "line": 67,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Seguridad y Mecanismos de Control de Acceso,\"Protección de recursos frente a accesos no autorizados mediante autenticación y permisos sobre archivos/procesos 23, 49, 50.\",Baja,\"Lista de Control de Acceso (ACL), Matriz de Acceso, Propietario/Grupo/Universo, Escalado de Privilegios 23, 49, 50.\",\"Modos de ejecución de CPU y permisos en el sistema de archivos 1, 23, 49.\",\"Validación de matriz de permisos y verificación de privilegios en Syscalls 1, 23, 49.\",\"Preguntas teóricas sobre comparación de granularidad de permisos entre Unix y ACL en UFS 1, 23.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 7\\) 49, 50; finales.pdf 23.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "5a78484104de643f0480",
+      "line": 134,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:44",
+        "video_ordinal": 110
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución numérica completa de matrices del Banquero para determinar si una solicitud de recursos dada ubica al sistema en un estado seguro o inseguro Video 110, 00:00:44; Video 175, 00:00:40 \\- 01:10:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-ea108f5a8e372eea9d6409e1",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2) [EsYfHuYGHjo].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "6172f9013eb90724341e",
+      "line": 247,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 149
+      },
+      "reference": "* En la clase del *Jueves Noche* Video 149, Video 173, el enfoque es complementario y orientado a diagramas de bloques funcionales, detallando las ventajas relativas de los modelos 1:1 y N:1 ante operaciones de I/O bloqueantes.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-0382fee4e836dd75dcf0ae4d",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Procesos (Parte 2) (Jueves noche) [6ekhmVgRvI4].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "6c2efd1479d0e4cfa80e",
+      "line": 55,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Planificación de Discos Magnéticos,\"Ordenamiento de peticiones de lectura/escritura en discos mecánicos HDD para minimizar el tiempo de búsqueda del cabezal 1, 12, 47.\",Baja,\"Pistas, Sectores, Cilindros, Tiempo de Búsqueda (Seek Time) 1, 12, 47.\",\"Estructura física de dispositivos de almacenamiento 1, 3, 47.\",\"Algoritmos de disco: FCFS, SSTF, SCAN, C-SCAN, NSTEP-SCAN, NSTEP-CSCAN 1, 12, 31, 47.\",\"Resolución de secuencias de acceso a pistas contando movimientos totales del cabezal 1, 12, 31.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 6\\) 47; finales.pdf 12, 31.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "6f37c755c407e9b16acb",
+      "line": 140,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "1. **Instancia**: Final variante s/f (finales.pdf, Pág. 40, Ej. Práctico 1\\) 22",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "6f7c2f7e4b8c2e314f0d",
+      "line": 21,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* Final variante s/f (finales.pdf, Pág. 10, Ej. Teoría 1.2) 5",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "72ec9fced4c33cf18c9f",
+      "line": 228,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* *Programación en C y Posix:* Uso de la librería so-commons-library, Sockets TCP/IP POSIX, serialización/deserialización de estructuras, hilos POSIX (pthread\\_create), mutex (pthread\\_mutex\\_t) y semáforos (sem\\_t).",
+      "report": "reports/notebooklm/raw/corpus de clases.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "73f8a64ff0e8a866c118",
+      "line": 134,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:40",
+        "video_ordinal": 175
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución numérica completa de matrices del Banquero para determinar si una solicitud de recursos dada ubica al sistema en un estado seguro o inseguro Video 110, 00:00:44; Video 175, 00:00:40 \\- 01:10:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-9cf9af1c2c211c8db1e3b015",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica de Deadlock 1⧸2 [Lb6SBLTwh0s].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "7c9baa13f7e172953c22",
+      "line": 270,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:50:06",
+        "video_ordinal": 71
+      },
+      "reference": "* En las clases teóricas de Deadlock Video 071, Timestamp: 00:50:06, el Algoritmo del Banquero se demuestra aplicando directamente la matriz de Necesidad (\\\\\\\\(Need \\= Max \\- Allocation\\\\\\\\)).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-86a9048ee7f988b514ad96f3",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 5 - Deadlock (1⧸1) [fA5hQwXLiQE].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "7ee511306524dbfc5fcb",
+      "line": 51,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "7. **Instancia 4**: Final variante s/f (finales.pdf, Pág. 34, Ej. Práctico 2\\) 10",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "8108ef07cdfae770b569",
+      "line": 235,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:02:00",
+        "video_ordinal": 186
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución paso a paso de consignas de parciales integradores Video 186, 00:02:00; Video 187, 00:05:00; Video 188, 00:01:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-6db1165dc29611d0431e8d05",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Resolución (a nivel general) de la práctica del 1er Parcial [KtY1OI4Jrvw].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "8261126660e4ef306b1e",
+      "line": 58,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:22:15",
+        "video_ordinal": 1
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Matriz comparativa de aislamiento de recursos entre procesos e hilos Video 001, 00:22:15; Video 149, 00:30:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-14d4216d438ed55add2d114a",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase - Hilos y Arq. Kerneles (Martes noche) [nYomQBKYYhI].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "85d14c1117be1eaec74f",
+      "line": 160,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:30",
+        "video_ordinal": 178
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Traducción numérica de direcciones de memoria en hexadecimal/decimal y simulación paso a paso de reemplazo de páginas en cadenas de referencia Video 177, 00:00:40; Video 178, 00:00:30 \\- 00:50:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-783aca3d20baa54ae6e34fa3",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica de Memoria 2⧸2 [jW2RSHE-qS8].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "86aab0124f650efee565",
+      "line": 28,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Modelo de Estados de Procesos,Ciclo de vida del proceso modelado en esquemas teóricos de 7 estados (incluyendo estados suspendidos) o simplificados de 5/3 estados para la práctica 1.,Alta,\"Estados: New, Ready, Running, Blocked, Exit, Ready/Suspended, Blocked/Suspended 1.\",Conceptos de memoria secundaria y Swapping 1.,\"Transiciones entre estados gestionadas por planificadores de corto, mediano y largo plazo 1.\",\"Justificación de transiciones permitidas (ej. por qué un proceso no pasa directo de Blocked a Running) 1, 2.\",Teoría,programa sintetico y analitico.pdf (Pág. 3\\) 42; Resumen.pdf 1; finales.pdf 2\\.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "87f0707ec76b636b766c",
+      "line": 29,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Hilos (ULT vs. KLT) y Jacketing,\"Unidad básica de utilización de CPU 1\\. Hilos a Nivel Usuario (ULT) son gestionados por biblioteca sin que el SO los reconozca; Hilos a Nivel Kernel (KLT) son administrados por el SO 1, 22.\",Alta,\"Thread Control Block (TCB), Biblioteca de hilos, Multithreading, Jacketing, Conmutación de hilos 1, 22, 24.\",\"Concepto de proceso e imagen de proceso 1, 22.\",\"Planificación multinivel de hilos (Biblioteca planifica ULTs; SO planifica KLTs/Procesos) 1, 2, 24.\",\"Diagramas de Gantt combinando hilos ULT/KLT, evaluando el impacto de E/S bloqueantes y la técnica de Jacketing 1, 2, 24, 28-30.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 3\\) 42; Resumen.pdf 1, 22, 24; finales.pdf 2, 28-30.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "8ad4b6c764f4422aad44",
+      "line": 31,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* Final variante s/f (finales.pdf, Pág. 18, Ej. Teoría 1.2) 7",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "9051309a52f7cc01f528",
+      "line": 250,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 180
+      },
+      "reference": "* Las clases de práctica de la comisión *K3572/73/74* Video 179, Video 180 complementan esto desarrollando el algoritmo matemático paso a paso para calcular cuántos bloques de datos e indirectos requiere un archivo de 5 MB con bloques de 1 KB y punteros de 4 bytes.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-d0c75fba6c1391bbfe429c36",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) [Vcbo1XygNs4].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "9078576405659e45765e",
+      "line": 66,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "908253123519cd8672f1",
+      "line": 128,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "1. **Instancia**: Final variante s/f (finales.pdf, Pág. 41, Ej. Práctico 1\\) 21",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "961a35c256305f25c316",
+      "line": 59,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "15. **Solución en fuente**: En Pág. 22/23 se detallan los pasos de cálculo de capacidad teórica y real 6, 9\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "96643bb74ed7a6a66c6c",
+      "line": 65,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Instancia 2**: Final variante s/f (finales.pdf, Pág. 13, Ej. Práctico 1\\) 11",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "96d18f82b97f438b030d",
+      "line": 87,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Patrón Abstracto PA-PB-PC-PD\"**: Final variante s/f (finales.pdf, Pág. 18, Ej. Práctico 2\\) 7",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "98df2d76219f1b654e9e",
+      "line": 110,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Problema B: Algoritmo Clock / LRU con Trazas de Referencias y Estado de Marcos** (finales.pdf, Pág. 29, Ej. Práctico 2\\) 18",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "a103ac4d086add1185a4",
+      "line": 81,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Messi\"**: Final variante s/f (finales.pdf, Pág. 9, Ej. Práctico 1\\) 14",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "a2b3f266d8ea28cf6d4e",
+      "line": 85,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:35:00",
+        "video_ordinal": 23
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Construcción paso a paso de Diagramas de Gantt para conjuntos de procesos con tiempos de llegada y ráfagas heterogéneos Video 023, 00:35:00; Video 147, 00:50:00; Video 170, 00:20:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-205812308560ec16bc2aeca1",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 11 - Parte 2⧸2 - Memoria virtual [4eH-eQxyejA].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "a341c80f8ddf49c6ecb6",
+      "line": 42,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Deadlock (Interbloqueo),\"Situación en la cual un conjunto de procesos se encuentra bloqueado esperando por recursos que otros procesos del mismo conjunto retienen 1, 35.\",Muy Alta,\"Condiciones de Coffman (Mutua Exclusión, Retención y Espera, Sin Desalojo, Espera Circular) 1, 35.\",\"Recursos compartidos y grafos de asignación 1, 35, 37.\",\"Grafos de Asignación de Recursos (RAG), Algoritmo del Banquero (Evasión), Detección mediante matrices 1, 35, 37-39, 49.\",\"Graficar grafos RAG, verificar presencia de ciclos y aplicar estrategias (Prevención vs Evasión vs Detección) 1, 2, 35-39, 49, 52.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 5\\) 45; Resumen.pdf 1, 35, 37-39; finales.pdf 2, 36, 37, 49, 52.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "a68b0d8e0665403f1e81",
+      "line": 60,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Estructuras de File System (UNIX / EXT / UFS),\"Organización jerárquica de archivos basada en nodos de índice (Inodos). Asignación indexada combinando punteros directos e indirectos 1, 8, 14, 15, 24, 48.\",Muy Alta,\"Inodo, Punteros Directos/Indirectos (Simples, Dobles, Triples), Bloque de datos, Bitmap de bloques/inodos 1, 8, 14, 15, 24.\",\"Concepto de bloque y organización en almacenamiento secundario 1, 3, 48.\",\"Cálculo de capacidad máxima teórica y real de archivos y volúmenes FS 1, 8, 14, 15, 24.\",\"Cálculos numéricos de tamaño máximo de archivo, bloques administrativos requeridos y accesos a disco para leer rangos de bytes 1, 2, 8, 14, 15, 24.\",Práctica,\"programa sintetico y analitico.pdf (Pág. 6\\) 48; Resumen.pdf 1; finales.pdf 2, 8, 14, 15, 24.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "ab7828322a916733e137",
+      "line": 182,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:15:00",
+        "video_ordinal": 28
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Cálculos numéricos de cantidad de bloques de datos e indirectos requeridos para almacenar archivos de determinado tamaño (ej. 5 MB) según el tamaño de bloque e inodo Video 028, 00:15:00; Video 179, 00:00:40 \\- 00:50:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-7676371bbd2cbd7d1c36803c",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 13 - Parte 1⧸2 - Práctica de FS [kmSN-dPhBqQ].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "b0da3e56f7a78107a156",
+      "line": 201,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:55:00",
+        "video_ordinal": 30
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Ejercicios numéricos de conteo de cilindros recorridos por el cabezal para secuencias de peticiones de disco Video 030, 00:55:00 \\- 01:15:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-8a13dd8e2d00a4f9c35f454b",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 14 - E⧸S - Teoria⧸Práctica [SVxZ0e1pY3w].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "b11476380d4a9a2bc2e6",
+      "line": 47,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "3. **Instancia 2**: Final variante s/f (finales.pdf, Pág. 23, Ej. Práctico 1\\) 6",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "b12cebeaddd320640e71",
+      "line": 72,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Máquinas Virtuales y Contenedores,\"Abstracción del hardware subyacente para permitir la ejecución de múltiples entornos operativos independientes 50, 51.\",Baja,\"Hypervisor (Tipo 1 y Tipo 2), Paravirtualización, Aislamiento de procesos, Contenedores 50, 51.\",\"Modos de ejecución, memoria virtual y arquitectura del Kernel 1, 3, 50.\",\"Intercepción de instrucciones privilegiadas por el Hypervisor 50, 51.\",\"Cuestionarios o preguntas teóricas sobre ventajas de la virtualización a nivel SO vs Hypervisor 50, 51.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 7-8) 50, 51.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "b247aa147763d2d2bbd1",
+      "line": 129,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "2. **Localización**: finales.pdf, Pág. 41, Ejercicio Práctico 1 21\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "b44b72b20dc3a75c2073",
+      "line": 235,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:01:00",
+        "video_ordinal": 188
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución paso a paso de consignas de parciales integradores Video 186, 00:02:00; Video 187, 00:05:00; Video 188, 00:01:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-97341989d699d0c34edd82b7",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Resolución 1er Parcial [v4MSSl6qFEQ].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "bb9af75abf5a8296d168",
+      "line": 12,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Entrada/Salida**: En el programa analítico abarca RAID y planificaciones de HDD/SSD 47, pero en los exámenes se evalúa predominantemente como tiempos de ráfagas en diagramas de Gantt, mecanismos de DMA o llamadas a E/S síncronas/asíncronas 1, 2, 9, 28\\.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "bbc5b904d13d8b308145",
+      "line": 246,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 1
+      },
+      "reference": "* En la clase del *Martes Noche* Video 001, Video 150, el docente profundiza en el nivel de implementación de los hilos ULT vs. KLT a nivel de registros de CPU, cambiando el contexto en espacio de usuario mediante manipulación de la pila sin realizar llamadas al sistema.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-14d4216d438ed55add2d114a",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase - Hilos y Arq. Kerneles (Martes noche) [nYomQBKYYhI].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "bec8910c0bd14f111f7c",
+      "line": 46,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "c1439fb25ee6146676ef",
+      "line": 219,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:25:00",
+        "video_ordinal": 154
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Construcción de cronogramas de ejecución temporales para tareas periódicas concurrentes bajo RMS y EDF Video 153, 00:20:00; Video 154, 00:25:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-cedbc59db2b7345652ac3b05",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase breve de Sistemas de Tiempo Real (martes noche) [tYMHiStls5o].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "c1cc24e52ae4781a7d40",
+      "line": 83,
+      "locator": {
+        "kind": "page",
+        "page_number": 28
+      },
+      "reference": "* **Variante \"Música Queen\"**: Final 25/02/2025 (finales.pdf, Pág. 28, Ej. Práctico 1\\) 3",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md",
+      "source_id": "src-afc817f86f3cf2b05b00d550",
+      "source_path": "sources/shared/finales/Final 2025-02-25.pdf"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "c2de99b8ea20056eb1b8",
+      "line": 9,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* Final variante s/f (finales.pdf, Pág. 10, Ej. Teoría 1.4) 5",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "c3a10ea3842e2c0daac0",
+      "line": 13,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Contradicciones / Ambigüedades detectadas en fuentes**:",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "c952fc8b313d762b666a",
+      "line": 37,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Solución en fuente**: Evaluada mediante criterio Falso directo 7\\.",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "ca819faabdf4d6e6bdf4",
+      "line": 97,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Manejo de Automóvil \\- Chano\"**: Final variante s/f (finales.pdf, Pág. 44, Ej. Práctico) 15",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "cac8527bbabea6e4e5da",
+      "line": 38,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:42:15",
+        "video_ordinal": 18
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Análisis de traza de ejecución de código en C utilizando fork() (evaluación del valor de retorno: 0 en el hijo, PID del hijo en el padre, \\<0 en caso de error) y construcción del árbol de procesos resultante Video 018, 00:42:15; Video 155, 00:35:10.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-677cbedd2b98bd30cc4ee92a",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 10 - Parte 1⧸3 - Memoria [8MtvrP0nH8I].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "cc754f916da734747977",
+      "line": 117,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Problema A: Verificación de Condiciones de Coffman y Algoritmo del Banquero** (finales.pdf, Pág. 14, Ej. Práctico 1\\) 20",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "ce10db88a4fe869919e0",
+      "line": 235,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:05:00",
+        "video_ordinal": 187
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Resolución paso a paso de consignas de parciales integradores Video 186, 00:02:00; Video 187, 00:05:00; Video 188, 00:01:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-182d8daf846def4de8e41cab",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Resolución (a nivel general) de la práctica del 2do Parcial [VF3Kqz1lKjA].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "d00f95fa37a924f1a897",
+      "line": 95,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Variante \"Red Social Z\"**: Resumen.pdf (Pág. 1, Ej. Práctico) 1",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "d06c5061a853e794bb5d",
+      "line": 108,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Problema A: Paginación Multinivel y Tamaño de Tablas** (finales.pdf, Pág. 39, Ej. Práctico 2\\) 17",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "d0f2bb94136ecacbb2a7",
+      "line": 264,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:40:00",
+        "video_ordinal": 23
+      },
+      "reference": "* En algunas grabaciones generales Video 023, Timestamp: 00:40:00, ante un empate de tiempo de ráfaga o llegada entre dos procesos en SJF/SRTF, se adopta por convención el orden FCFS (orden en que fueron presentados en la tabla).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-205812308560ec16bc2aeca1",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 11 - Parte 2⧸2 - Memoria virtual [4eH-eQxyejA].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "d126b1098ca468b648cb",
+      "line": 112,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Problema C: Segmentación Paginada con TLB y Verificación de Límites** (finales.pdf, Pág. 24, Ej. Práctico 2\\) 19",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "d20905de49562de2418a",
+      "line": 247,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 173
+      },
+      "reference": "* En la clase del *Jueves Noche* Video 149, Video 173, el enfoque es complementario y orientado a diagramas de bloques funcionales, detallando las ventajas relativas de los modelos 1:1 y N:1 ante operaciones de I/O bloqueantes.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-ecffc6d1d11802920dcaf118",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Hilos y Arq. de kernels (jueves noche) [YXw2lgxFMAs].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "d34ca00d6e3f71db2a4a",
+      "line": 39,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "da880a61e22678cfe4b5",
+      "line": 21,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Concepto de SO y Arquitecturas de Kernel,\"El SO actúa como intermediario entre usuario y HW, administrando recursos de CPU, memoria y E/S 1\\. Arquitecturas: Monolítico, Por capas, Cliente-Servidor (Microkernel) 1.\",Media,\"Kernel, Shell, Wrapper, Syscall, Modo Usuario vs. Modo Kernel 1, 41.\",\"Arquitectura de computadoras, registros de CPU 1, 3, 52.\",Cambio de modo (privilegios) mediante TRAPs o Syscalls 1.,\"Preguntas de Verdadero/Falso sobre diferencia entre cambio de modo y cambio de contexto 1, 2.\",Teoría,programa sintetico y analitico.pdf (Pág. 2\\) 41; Resumen.pdf 1; SSOO for dummies.pdf 3\\.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "ddcbd14f35341587d705",
+      "line": 8,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Texto Explícito**: Los conceptos teóricos, las transiciones de estados, los algoritmos formalizados y las unidades temáticas se extraen directamente del Programa Analítico 40-52, el Apunte *SSOO for dummies* 3 y el *Resumen* 1, 2\\.",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "df9d0ada25f31fb2b146",
+      "line": 20,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:57:26",
+        "video_ordinal": 8
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Diagramado del flujo paso a paso de una *syscall*: ejecución en espacio de usuario \\\\\\\\(\\\\rightarrow\\\\\\\\) disparo de interrupción de software \\\\\\\\(\\\\rightarrow\\\\\\\\) cambio a modo kernel \\\\\\\\(\\\\rightarrow\\\\\\\\) atención en tabla de vectores de interrupción \\\\\\\\(\\\\rightarrow\\\\\\\\) retorno a modo usuario Video 008, 00:57:26; Video 014, 00:32:10.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-4cefeda806e245a4403ce34e",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 [AMHmKqSCowk].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "e5042bbc04b6ed07de8d",
+      "line": 250,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 179
+      },
+      "reference": "* Las clases de práctica de la comisión *K3572/73/74* Video 179, Video 180 complementan esto desarrollando el algoritmo matemático paso a paso para calcular cuántos bloques de datos e indirectos requiere un archivo de 5 MB con bloques de 1 KB y punteros de 4 bytes.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-762376b8dab139d57de32934",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) [hFiS7l7bhNw].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "e79afe4a80e2ec92705a",
+      "line": 219,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:20:00",
+        "video_ordinal": 153
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Construcción de cronogramas de ejecución temporales para tareas periódicas concurrentes bajo RMS y EDF Video 153, 00:20:00; Video 154, 00:25:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-e43ab9bca0e73c55a5b68f23",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase breve de Sistemas de Tiempo Real (jueves noche) [3ReAv3zKv7s].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "e8f647c8d2a617b51d7b",
+      "line": 10,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* Final variante s/f (finales.pdf, Pág. 23, Ej. Teoría 1.3) 6",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "ead5c7df2bc570fb2b22",
+      "line": 67,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* **Instancia 3**: Final variante s/f (finales.pdf, Pág. 19, Ej. Práctico 1\\) 12",
+      "report": "reports/notebooklm/raw/Arquetipos finales.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "eb149850b702197141c7",
+      "line": 234,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:18:00",
+        "video_ordinal": 172
+      },
+      "reference": "* **Superficial / Mencionado:** Uso de herramientas de detección de fugas de memoria (Valgrind) y configuración avanzada de Makefiles Video 172, 00:18:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-fdc1016abb1aedacb80e6134",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Consejos para organizar el proyecto para el TP y otros tips [uHBHoimpiWk].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "eb87aaf96e2423ec73f3",
+      "line": 271,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "01:21:27",
+        "video_ordinal": 115
+      },
+      "reference": "* En las clases de práctica del *Jueves Noche* Video 115 — Clase Deadlock (jueves noche), Turno: jueves noche, Timestamp: 01:21:27, los docentes explicitan que en las entregas de examen es obligatorio escribir las tres matrices completas (Asignación, Máximo y Necesidad) junto con el vector de Disponibles actualizado en cada paso para dar por válida la resolución.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-4c212cac6537b2784e4b96ac",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase Deadlock (jueves noche) [2r1wgt_GyxU].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "edd3b9f6d92472c796a3",
+      "line": 26,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Tema / Subtema,Definición / Idea Central,Profundidad,Conceptos Relacionados,Prerrequisitos,Algoritmos / Procedimientos,Ejemplos y Ejercicios Típicos,Tipo,Evidencia Exacta",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "eee0f4f3648b463e1b24",
+      "line": 62,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Enlaces (Hard Links vs. Soft/Symbolic Links),\"Mecanismos para referenciar un mismo archivo con diferentes nombres o desde distintos directorios 1, 5, 13, 24.\",Alta,\"Inodo, Contador de referencias (link count), Entradas de directorio, Pathname 1, 5, 13, 24.\",\"Estructura de inodos y directorios 1, 5, 13.\",\"Graficado de estructuras administrativas (entradas de directorio, inodos y bloques de datos) ante la creación de links 1, 5, 13, 24.\",\"Diagramar estados del FS tras borrar el archivo original o crear enlaces entre distintas particiones 1, 2, 5, 13, 24.\",Ambos,\"programa sintetico y analitico.pdf (Pág. 6\\) 48; finales.pdf 2, 5, 13, 24.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "ef815fdc346867050adc",
+      "line": 259,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:00",
+        "video_ordinal": 172
+      },
+      "reference": "* En el *Video 172 — Consejos para organizar el proyecto para el TP y otros tips, Timestamp: 00:00:00 \\- 00:35:00*, se detallan pautas de diseño exclusivas para el trabajo práctico (uso de estructuras compartidas, lectura de archivos .config y prevención de *deadlocks* en hilos de servidor mediante mutex).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-fdc1016abb1aedacb80e6134",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Consejos para organizar el proyecto para el TP y otros tips [uHBHoimpiWk].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "f610af506fdf2d0bc03e",
+      "line": 54,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Técnicas de Gestión de E/S y DMA,\"Métodos de transferencia de datos entre periferia y memoria principal: E/S Programada, E/S por Interrupciones y Acceso Directo a Memoria (DMA) 1, 2, 47.\",Media,\"Bus de datos/control, Controlador de dispositivo, Robo de ciclos (Cycle Stealing), Buffering 1, 2, 47.\",\"Arquitectura de computadoras e interrupciones 1, 5, 47.\",\"Transferencia en bloque mediante DMA sin intervención constante de CPU 1, 2, 47.\",\"Preguntas teóricas sobre consumo de ciclos de CPU entre E/S programada, interrupciones y DMA 1, 2, 47.\",Teoría,\"programa sintetico y analitico.pdf (Pág. 6\\) 47; Resumen.pdf 1, 2; finales.pdf 2, 47.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "f65a9134abb10f39efba",
+      "line": 249,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 35
+      },
+      "reference": "* Las clases teóricas de Filesystem Video 035, Video 082, Video 120 explican la estructura del inodo de forma conceptual (punteros directos e indirectos).",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-574b1d1255b46c43270099c3",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 2 - Procesos 1⧸3 [A9SxUuBUYUA].es-orig.vtt"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "f7f9ba29b74b6d5a5bc4",
+      "line": 190,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "* *E/S Programada / Polling:* Consulta continua del estado del controlador por la CPU.",
+      "report": "reports/notebooklm/raw/corpus de clases.md"
+    },
+    {
+      "classification": "pending_review",
+      "evidence_id": "faad69c1981a204d935e",
+      "line": 41,
+      "reason": "referencia NotebookLM sin source_id/localizador local resoluble",
+      "reference": "Semáforos y Sincronización de Procesos,\"Herramienta provista por el SO para controlar el acceso a recursos mediante primitivas atómicas wait() y signal() (contadores, binarios y mutex) 1, 32.\",Muy Alta,\"Semáforos contador/binarios/mutex, Cola de bloqueados, Patrones de impresión coordinada 1, 32-34.\",\"Exclusión mutua y primitivas del sistema 1, 32.\",\"Algoritmos de sincronización de patrones (ej. secuencias de texto, Productor-Consumidor) 1, 33, 34, 44, 45.\",\"Desarrollo e inicialización de semáforos para pseudocódigos (ej. \"\"MACARENA\"\", \"\"ANANAS\"\", \"\"Cafetería autómata\"\") 1, 2, 33, 34, 43, 45.\",Práctica,\"programa sintetico y analitico.pdf (Pág. 4-5) 44, 45; Resumen.pdf 1, 32-34; finales.pdf 2, 43, 45; guias ejercicios.pdf 38, 39.\"",
+      "report": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "ff46ec41ad8a1e98f955",
+      "line": 241,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": null,
+        "video_ordinal": 5
+      },
+      "reference": "* **Teoría de Procesos, Planificación y Deadlock:** Las definiciones formales del **PCB**, los **diagramas de 5 y 7 estados**, las **4 condiciones de Coffman** y la lógica básica de los algoritmos **FCFS, SJF, Round Robin y Banquero** mantienen una estructura conceptual e idéntica en todas las comisiones (*Martes Noche*, *Jueves Noche* y *K3572/73/74*). Los docentes emplean la misma terminología teórica de referencia Video 005, 017, 023, 071, 114, 118, 147\\.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-bda9f4f69c8af21fa35e473d",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 1 - Intro HW & Sistemas Operativos 2⧸3 [E95lEhXoQLI].es-orig.vtt"
+    },
+    {
+      "classification": "verified_primary",
+      "evidence_id": "ffb60109f2dbc0758d96",
+      "line": 182,
+      "locator": {
+        "kind": "timestamp",
+        "timestamp": "00:00:40",
+        "video_ordinal": 179
+      },
+      "reference": "* **Ejemplos y Procedimientos Prácticos:** Cálculos numéricos de cantidad de bloques de datos e indirectos requeridos para almacenar archivos de determinado tamaño (ej. 5 MB) según el tamaño de bloque e inodo Video 028, 00:15:00; Video 179, 00:00:40 \\- 00:50:00.",
+      "report": "reports/notebooklm/raw/corpus de clases.md",
+      "source_id": "src-762376b8dab139d57de32934",
+      "source_path": "sources/shared/transcripciones/normalizadas/transcripts/Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) [hFiS7l7bhNw].es-orig.vtt"
+    }
+  ],
+  "reports": [
+    {
+      "bytes": 13713,
+      "explicit_references": 35,
+      "lines": 149,
+      "path": "reports/notebooklm/raw/Arquetipos finales.md",
+      "sha256": "4d74c94b20563c2b9a716b8d53c962e6becdcb43104196240b08663857065007"
+    },
+    {
+      "bytes": 17885,
+      "explicit_references": 33,
+      "lines": 73,
+      "path": "reports/notebooklm/raw/Inventario de contenidos de la cátedra.md",
+      "sha256": "a5d476a929a6c0b0ed2c88014760a1d33df5b4ec4d5ec53f37a61dc0877aa960"
+    },
+    {
+      "bytes": 27194,
+      "explicit_references": 47,
+      "lines": 274,
+      "path": "reports/notebooklm/raw/corpus de clases.md",
+      "sha256": "1ad6effce98781870a791cdd8ef076a52a57c7bb5dc71673c2e7ff55bca983bf"
+    }
+  ],
+  "schema_version": 1
+}
