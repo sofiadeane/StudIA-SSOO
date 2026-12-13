@@ -1,0 +1,5 @@
+conflict_id,status,dimension,description,evidence,action
+conflict-exam-count,open,inventory,El programa de trabajo esperaba 55 finales; el corpus local contiene 54 PDFs.,knowledge-base/exams/exam-statistics.json; reports/exam-bank-analysis.md,reconciliar con Sofía/material antes de declarar serie completa
+conflict-heuristic-classification,pending_review,semantic,La clasificación de transcripciones y temas del banco usa coincidencia de keywords.,knowledge-base/normalized/topic-source-map.json; reports/transcript-comparison-by-topic.md,revisión semántica por concepto
+conflict-notebooklm-pending,pending_review,provenance,69 referencias NotebookLM no tienen source_id/localizador local resoluble.,knowledge-base/normalized/notebooklm-evidence-index.json,resolver manualmente o mantener como auxiliar
+conflict-families,pending_review,assessment,Las familias de ejercicios todavía no tienen revisión manual.,knowledge-base/exams/exercise-archetypes.json,revisar variantes sin eliminar preguntas

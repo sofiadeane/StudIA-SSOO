@@ -1,6 +1,6 @@
 # Diseño — Taxonomía, mapa curricular y prioridades (G3)
 
-Estado: propuesta — pendiente de aprobación.
+Estado: implementado — pendiente de aceptación humana G3.
 
 ## Solución propuesta
 
@@ -79,4 +79,4 @@ El pipeline solo lee `sources/` y derivados; escribe en `knowledge-base/`, `repo
 
 ## Gate
 
-Este diseño no autoriza generar los siete artefactos ni modificar `app/`. Requiere aprobación explícita de Sofía; luego se implementarán solamente las tareas aprobadas y se verificará la matriz contra el programa.
+La aprobación explícita de Sofía autorizó generar los siete artefactos. La implementación no modificó `app/` ni `sources/`; la matriz fue verificada contra el programa y queda pendiente de aceptación semántica del mapa.

@@ -1,6 +1,6 @@
 # Especificación — Taxonomía, mapa curricular y prioridades (G3)
 
-Estado: propuesta — pendiente de aprobación explícita de Sofía.
+Estado: implementada y verificada — pendiente de aceptación humana G3.
 Gate: G3. Alcance: diseño del currículum común de StudIA; no genera módulos ni modifica la app.
 
 ## Problema y objetivo

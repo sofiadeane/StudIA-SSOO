@@ -1,0 +1,1654 @@
+{
+  "assumptions": [
+    "Los tópicos son unidades curriculares de trabajo, no equivalen todavía a módulos de la app.",
+    "Los conteos históricos no predicen el próximo examen."
+  ],
+  "conflicts": [
+    "conflict-exam-count",
+    "conflict-heuristic-classification",
+    "conflict-notebooklm-pending"
+  ],
+  "input_hashes": {
+    "knowledge-base/exams/exams.json": "fcb240e465f0b85cc150b4858abf99292fdf48f4e83eb8bb05c366bf78174ab3",
+    "knowledge-base/exams/questions.jsonl": "65de405485dd793b0c5ce6f6d3303be6c09209be3d92bbefcb8878065911231f",
+    "knowledge-base/extracted/source-manifest.json": "402a0c4b68e7925a1a7fe98bad870ed780345e41e3263327efd19c7b894a363a",
+    "knowledge-base/normalized/notebooklm-evidence-index.json": "c58d8458771128eab5aea8155629d7ed3aab2c2544a9155691272b6cabea3f18",
+    "knowledge-base/normalized/topic-source-map.json": "c367ebaf5f797463fc9ce96841d2e709a78c40be68144127e5640633a98353c3",
+    "knowledge-base/normalized/video-catalog.json": "e1d8c623b83307f9199aad69926f777a7c73f0d45fce44337c159b8af53ef176"
+  },
+  "prerequisite_edges": [
+    {
+      "from": "topic-01-conceptos-y-funciones",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-01-interrupciones-y-syscalls"
+    },
+    {
+      "from": "topic-01-interrupciones-y-syscalls",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-01-arquitecturas-de-kernel"
+    },
+    {
+      "from": "topic-01-conceptos-y-funciones",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-01-tiempo-real-intro"
+    },
+    {
+      "from": "topic-01-conceptos-y-funciones",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-02-programas-procesos"
+    },
+    {
+      "from": "topic-02-programas-procesos",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-02-pcb-estados"
+    },
+    {
+      "from": "topic-02-pcb-estados",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-02-cambio-contexto"
+    },
+    {
+      "from": "topic-02-cambio-contexto",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-02-hilos"
+    },
+    {
+      "from": "topic-02-pcb-estados",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-03-niveles-planificacion"
+    },
+    {
+      "from": "topic-03-niveles-planificacion",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-03-algoritmos-no-preemptive"
+    },
+    {
+      "from": "topic-03-algoritmos-no-preemptive",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-03-algoritmos-preemptive"
+    },
+    {
+      "from": "topic-03-algoritmos-preemptive",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-03-planificacion-multiprocesadores"
+    },
+    {
+      "from": "topic-02-hilos",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-03-planificacion-multiprocesadores"
+    },
+    {
+      "from": "topic-02-programas-procesos",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-04-concurrencia"
+    },
+    {
+      "from": "topic-04-concurrencia",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-04-region-critica"
+    },
+    {
+      "from": "topic-04-region-critica",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-04-semaforos-monitores"
+    },
+    {
+      "from": "topic-04-semaforos-monitores",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-04-ipc-productor-consumidor"
+    },
+    {
+      "from": "topic-04-semaforos-monitores",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-04-deadlocks"
+    },
+    {
+      "from": "topic-02-programas-procesos",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-05-memoria-principal"
+    },
+    {
+      "from": "topic-05-memoria-principal",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-05-paginacion-segmentacion"
+    },
+    {
+      "from": "topic-05-paginacion-segmentacion",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-05-memoria-virtual"
+    },
+    {
+      "from": "topic-05-memoria-virtual",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-05-reemplazo-thrashing"
+    },
+    {
+      "from": "topic-01-interrupciones-y-syscalls",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-06-tecnicas-io"
+    },
+    {
+      "from": "topic-06-tecnicas-io",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-06-administrador-io"
+    },
+    {
+      "from": "topic-06-administrador-io",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-06-discos-y-raid"
+    },
+    {
+      "from": "topic-01-conceptos-y-funciones",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-07-conceptos-filesystem"
+    },
+    {
+      "from": "topic-07-conceptos-filesystem",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-07-espacio-y-asignacion"
+    },
+    {
+      "from": "topic-07-espacio-y-asignacion",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-07-directorios-y-acceso"
+    },
+    {
+      "from": "topic-07-directorios-y-acceso",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-07-proteccion-archivos"
+    },
+    {
+      "from": "topic-01-interrupciones-y-syscalls",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-08-seguridad-hardware-memoria"
+    },
+    {
+      "from": "topic-08-seguridad-hardware-memoria",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-08-usuarios-autorizacion"
+    },
+    {
+      "from": "topic-08-usuarios-autorizacion",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-08-amenazas-hardening"
+    },
+    {
+      "from": "topic-01-arquitecturas-de-kernel",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-09-maquina-virtual-hypervisor"
+    },
+    {
+      "from": "topic-09-maquina-virtual-hypervisor",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-09-estrategias-virtualizacion"
+    },
+    {
+      "from": "topic-09-estrategias-virtualizacion",
+      "justification": "dependencia conceptual declarada en el diseño G3",
+      "to": "topic-09-contenedores"
+    }
+  ],
+  "program_source_id": "src-565ee8e5448b0d068e4af256",
+  "schema_version": 1,
+  "source_policy": "program scope; faculty treatment; exams observed assessment; NotebookLM auxiliary",
+  "status": "implemented_pending_human_acceptance",
+  "topics": [
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Conceptos, funciones y tipos de sistemas operativos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 28,
+        "question_count": 40,
+        "recent_question_count_2024_2026": 14,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 52144,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 148
+      },
+      "prerequisite_topic_ids": [],
+      "scope": "program_required",
+      "topic_id": "topic-01-conceptos-y-funciones",
+      "unit_id": "unit-01"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Interrupciones, modos usuario/kernel y syscalls",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 28,
+        "question_count": 42,
+        "recent_question_count_2024_2026": 16,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 52144,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 148
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-conceptos-y-funciones"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-01-interrupciones-y-syscalls",
+      "unit_id": "unit-01"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-2cc863d4b54a3797b14b8d92",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Arquitecturas de kernel y multiprocesamiento",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 8,
+        "question_count": 12,
+        "recent_question_count_2024_2026": 7,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 52144,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 148
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-interrupciones-y-syscalls"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-01-arquitecturas-de-kernel",
+      "unit_id": "unit-01"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        }
+      ],
+      "name": "Introducción al procesamiento en tiempo real",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 0,
+        "question_count": 0,
+        "recent_question_count_2024_2026": 0,
+        "status": "not_observed"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 19413,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 34
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-conceptos-y-funciones"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-01-tiempo-real-intro",
+      "unit_id": "unit-01"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Programa, proceso y contexto de ejecución",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 51,
+        "question_count": 190,
+        "recent_question_count_2024_2026": 50,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 122758,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 183
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-conceptos-y-funciones"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-02-programas-procesos",
+      "unit_id": "unit-02"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "PCB, estados y ciclo de vida de procesos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 34,
+        "question_count": 48,
+        "recent_question_count_2024_2026": 21,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 122758,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 183
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-programas-procesos"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-02-pcb-estados",
+      "unit_id": "unit-02"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-11318925c22836004d67b662",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Cambio de contexto, operaciones y tipos de procesos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 4,
+        "question_count": 4,
+        "recent_question_count_2024_2026": 2,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 122758,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 183
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-pcb-estados"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-02-cambio-contexto",
+      "unit_id": "unit-02"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Hilos, implementación y estados",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 45,
+        "question_count": 101,
+        "recent_question_count_2024_2026": 34,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 94088,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 99
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-cambio-contexto"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-02-hilos",
+      "unit_id": "unit-02"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Niveles, política, mecanismo y criterios de planificación",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 26,
+        "question_count": 30,
+        "recent_question_count_2024_2026": 8,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 84913,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 125
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-pcb-estados"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-03-niveles-planificacion",
+      "unit_id": "unit-03"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "FCFS, SPF/SPN, prioridad y algoritmos no apropiativos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 25,
+        "question_count": 29,
+        "recent_question_count_2024_2026": 11,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 84913,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 125
+      },
+      "prerequisite_topic_ids": [
+        "topic-03-niveles-planificacion"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-03-algoritmos-no-preemptive",
+      "unit_id": "unit-03"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-061eedb6184e3d6016a3043e",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Round Robin, VRR, SRT, HRRN y colas multinivel",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 24,
+        "question_count": 30,
+        "recent_question_count_2024_2026": 8,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 84913,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 125
+      },
+      "prerequisite_topic_ids": [
+        "topic-03-algoritmos-no-preemptive"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-03-algoritmos-preemptive",
+      "unit_id": "unit-03"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Planificación de múltiples procesadores e hilos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 28,
+        "question_count": 36,
+        "recent_question_count_2024_2026": 16,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 84913,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 125
+      },
+      "prerequisite_topic_ids": [
+        "topic-03-algoritmos-preemptive",
+        "topic-02-hilos"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-03-planificacion-multiprocesadores",
+      "unit_id": "unit-03"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-061eedb6184e3d6016a3043e",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Concurrencia, conflictos, precedencia y condiciones de Bernstein",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 5,
+        "question_count": 5,
+        "recent_question_count_2024_2026": 2,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 54854,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 108
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-programas-procesos"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-04-concurrencia",
+      "unit_id": "unit-04"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-061eedb6184e3d6016a3043e",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Región crítica y espera activa",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 8,
+        "question_count": 10,
+        "recent_question_count_2024_2026": 2,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 54854,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 108
+      },
+      "prerequisite_topic_ids": [
+        "topic-04-concurrencia"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-04-region-critica",
+      "unit_id": "unit-04"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-061eedb6184e3d6016a3043e",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Semáforos, monitores y sincronización",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 28,
+        "question_count": 38,
+        "recent_question_count_2024_2026": 8,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 54854,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 108
+      },
+      "prerequisite_topic_ids": [
+        "topic-04-region-critica"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-04-semaforos-monitores",
+      "unit_id": "unit-04"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 2",
+          "locator_type": "pdf_page",
+          "source_id": "src-4affc7954ab4bdceb6ac1d25",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "IPC, mensajes y productor-consumidor",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 6,
+        "question_count": 6,
+        "recent_question_count_2024_2026": 3,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 54854,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 108
+      },
+      "prerequisite_topic_ids": [
+        "topic-04-semaforos-monitores"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-04-ipc-productor-consumidor",
+      "unit_id": "unit-04"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Deadlocks, grafos de recursos y estrategias",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 43,
+        "question_count": 61,
+        "recent_question_count_2024_2026": 21,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 84699,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 33
+      },
+      "prerequisite_topic_ids": [
+        "topic-04-semaforos-monitores"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-04-deadlocks",
+      "unit_id": "unit-04"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Memoria principal, asignación particionada y buddy system",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 43,
+        "question_count": 78,
+        "recent_question_count_2024_2026": 29,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 121782,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 170
+      },
+      "prerequisite_topic_ids": [
+        "topic-02-programas-procesos"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-05-memoria-principal",
+      "unit_id": "unit-05"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-061eedb6184e3d6016a3043e",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Paginación, segmentación y sistemas mixtos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 36,
+        "question_count": 54,
+        "recent_question_count_2024_2026": 21,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 121782,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 170
+      },
+      "prerequisite_topic_ids": [
+        "topic-05-memoria-principal"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-05-paginacion-segmentacion",
+      "unit_id": "unit-05"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-1da2f34702e3de3c02ef7666",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Swapping, paginación por demanda y fallos de página",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 26,
+        "question_count": 35,
+        "recent_question_count_2024_2026": 16,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 40857,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 99
+      },
+      "prerequisite_topic_ids": [
+        "topic-05-paginacion-segmentacion"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-05-memoria-virtual",
+      "unit_id": "unit-05"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 3",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Conjunto residente, reemplazo, buffering y thrashing",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 30,
+        "question_count": 47,
+        "recent_question_count_2024_2026": 14,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 40857,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 99
+      },
+      "prerequisite_topic_ids": [
+        "topic-05-memoria-virtual"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-05-reemplazo-thrashing",
+      "unit_id": "unit-05"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "E/S programada, por interrupciones y DMA",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 34,
+        "question_count": 49,
+        "recent_question_count_2024_2026": 16,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 7886,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 157
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-interrupciones-y-syscalls"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-06-tecnicas-io",
+      "unit_id": "unit-06"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-5091a7457909e9632b7669f1",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Administrador de E/S, interfaces, velocidades y buffering",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 5,
+        "question_count": 6,
+        "recent_question_count_2024_2026": 2,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 7886,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 157
+      },
+      "prerequisite_topic_ids": [
+        "topic-06-tecnicas-io"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-06-administrador-io",
+      "unit_id": "unit-06"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Planificación de HDD/SSD y niveles RAID",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 29,
+        "question_count": 47,
+        "recent_question_count_2024_2026": 23,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 7886,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 157
+      },
+      "prerequisite_topic_ids": [
+        "topic-06-administrador-io"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-06-discos-y-raid",
+      "unit_id": "unit-06"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Archivos, atributos, operaciones y estructura",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 49,
+        "question_count": 89,
+        "recent_question_count_2024_2026": 32,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 123975,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 62
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-conceptos-y-funciones"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-07-conceptos-filesystem",
+      "unit_id": "unit-07"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-01eca97abaaa8cc5aad81c64",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Espacio libre y métodos de asignación",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 47,
+        "question_count": 84,
+        "recent_question_count_2024_2026": 34,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 123975,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 62
+      },
+      "prerequisite_topic_ids": [
+        "topic-07-conceptos-filesystem"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-07-espacio-y-asignacion",
+      "unit_id": "unit-07"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Directorios y métodos de acceso",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 16,
+        "question_count": 18,
+        "recent_question_count_2024_2026": 10,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 123975,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 62
+      },
+      "prerequisite_topic_ids": [
+        "topic-07-espacio-y-asignacion"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-07-directorios-y-acceso",
+      "unit_id": "unit-07"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Protección de archivos y control de acceso",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 13,
+        "question_count": 18,
+        "recent_question_count_2024_2026": 8,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 123975,
+        "status": "keyword_heuristic_pending_review",
+        "video_count": 62
+      },
+      "prerequisite_topic_ids": [
+        "topic-07-directorios-y-acceso"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-07-proteccion-archivos",
+      "unit_id": "unit-07"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Seguridad a nivel hardware y memoria",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 7,
+        "question_count": 7,
+        "recent_question_count_2024_2026": 4,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-interrupciones-y-syscalls"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-08-seguridad-hardware-memoria",
+      "unit_id": "unit-08"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Usuarios, autenticación, autorización y permisos",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 23,
+        "question_count": 34,
+        "recent_question_count_2024_2026": 13,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-08-seguridad-hardware-memoria"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-08-usuarios-autorizacion",
+      "unit_id": "unit-08"
+    },
+    {
+      "coverage_status": "program_only_pending_treatment",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        }
+      ],
+      "name": "Escalamiento, buffer overflow y hardening",
+      "notes": [
+        "La ausencia de coincidencia no prueba ausencia de enseñanza."
+      ],
+      "observed_assessment": {
+        "exam_count": 0,
+        "question_count": 0,
+        "recent_question_count_2024_2026": 0,
+        "status": "not_observed"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-08-usuarios-autorizacion"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-08-amenazas-hardening",
+      "unit_id": "unit-08"
+    },
+    {
+      "coverage_status": "program_only_pending_treatment",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        }
+      ],
+      "name": "Máquinas virtuales, hypervisors y motivaciones",
+      "notes": [
+        "La ausencia de coincidencia no prueba ausencia de enseñanza."
+      ],
+      "observed_assessment": {
+        "exam_count": 0,
+        "question_count": 0,
+        "recent_question_count_2024_2026": 0,
+        "status": "not_observed"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-01-arquitecturas-de-kernel"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-09-maquina-virtual-hypervisor",
+      "unit_id": "unit-09"
+    },
+    {
+      "coverage_status": "supported_with_heuristic",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        },
+        {
+          "evidence_kind": "assessment",
+          "locator": "página 1",
+          "locator_type": "pdf_page",
+          "source_id": "src-03af6d213a20ad3b3b90a878",
+          "verification_status": "single_source"
+        }
+      ],
+      "name": "Virtualización con/sin anfitrión y asistencia hardware/software",
+      "notes": [
+        "Conteos de transcripciones y preguntas son heurísticos y requieren revisión semántica."
+      ],
+      "observed_assessment": {
+        "exam_count": 8,
+        "question_count": 9,
+        "recent_question_count_2024_2026": 4,
+        "status": "keyword_heuristic_pending_review"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-09-maquina-virtual-hypervisor"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-09-estrategias-virtualizacion",
+      "unit_id": "unit-09"
+    },
+    {
+      "coverage_status": "program_only_pending_treatment",
+      "evidence": [
+        {
+          "evidence_kind": "direct",
+          "locator": "página 4",
+          "locator_type": "pdf_page",
+          "source_id": "src-565ee8e5448b0d068e4af256",
+          "verification_status": "verified_primary"
+        }
+      ],
+      "name": "Virtualización a nivel sistema operativo y contenedores",
+      "notes": [
+        "La ausencia de coincidencia no prueba ausencia de enseñanza."
+      ],
+      "observed_assessment": {
+        "exam_count": 0,
+        "question_count": 0,
+        "recent_question_count_2024_2026": 0,
+        "status": "not_observed"
+      },
+      "observed_teaching": {
+        "matched_cue_count": 0,
+        "status": "not_observed",
+        "video_count": 0
+      },
+      "prerequisite_topic_ids": [
+        "topic-09-estrategias-virtualizacion"
+      ],
+      "scope": "program_required",
+      "topic_id": "topic-09-contenedores",
+      "unit_id": "unit-09"
+    }
+  ],
+  "units": [
+    {
+      "curricular_importance": "high",
+      "name": "Introducción a los Sistemas Operativos",
+      "order": 1,
+      "program_locator": "página 2",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-01-conceptos-y-funciones",
+        "topic-01-interrupciones-y-syscalls",
+        "topic-01-arquitecturas-de-kernel",
+        "topic-01-tiempo-real-intro"
+      ],
+      "unit_id": "unit-01"
+    },
+    {
+      "curricular_importance": "high",
+      "name": "De programa a procesos",
+      "order": 2,
+      "program_locator": "página 2",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-02-programas-procesos",
+        "topic-02-pcb-estados",
+        "topic-02-cambio-contexto",
+        "topic-02-hilos"
+      ],
+      "unit_id": "unit-02"
+    },
+    {
+      "curricular_importance": "high",
+      "name": "Planificación de procesos y procesadores",
+      "order": 3,
+      "program_locator": "página 2",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-03-niveles-planificacion",
+        "topic-03-algoritmos-no-preemptive",
+        "topic-03-algoritmos-preemptive",
+        "topic-03-planificacion-multiprocesadores"
+      ],
+      "unit_id": "unit-03"
+    },
+    {
+      "curricular_importance": "high",
+      "name": "Sincronización y Comunicación entre Procesos",
+      "order": 4,
+      "program_locator": "página 3",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-04-concurrencia",
+        "topic-04-region-critica",
+        "topic-04-semaforos-monitores",
+        "topic-04-ipc-productor-consumidor",
+        "topic-04-deadlocks"
+      ],
+      "unit_id": "unit-04"
+    },
+    {
+      "curricular_importance": "high",
+      "name": "Administración de Memoria",
+      "order": 5,
+      "program_locator": "página 3",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-05-memoria-principal",
+        "topic-05-paginacion-segmentacion",
+        "topic-05-memoria-virtual",
+        "topic-05-reemplazo-thrashing"
+      ],
+      "unit_id": "unit-05"
+    },
+    {
+      "curricular_importance": "medium",
+      "name": "Sistema de Gestión de Entrada / Salida",
+      "order": 6,
+      "program_locator": "página 4",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-06-tecnicas-io",
+        "topic-06-administrador-io",
+        "topic-06-discos-y-raid"
+      ],
+      "unit_id": "unit-06"
+    },
+    {
+      "curricular_importance": "high",
+      "name": "Sistema de Gestión de Archivos",
+      "order": 7,
+      "program_locator": "página 4",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-07-conceptos-filesystem",
+        "topic-07-espacio-y-asignacion",
+        "topic-07-directorios-y-acceso",
+        "topic-07-proteccion-archivos"
+      ],
+      "unit_id": "unit-07"
+    },
+    {
+      "curricular_importance": "medium",
+      "name": "Protección y Seguridad",
+      "order": 8,
+      "program_locator": "página 4",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-08-seguridad-hardware-memoria",
+        "topic-08-usuarios-autorizacion",
+        "topic-08-amenazas-hardening"
+      ],
+      "unit_id": "unit-08"
+    },
+    {
+      "curricular_importance": "medium",
+      "name": "Fundamentos de virtualización",
+      "order": 9,
+      "program_locator": "página 4",
+      "program_source_id": "src-565ee8e5448b0d068e4af256",
+      "topics": [
+        "topic-09-maquina-virtual-hypervisor",
+        "topic-09-estrategias-virtualizacion",
+        "topic-09-contenedores"
+      ],
+      "unit_id": "unit-09"
+    }
+  ]
+}
