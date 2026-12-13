@@ -55,6 +55,7 @@ function BlockView({ block, exNum }: { block: Block; exNum: (id: string) => numb
               <RichText text={p} />
             </p>
           ))}
+          {block.source && <SourceLine source={block.source} />}
         </section>
       )
     case 'definition':

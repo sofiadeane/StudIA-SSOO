@@ -83,6 +83,7 @@ export interface TextBlock extends BlockBase {
   type: 'text'
   /** Párrafos cortos. Soporta `código` y **negrita**. */
   paragraphs: string[]
+  source?: SourceRef
 }
 
 /** Definición técnica formal (color teoría). */

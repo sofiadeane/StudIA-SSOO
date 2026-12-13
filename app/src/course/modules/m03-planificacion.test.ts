@@ -25,4 +25,14 @@ describe('piloto M03 planificación', () => {
     expect(written.every((e) => e.kind === 'written' && e.criteria.length >= 2 && e.model.length > 150)).toBe(true)
     expect(module.lessons[3].blocks.some((block) => block.type === 'case')).toBe(true)
   })
+
+  it('presenta la teoría inicial como una explicación continua y ejemplificada', () => {
+    const theory = module.lessons[0].blocks.find((block) => block.type === 'text')
+    expect(theory?.type).toBe('text')
+    if (theory?.type !== 'text') return
+    expect(theory.paragraphs.length).toBeGreaterThanOrEqual(5)
+    expect(theory.paragraphs.join(' ')).toContain('A ocupa la CPU')
+    expect(theory.paragraphs.join(' ')).toContain('proceso interactivo')
+    expect(theory.source?.label).toContain('source_id')
+  })
 })
