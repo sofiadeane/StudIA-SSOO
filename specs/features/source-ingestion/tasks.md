@@ -14,30 +14,30 @@ Orden SDD: Specify → Design → Tasks → aprobación → Implement → Verify
 
 ## Implementación propuesta
 
-- [ ] Crear configuración de raíces, exclusiones, schema y versión de extractores.
-- [ ] Implementar descubrimiento ordenado y clasificación de procedencia.
-- [ ] Implementar SHA-256, identidad determinística y plan de cambios.
-- [ ] Implementar extractores por página/diapositiva/sección/timestamp.
-- [ ] Implementar registro de errores, extracción parcial y revisión visual.
-- [ ] Implementar publicación atómica y protección de material curado.
-- [ ] Generar `source-manifest.json`, `source-inventory.csv` y reporte Markdown.
+- [x] Crear configuración de raíces, exclusiones, schema y versión de extractores.
+- [x] Implementar descubrimiento ordenado y clasificación de procedencia.
+- [x] Implementar SHA-256, identidad determinística y plan de cambios.
+- [x] Implementar extractores por página/diapositiva/sección/timestamp.
+- [x] Implementar registro de errores, extracción parcial y revisión visual.
+- [x] Implementar publicación atómica y protección de material curado.
+- [x] Generar `source-manifest.json`, `source-inventory.csv` y reporte Markdown.
 
 ## Tests mínimos
 
-- [ ] ID estable en segunda ejecución.
-- [ ] Hash correcto contra cálculo independiente.
-- [ ] Original sin cambios, incluyendo bytes y metadatos relevantes acordados.
-- [ ] Conteo de archivos de entrada/salida.
-- [ ] Localizadores de página, diapositiva, sección y timestamp.
-- [ ] PDF con extracción parcial y páginas pendientes de inspección visual.
-- [ ] Reejecución idempotente: sin duplicados, sin reprocesamiento de SHA sin cambios y sin sobrescritura de curados.
-- [ ] Exclusión de `.DS_Store` y archivos de sistema sin borrarlos.
+- [x] ID estable en segunda ejecución.
+- [x] Hash correcto contra cálculo independiente.
+- [x] Original sin cambios: 629/629 hashes sin diferencias.
+- [x] Conteo de archivos de entrada/salida: 629 entradas, 628 artefactos extraídos y 1 formato no soportado.
+- [x] Localizadores de página, diapositiva, sección y timestamp.
+- [x] PDF con extracción parcial y páginas pendientes de inspección visual.
+- [x] Reejecución idempotente: IDs y referencias de artefactos estables; segunda corrida marca sin cambios.
+- [x] Exclusión de `.DS_Store` y archivos de sistema sin borrarlos.
 
 ## Verificación y aceptación
 
-- [ ] Ejecutar tests en un fixture aislado.
-- [ ] Ejecutar una corrida sobre las fuentes reales, solo después de validar rutas y aprobación.
-- [ ] Comparar hashes pre/post de originales.
-- [ ] Revisar errores y lista visual pendiente.
-- [ ] Confirmar conteos y artefactos esperados.
+- [x] Ejecutar tests en un fixture aislado: 6/6.
+- [x] Ejecutar una corrida sobre las fuentes reales después de la aprobación G1.
+- [x] Comparar hashes pre/post de originales.
+- [x] Revisar errores y lista visual pendiente.
+- [x] Confirmar conteos y artefactos esperados.
 - [ ] Obtener aceptación explícita de G1.

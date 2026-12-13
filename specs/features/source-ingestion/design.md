@@ -32,6 +32,7 @@ Cada entrada contendrá:
   "sha256": "…",
   "provenance": "shared|personal|referencia|transcripcion-original|transcripcion-normalizada",
   "extraction_status": "pending|extracted|partial|error|unsupported|unchanged",
+  "change_status": "new|changed|unchanged",
   "metadata": {},
   "artifacts": [],
   "errors": [],

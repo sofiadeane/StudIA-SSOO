@@ -1,0 +1,4490 @@
+{
+  "source_id": "src-c47dda29af0e28e9b12d993e",
+  "source_sha256": "ccafc36434791098a2e699c790fdd65a27be7b6c29a7bbf4ff6157a8582b6083",
+  "relative_path": "sources/shared/transcripciones/normalizadas/transcripts/Clase 4 - Arquitecturas de Kernels [b60eLXf6Mpw].es-orig.vtt",
+  "format": "vtt",
+  "blocks": [
+    {
+      "cue_index": 1,
+      "start": "00:00:03.520",
+      "end": "00:00:06.030",
+      "text": ""
+    },
+    {
+      "cue_index": 2,
+      "start": "00:00:06.030",
+      "end": "00:00:06.040",
+      "text": "bueno pequeña clase de arquitectura de"
+    },
+    {
+      "cue_index": 3,
+      "start": "00:00:06.040",
+      "end": "00:00:11.670",
+      "text": "bueno pequeña clase de arquitectura de\ncórners"
+    },
+    {
+      "cue_index": 4,
+      "start": "00:00:11.670",
+      "end": "00:00:11.680",
+      "text": ""
+    },
+    {
+      "cue_index": 5,
+      "start": "00:00:11.680",
+      "end": "00:00:17.000",
+      "text": ""
+    },
+    {
+      "cue_index": 6,
+      "start": "00:00:17.000",
+      "end": "00:00:17.010",
+      "text": ""
+    },
+    {
+      "cue_index": 7,
+      "start": "00:00:17.010",
+      "end": "00:00:20.030",
+      "text": ""
+    },
+    {
+      "cue_index": 8,
+      "start": "00:00:20.030",
+      "end": "00:00:20.040",
+      "text": "tres posibles arquitecturas que puede"
+    },
+    {
+      "cue_index": 9,
+      "start": "00:00:20.040",
+      "end": "00:00:21.500",
+      "text": "tres posibles arquitecturas que puede\ntener<00:00:20.220><c> un</c><00:00:20.310><c> sistema</c><00:00:20.400><c> operativo</c><00:00:20.760><c> digamos</c><00:00:21.330><c> tres</c>"
+    },
+    {
+      "cue_index": 10,
+      "start": "00:00:21.500",
+      "end": "00:00:21.510",
+      "text": "tener un sistema operativo digamos tres"
+    },
+    {
+      "cue_index": 11,
+      "start": "00:00:21.510",
+      "end": "00:00:22.660",
+      "text": "tener un sistema operativo digamos tres\ncomo"
+    },
+    {
+      "cue_index": 12,
+      "start": "00:00:22.660",
+      "end": "00:00:22.670",
+      "text": "como"
+    },
+    {
+      "cue_index": 13,
+      "start": "00:00:22.670",
+      "end": "00:00:27.720",
+      "text": "como\ndiseños<00:00:23.670><c> bases</c>"
+    },
+    {
+      "cue_index": 14,
+      "start": "00:00:27.720",
+      "end": "00:00:27.730",
+      "text": ""
+    },
+    {
+      "cue_index": 15,
+      "start": "00:00:27.730",
+      "end": "00:00:31.390",
+      "text": ""
+    },
+    {
+      "cue_index": 16,
+      "start": "00:00:31.390",
+      "end": "00:00:31.400",
+      "text": "y con un ejemplo digamos"
+    },
+    {
+      "cue_index": 17,
+      "start": "00:00:31.400",
+      "end": "00:00:35.319",
+      "text": "y con un ejemplo digamos\nen<00:00:31.850><c> definitiva</c><00:00:32.500><c> hay</c><00:00:33.500><c> que</c><00:00:33.590><c> recordar</c><00:00:34.040><c> que</c><00:00:34.329><c> un</c>"
+    },
+    {
+      "cue_index": 18,
+      "start": "00:00:35.319",
+      "end": "00:00:35.329",
+      "text": "en definitiva hay que recordar que un"
+    },
+    {
+      "cue_index": 19,
+      "start": "00:00:35.329",
+      "end": "00:00:36.940",
+      "text": "en definitiva hay que recordar que un\nsistema<00:00:35.630><c> operativo</c><00:00:35.870><c> no</c><00:00:36.230><c> es</c><00:00:36.290><c> otra</c><00:00:36.500><c> cosa</c><00:00:36.590><c> que</c><00:00:36.829><c> un</c>"
+    },
+    {
+      "cue_index": 20,
+      "start": "00:00:36.940",
+      "end": "00:00:36.950",
+      "text": "sistema operativo no es otra cosa que un"
+    },
+    {
+      "cue_index": 21,
+      "start": "00:00:36.950",
+      "end": "00:00:38.819",
+      "text": "sistema operativo no es otra cosa que un\nprograma<00:00:37.460><c> grande</c><00:00:37.910><c> complejo</c>"
+    },
+    {
+      "cue_index": 22,
+      "start": "00:00:38.819",
+      "end": "00:00:38.829",
+      "text": "programa grande complejo"
+    },
+    {
+      "cue_index": 23,
+      "start": "00:00:38.829",
+      "end": "00:00:42.430",
+      "text": "programa grande complejo\ny<00:00:39.829><c> por</c><00:00:39.980><c> tanto</c><00:00:40.280><c> la</c><00:00:40.550><c> forma</c><00:00:40.850><c> en</c><00:00:40.910><c> la</c><00:00:40.970><c> cual</c><00:00:41.090><c> se</c><00:00:41.440><c> se</c>"
+    },
+    {
+      "cue_index": 24,
+      "start": "00:00:42.430",
+      "end": "00:00:42.440",
+      "text": "y por tanto la forma en la cual se se"
+    },
+    {
+      "cue_index": 25,
+      "start": "00:00:42.440",
+      "end": "00:00:44.130",
+      "text": "y por tanto la forma en la cual se se\norganice"
+    },
+    {
+      "cue_index": 26,
+      "start": "00:00:44.130",
+      "end": "00:00:44.140",
+      "text": "organice"
+    },
+    {
+      "cue_index": 27,
+      "start": "00:00:44.140",
+      "end": "00:00:46.890",
+      "text": "organice\npuede<00:00:44.739><c> ser</c><00:00:44.860><c> importante</c><00:00:45.460><c> para</c>"
+    },
+    {
+      "cue_index": 28,
+      "start": "00:00:46.890",
+      "end": "00:00:46.900",
+      "text": "puede ser importante para"
+    },
+    {
+      "cue_index": 29,
+      "start": "00:00:46.900",
+      "end": "00:00:49.170",
+      "text": "puede ser importante para\npara<00:00:47.440><c> que</c><00:00:47.680><c> el</c><00:00:47.740><c> sistema</c><00:00:47.860><c> funcione</c><00:00:48.160><c> bien</c><00:00:48.730><c> y</c><00:00:49.090><c> se</c>"
+    },
+    {
+      "cue_index": 30,
+      "start": "00:00:49.170",
+      "end": "00:00:49.180",
+      "text": "para que el sistema funcione bien y se"
+    },
+    {
+      "cue_index": 31,
+      "start": "00:00:49.180",
+      "end": "00:00:51.750",
+      "text": "para que el sistema funcione bien y se\npueda<00:00:49.390><c> actualizar</c><00:00:49.570><c> qué</c>"
+    },
+    {
+      "cue_index": 32,
+      "start": "00:00:51.750",
+      "end": "00:00:51.760",
+      "text": "pueda actualizar qué"
+    },
+    {
+      "cue_index": 33,
+      "start": "00:00:51.760",
+      "end": "00:00:53.410",
+      "text": "pueda actualizar qué\npero"
+    },
+    {
+      "cue_index": 34,
+      "start": "00:00:53.410",
+      "end": "00:00:53.420",
+      "text": "pero"
+    },
+    {
+      "cue_index": 35,
+      "start": "00:00:53.420",
+      "end": "00:00:57.990",
+      "text": "pero\nque<00:00:53.929><c> sea</c><00:00:54.640><c> robusto</c><00:00:55.640><c> en</c><00:00:55.699><c> el</c><00:00:55.789><c> sentido</c><00:00:56.059><c> de</c>"
+    },
+    {
+      "cue_index": 36,
+      "start": "00:00:57.990",
+      "end": "00:00:58.000",
+      "text": "que sea robusto en el sentido de"
+    },
+    {
+      "cue_index": 37,
+      "start": "00:00:58.000",
+      "end": "00:01:02.010",
+      "text": "que sea robusto en el sentido de\nde<00:00:58.570><c> resistente</c><00:00:59.290><c> a</c><00:00:59.320><c> fallas</c><00:00:59.740><c> no</c>"
+    },
+    {
+      "cue_index": 38,
+      "start": "00:01:02.010",
+      "end": "00:01:02.020",
+      "text": "de resistente a fallas no"
+    },
+    {
+      "cue_index": 39,
+      "start": "00:01:02.020",
+      "end": "00:01:03.840",
+      "text": "de resistente a fallas no\nentonces<00:01:02.770><c> vamos</c><00:01:02.920><c> a</c><00:01:02.980><c> ver</c><00:01:03.010><c> como</c><00:01:03.250><c> tres</c><00:01:03.430><c> ejemplos</c>"
+    },
+    {
+      "cue_index": 40,
+      "start": "00:01:03.840",
+      "end": "00:01:03.850",
+      "text": "entonces vamos a ver como tres ejemplos"
+    },
+    {
+      "cue_index": 41,
+      "start": "00:01:03.850",
+      "end": "00:01:07.050",
+      "text": "entonces vamos a ver como tres ejemplos\nbien<00:01:04.210><c> sencillos</c><00:01:04.780><c> este</c><00:01:05.340><c> el</c><00:01:06.340><c> primero</c><00:01:06.760><c> de</c><00:01:06.850><c> ellos</c>"
+    },
+    {
+      "cue_index": 42,
+      "start": "00:01:07.050",
+      "end": "00:01:07.060",
+      "text": "bien sencillos este el primero de ellos"
+    },
+    {
+      "cue_index": 43,
+      "start": "00:01:07.060",
+      "end": "00:01:08.900",
+      "text": "bien sencillos este el primero de ellos\nhabla<00:01:07.480><c> de</c><00:01:07.600><c> una</c><00:01:07.720><c> estructura</c><00:01:07.930><c> monolítica</c>"
+    },
+    {
+      "cue_index": 44,
+      "start": "00:01:08.900",
+      "end": "00:01:08.910",
+      "text": "habla de una estructura monolítica"
+    },
+    {
+      "cue_index": 45,
+      "start": "00:01:08.910",
+      "end": "00:01:11.450",
+      "text": "habla de una estructura monolítica\ncarnal<00:01:09.910><c> monolítico</c>"
+    },
+    {
+      "cue_index": 46,
+      "start": "00:01:11.450",
+      "end": "00:01:11.460",
+      "text": "carnal monolítico"
+    },
+    {
+      "cue_index": 47,
+      "start": "00:01:11.460",
+      "end": "00:01:16.870",
+      "text": "carnal monolítico\nel<00:01:12.060><c> que</c><00:01:12.150><c> estamos</c><00:01:12.390><c> viendo</c><00:01:12.540><c> acá</c>"
+    },
+    {
+      "cue_index": 48,
+      "start": "00:01:16.870",
+      "end": "00:01:16.880",
+      "text": ""
+    },
+    {
+      "cue_index": 49,
+      "start": "00:01:16.880",
+      "end": "00:01:19.380",
+      "text": ""
+    },
+    {
+      "cue_index": 50,
+      "start": "00:01:19.380",
+      "end": "00:01:19.390",
+      "text": "y"
+    },
+    {
+      "cue_index": 51,
+      "start": "00:01:19.390",
+      "end": "00:01:21.600",
+      "text": "y\nnada<00:01:20.080><c> de</c><00:01:20.530><c> esta</c><00:01:20.740><c> arquitectura</c><00:01:20.920><c> esa</c>"
+    },
+    {
+      "cue_index": 52,
+      "start": "00:01:21.600",
+      "end": "00:01:21.610",
+      "text": "nada de esta arquitectura esa"
+    },
+    {
+      "cue_index": 53,
+      "start": "00:01:21.610",
+      "end": "00:01:23.910",
+      "text": "nada de esta arquitectura esa\narquitectura<00:01:21.790><c> bien</c><00:01:22.300><c> sencilla</c><00:01:22.720><c> donde</c><00:01:22.810><c> hay</c><00:01:23.710><c> un</c>"
+    },
+    {
+      "cue_index": 54,
+      "start": "00:01:23.910",
+      "end": "00:01:23.920",
+      "text": "arquitectura bien sencilla donde hay un"
+    },
+    {
+      "cue_index": 55,
+      "start": "00:01:23.920",
+      "end": "00:01:26.160",
+      "text": "arquitectura bien sencilla donde hay un\núnico<00:01:24.280><c> gran</c><00:01:24.460><c> módulo</c><00:01:25.150><c> que</c><00:01:25.659><c> representa</c><00:01:26.080><c> el</c>"
+    },
+    {
+      "cue_index": 56,
+      "start": "00:01:26.160",
+      "end": "00:01:26.170",
+      "text": "único gran módulo que representa el"
+    },
+    {
+      "cue_index": 57,
+      "start": "00:01:26.170",
+      "end": "00:01:27.780",
+      "text": "único gran módulo que representa el\nsistema<00:01:26.409><c> operativo</c><00:01:26.620><c> que</c><00:01:27.490><c> tenemos</c><00:01:27.729><c> el</c>"
+    },
+    {
+      "cue_index": 58,
+      "start": "00:01:27.780",
+      "end": "00:01:27.790",
+      "text": "sistema operativo que tenemos el"
+    },
+    {
+      "cue_index": 59,
+      "start": "00:01:27.790",
+      "end": "00:01:30.450",
+      "text": "sistema operativo que tenemos el\nhardware<00:01:28.350><c> aquellas</c><00:01:29.350><c> aplicaciones</c><00:01:29.470><c> y</c><00:01:30.040><c> esto</c><00:01:30.400><c> es</c>"
+    },
+    {
+      "cue_index": 60,
+      "start": "00:01:30.450",
+      "end": "00:01:30.460",
+      "text": "hardware aquellas aplicaciones y esto es"
+    },
+    {
+      "cue_index": 61,
+      "start": "00:01:30.460",
+      "end": "00:01:32.940",
+      "text": "hardware aquellas aplicaciones y esto es\ntodo<00:01:30.610><c> el</c><00:01:30.729><c> sistema</c><00:01:30.820><c> operativo</c>"
+    },
+    {
+      "cue_index": 62,
+      "start": "00:01:32.940",
+      "end": "00:01:32.950",
+      "text": "todo el sistema operativo"
+    },
+    {
+      "cue_index": 63,
+      "start": "00:01:32.950",
+      "end": "00:01:35.190",
+      "text": "todo el sistema operativo\nsin<00:01:33.640><c> mucho</c><00:01:33.939><c> diseño</c><00:01:34.180><c> más</c><00:01:34.450><c> que</c><00:01:34.600><c> pensar</c><00:01:34.930><c> en</c><00:01:35.079><c> un</c>"
+    },
+    {
+      "cue_index": 64,
+      "start": "00:01:35.190",
+      "end": "00:01:35.200",
+      "text": "sin mucho diseño más que pensar en un"
+    },
+    {
+      "cue_index": 65,
+      "start": "00:01:35.200",
+      "end": "00:01:38.730",
+      "text": "sin mucho diseño más que pensar en un\núnico<00:01:35.530><c> gran</c><00:01:35.909><c> bloque</c><00:01:36.909><c> de</c><00:01:36.939><c> código</c><00:01:37.469><c> como</c><00:01:38.469><c> así</c><00:01:38.619><c> fue</c>"
+    },
+    {
+      "cue_index": 66,
+      "start": "00:01:38.730",
+      "end": "00:01:38.740",
+      "text": "único gran bloque de código como así fue"
+    },
+    {
+      "cue_index": 67,
+      "start": "00:01:38.740",
+      "end": "00:01:40.109",
+      "text": "único gran bloque de código como así fue\nsi<00:01:39.100><c> ustedes</c><00:01:39.340><c> se</c><00:01:39.430><c> programaron</c><00:01:39.789><c> todo</c><00:01:40.030><c> el</c>"
+    },
+    {
+      "cue_index": 68,
+      "start": "00:01:40.109",
+      "end": "00:01:40.119",
+      "text": "si ustedes se programaron todo el"
+    },
+    {
+      "cue_index": 69,
+      "start": "00:01:40.119",
+      "end": "00:01:43.010",
+      "text": "si ustedes se programaron todo el\ntrabajo<00:01:40.270><c> práctico</c><00:01:40.810><c> en</c><00:01:40.930><c> un</c><00:01:40.990><c> único</c><00:01:41.409><c> archivo</c>"
+    },
+    {
+      "cue_index": 70,
+      "start": "00:01:43.010",
+      "end": "00:01:43.020",
+      "text": "trabajo práctico en un único archivo"
+    },
+    {
+      "cue_index": 71,
+      "start": "00:01:43.020",
+      "end": "00:01:48.300",
+      "text": "trabajo práctico en un único archivo\nmein<00:01:43.829><c> del</c><00:01:44.189><c> 112</c>"
+    },
+    {
+      "cue_index": 72,
+      "start": "00:01:48.300",
+      "end": "00:01:48.310",
+      "text": ""
+    },
+    {
+      "cue_index": 73,
+      "start": "00:01:48.310",
+      "end": "00:01:50.240",
+      "text": ""
+    },
+    {
+      "cue_index": 74,
+      "start": "00:01:50.240",
+      "end": "00:01:50.250",
+      "text": "es una posible estructura"
+    },
+    {
+      "cue_index": 75,
+      "start": "00:01:50.250",
+      "end": "00:01:53.039",
+      "text": "es una posible estructura\ncomo<00:01:51.250><c> se</c><00:01:51.369><c> hacía</c><00:01:51.520><c> al</c><00:01:51.670><c> principio</c><00:01:51.750><c> como</c><00:01:52.750><c> incluso</c>"
+    },
+    {
+      "cue_index": 76,
+      "start": "00:01:53.039",
+      "end": "00:01:53.049",
+      "text": "como se hacía al principio como incluso"
+    },
+    {
+      "cue_index": 77,
+      "start": "00:01:53.049",
+      "end": "00:01:54.520",
+      "text": "como se hacía al principio como incluso\nalgunos"
+    },
+    {
+      "cue_index": 78,
+      "start": "00:01:54.520",
+      "end": "00:01:54.530",
+      "text": "algunos"
+    },
+    {
+      "cue_index": 79,
+      "start": "00:01:54.530",
+      "end": "00:01:58.000",
+      "text": "algunos\ncarnal<00:01:55.310><c> son</c><00:01:55.549><c> hasta</c><00:01:55.850><c> el</c><00:01:55.880><c> día</c><00:01:56.030><c> de</c><00:01:56.180><c> hoy</c>"
+    },
+    {
+      "cue_index": 80,
+      "start": "00:01:58.000",
+      "end": "00:01:58.010",
+      "text": "carnal son hasta el día de hoy"
+    },
+    {
+      "cue_index": 81,
+      "start": "00:01:58.010",
+      "end": "00:02:00.880",
+      "text": "carnal son hasta el día de hoy\nen<00:01:58.700><c> esta</c><00:01:58.880><c> arquitectura</c><00:01:59.650><c> el</c><00:02:00.650><c> sistema</c>"
+    },
+    {
+      "cue_index": 82,
+      "start": "00:02:00.880",
+      "end": "00:02:00.890",
+      "text": "en esta arquitectura el sistema"
+    },
+    {
+      "cue_index": 83,
+      "start": "00:02:00.890",
+      "end": "00:02:03.010",
+      "text": "en esta arquitectura el sistema\noperativo<00:02:01.100><c> es</c><00:02:01.850><c> un</c><00:02:02.000><c> gran</c><00:02:02.240><c> módulo</c><00:02:02.600><c> que</c><00:02:02.690><c> corremos</c>"
+    },
+    {
+      "cue_index": 84,
+      "start": "00:02:03.010",
+      "end": "00:02:03.020",
+      "text": "operativo es un gran módulo que corremos"
+    },
+    {
+      "cue_index": 85,
+      "start": "00:02:03.020",
+      "end": "00:02:06.240",
+      "text": "operativo es un gran módulo que corremos\ntodos<00:02:03.290><c> modos</c><00:02:03.650><c> obviamente</c>"
+    },
+    {
+      "cue_index": 86,
+      "start": "00:02:06.240",
+      "end": "00:02:06.250",
+      "text": "todos modos obviamente"
+    },
+    {
+      "cue_index": 87,
+      "start": "00:02:06.250",
+      "end": "00:02:07.950",
+      "text": "todos modos obviamente\nlos<00:02:06.760><c> procesos</c><00:02:07.150><c> como</c><00:02:07.330><c> ya</c><00:02:07.480><c> le</c><00:02:07.630><c> hemos</c><00:02:07.750><c> estado</c>"
+    },
+    {
+      "cue_index": 88,
+      "start": "00:02:07.950",
+      "end": "00:02:07.960",
+      "text": "los procesos como ya le hemos estado"
+    },
+    {
+      "cue_index": 89,
+      "start": "00:02:07.960",
+      "end": "00:02:12.600",
+      "text": "los procesos como ya le hemos estado\nviendo<00:02:08.880><c> correremos</c><00:02:09.880><c> de</c><00:02:10.030><c> usuario</c>"
+    },
+    {
+      "cue_index": 90,
+      "start": "00:02:12.600",
+      "end": "00:02:12.610",
+      "text": ""
+    },
+    {
+      "cue_index": 91,
+      "start": "00:02:12.610",
+      "end": "00:02:17.320",
+      "text": ""
+    },
+    {
+      "cue_index": 92,
+      "start": "00:02:17.320",
+      "end": "00:02:17.330",
+      "text": "y en este gran módulo"
+    },
+    {
+      "cue_index": 93,
+      "start": "00:02:17.330",
+      "end": "00:02:20.290",
+      "text": "y en este gran módulo\nsi<00:02:17.840><c> no</c><00:02:17.960><c> pensamos</c><00:02:18.290><c> en</c><00:02:18.620><c> los</c><00:02:19.010><c> términos</c><00:02:19.760><c> de</c><00:02:19.850><c> un</c>"
+    },
+    {
+      "cue_index": 94,
+      "start": "00:02:20.290",
+      "end": "00:02:20.300",
+      "text": "si no pensamos en los términos de un"
+    },
+    {
+      "cue_index": 95,
+      "start": "00:02:20.300",
+      "end": "00:02:23.059",
+      "text": "si no pensamos en los términos de un\nlenguaje<00:02:20.690><c> como</c><00:02:20.960><c> sé</c>"
+    },
+    {
+      "cue_index": 96,
+      "start": "00:02:23.059",
+      "end": "00:02:23.069",
+      "text": "lenguaje como sé"
+    },
+    {
+      "cue_index": 97,
+      "start": "00:02:23.069",
+      "end": "00:02:25.130",
+      "text": "lenguaje como sé\nno<00:02:23.700><c> hay</c><00:02:23.790><c> separación</c><00:02:24.090><c> entre</c><00:02:24.480><c> todo</c><00:02:24.689><c> lo</c><00:02:24.780><c> que</c><00:02:24.870><c> pasa</c>"
+    },
+    {
+      "cue_index": 98,
+      "start": "00:02:25.130",
+      "end": "00:02:25.140",
+      "text": "no hay separación entre todo lo que pasa"
+    },
+    {
+      "cue_index": 99,
+      "start": "00:02:25.140",
+      "end": "00:02:27.530",
+      "text": "no hay separación entre todo lo que pasa\ndentro<00:02:25.379><c> del</c><00:02:25.650><c> sistema</c><00:02:25.739><c> operativo</c><00:02:26.480><c> por</c><00:02:27.480><c> lo</c>"
+    },
+    {
+      "cue_index": 100,
+      "start": "00:02:27.530",
+      "end": "00:02:27.540",
+      "text": "dentro del sistema operativo por lo"
+    },
+    {
+      "cue_index": 101,
+      "start": "00:02:27.540",
+      "end": "00:02:29.330",
+      "text": "dentro del sistema operativo por lo\ntanto<00:02:27.840><c> si</c><00:02:28.049><c> eres</c><00:02:28.139><c> una</c><00:02:28.379><c> variable</c><00:02:28.829><c> en</c><00:02:29.099><c> algún</c>"
+    },
+    {
+      "cue_index": 102,
+      "start": "00:02:29.330",
+      "end": "00:02:29.340",
+      "text": "tanto si eres una variable en algún"
+    },
+    {
+      "cue_index": 103,
+      "start": "00:02:29.340",
+      "end": "00:02:31.900",
+      "text": "tanto si eres una variable en algún\nlugar"
+    },
+    {
+      "cue_index": 104,
+      "start": "00:02:31.900",
+      "end": "00:02:31.910",
+      "text": ""
+    },
+    {
+      "cue_index": 105,
+      "start": "00:02:31.910",
+      "end": "00:02:34.330",
+      "text": ""
+    },
+    {
+      "cue_index": 106,
+      "start": "00:02:34.330",
+      "end": "00:02:34.340",
+      "text": "esa variable está accesible por"
+    },
+    {
+      "cue_index": 107,
+      "start": "00:02:34.340",
+      "end": "00:02:37.030",
+      "text": "esa variable está accesible por\ncualquier<00:02:34.730><c> otro</c><00:02:34.910><c> lugar</c><00:02:35.210><c> de</c><00:02:35.780><c> el</c><00:02:36.500><c> código</c><00:02:36.800><c> fuente</c>"
+    },
+    {
+      "cue_index": 108,
+      "start": "00:02:37.030",
+      "end": "00:02:37.040",
+      "text": "cualquier otro lugar de el código fuente"
+    },
+    {
+      "cue_index": 109,
+      "start": "00:02:37.040",
+      "end": "00:02:42.059",
+      "text": "cualquier otro lugar de el código fuente\ndel<00:02:37.340><c> módulo</c>"
+    },
+    {
+      "cue_index": 110,
+      "start": "00:02:42.059",
+      "end": "00:02:42.069",
+      "text": ""
+    },
+    {
+      "cue_index": 111,
+      "start": "00:02:42.069",
+      "end": "00:02:45.200",
+      "text": ""
+    },
+    {
+      "cue_index": 112,
+      "start": "00:02:45.200",
+      "end": "00:02:45.210",
+      "text": "y no hay separación alguna no"
+    },
+    {
+      "cue_index": 113,
+      "start": "00:02:45.210",
+      "end": "00:02:47.000",
+      "text": "y no hay separación alguna no\ntenemos<00:02:45.960><c> por</c><00:02:46.050><c> ejemplo</c><00:02:46.110><c> una</c><00:02:46.350><c> función</c><00:02:46.830><c> que</c>"
+    },
+    {
+      "cue_index": 114,
+      "start": "00:02:47.000",
+      "end": "00:02:47.010",
+      "text": "tenemos por ejemplo una función que"
+    },
+    {
+      "cue_index": 115,
+      "start": "00:02:47.010",
+      "end": "00:02:49.480",
+      "text": "tenemos por ejemplo una función que\npuede<00:02:47.220><c> acceder</c><00:02:47.550><c> a</c><00:02:47.610><c> esta</c><00:02:47.760><c> variable</c>"
+    },
+    {
+      "cue_index": 116,
+      "start": "00:02:49.480",
+      "end": "00:02:49.490",
+      "text": "puede acceder a esta variable"
+    },
+    {
+      "cue_index": 117,
+      "start": "00:02:49.490",
+      "end": "00:02:51.220",
+      "text": "puede acceder a esta variable\ntambién<00:02:50.180><c> lo</c><00:02:50.240><c> puedo</c><00:02:50.480><c> hacer</c><00:02:50.690><c> desde</c><00:02:50.930><c> otra</c>"
+    },
+    {
+      "cue_index": 118,
+      "start": "00:02:51.220",
+      "end": "00:02:51.230",
+      "text": "también lo puedo hacer desde otra"
+    },
+    {
+      "cue_index": 119,
+      "start": "00:02:51.230",
+      "end": "00:02:54.490",
+      "text": "también lo puedo hacer desde otra\nvariable<00:02:51.530><c> no</c><00:02:51.860><c> desde</c><00:02:52.580><c> otra</c><00:02:52.730><c> función</c>"
+    },
+    {
+      "cue_index": 120,
+      "start": "00:02:54.490",
+      "end": "00:02:54.500",
+      "text": "variable no desde otra función"
+    },
+    {
+      "cue_index": 121,
+      "start": "00:02:54.500",
+      "end": "00:02:56.230",
+      "text": "variable no desde otra función\nno<00:02:55.040><c> hay</c><00:02:55.130><c> como</c><00:02:55.370><c> otras</c><00:02:55.580><c> estructuras</c><00:02:56.090><c> que</c><00:02:56.150><c> me</c>"
+    },
+    {
+      "cue_index": 122,
+      "start": "00:02:56.230",
+      "end": "00:02:56.240",
+      "text": "no hay como otras estructuras que me"
+    },
+    {
+      "cue_index": 123,
+      "start": "00:02:56.240",
+      "end": "00:02:58.080",
+      "text": "no hay como otras estructuras que me\npermitan<00:02:56.540><c> generar</c><00:02:56.930><c> es</c>"
+    },
+    {
+      "cue_index": 124,
+      "start": "00:02:58.080",
+      "end": "00:02:58.090",
+      "text": "permitan generar es"
+    },
+    {
+      "cue_index": 125,
+      "start": "00:02:58.090",
+      "end": "00:03:00.869",
+      "text": "permitan generar es\ndistintos<00:02:58.900><c> niveles</c><00:02:59.019><c> de</c><00:02:59.260><c> alcance</c><00:02:59.830><c> o</c><00:02:59.879><c> como</c>"
+    },
+    {
+      "cue_index": 126,
+      "start": "00:03:00.869",
+      "end": "00:03:00.879",
+      "text": "distintos niveles de alcance o como"
+    },
+    {
+      "cue_index": 127,
+      "start": "00:03:00.879",
+      "end": "00:03:03.479",
+      "text": "distintos niveles de alcance o como\nseparaciones<00:03:01.660><c> es</c><00:03:02.650><c> la</c><00:03:02.739><c> consecuencia</c><00:03:03.069><c> de</c><00:03:03.280><c> todo</c>"
+    },
+    {
+      "cue_index": 128,
+      "start": "00:03:03.479",
+      "end": "00:03:03.489",
+      "text": "separaciones es la consecuencia de todo"
+    },
+    {
+      "cue_index": 129,
+      "start": "00:03:03.489",
+      "end": "00:03:05.850",
+      "text": "separaciones es la consecuencia de todo\njunto"
+    },
+    {
+      "cue_index": 130,
+      "start": "00:03:05.850",
+      "end": "00:03:05.860",
+      "text": ""
+    },
+    {
+      "cue_index": 131,
+      "start": "00:03:05.860",
+      "end": "00:03:06.710",
+      "text": ""
+    },
+    {
+      "cue_index": 132,
+      "start": "00:03:06.710",
+      "end": "00:03:06.720",
+      "text": "así que"
+    },
+    {
+      "cue_index": 133,
+      "start": "00:03:06.720",
+      "end": "00:03:10.710",
+      "text": "así que\nadentro<00:03:07.720><c> de</c><00:03:07.840><c> ese</c><00:03:07.989><c> gran</c><00:03:08.980><c> módulo</c><00:03:09.430><c> se</c><00:03:10.300><c> puede</c><00:03:10.540><c> ver</c>"
+    },
+    {
+      "cue_index": 134,
+      "start": "00:03:10.710",
+      "end": "00:03:10.720",
+      "text": "adentro de ese gran módulo se puede ver"
+    },
+    {
+      "cue_index": 135,
+      "start": "00:03:10.720",
+      "end": "00:03:12.300",
+      "text": "adentro de ese gran módulo se puede ver\nbastante<00:03:11.019><c> caótico</c><00:03:11.590><c> no</c><00:03:11.739><c> si</c><00:03:11.920><c> yo</c><00:03:12.040><c> tengo</c><00:03:12.220><c> un</c>"
+    },
+    {
+      "cue_index": 136,
+      "start": "00:03:12.300",
+      "end": "00:03:12.310",
+      "text": "bastante caótico no si yo tengo un"
+    },
+    {
+      "cue_index": 137,
+      "start": "00:03:12.310",
+      "end": "00:03:14.890",
+      "text": "bastante caótico no si yo tengo un\nsistema<00:03:12.430><c> muy</c><00:03:12.760><c> grande</c>"
+    },
+    {
+      "cue_index": 138,
+      "start": "00:03:14.890",
+      "end": "00:03:14.900",
+      "text": "sistema muy grande"
+    },
+    {
+      "cue_index": 139,
+      "start": "00:03:14.900",
+      "end": "00:03:16.630",
+      "text": "sistema muy grande\naunque<00:03:15.470><c> al</c><00:03:15.530><c> mismo</c><00:03:15.620><c> tiempo</c><00:03:16.010><c> estar</c><00:03:16.280><c> todo</c><00:03:16.489><c> tan</c>"
+    },
+    {
+      "cue_index": 140,
+      "start": "00:03:16.630",
+      "end": "00:03:16.640",
+      "text": "aunque al mismo tiempo estar todo tan"
+    },
+    {
+      "cue_index": 141,
+      "start": "00:03:16.640",
+      "end": "00:03:19.539",
+      "text": "aunque al mismo tiempo estar todo tan\njunto<00:03:17.500><c> es</c><00:03:18.500><c> probable</c><00:03:18.829><c> que</c><00:03:18.920><c> funcione</c><00:03:19.129><c> más</c>"
+    },
+    {
+      "cue_index": 142,
+      "start": "00:03:19.539",
+      "end": "00:03:19.549",
+      "text": "junto es probable que funcione más"
+    },
+    {
+      "cue_index": 143,
+      "start": "00:03:19.549",
+      "end": "00:03:21.780",
+      "text": "junto es probable que funcione más\nrápido<00:03:19.939><c> porque</c><00:03:20.150><c> no</c><00:03:20.299><c> tengo</c>"
+    },
+    {
+      "cue_index": 144,
+      "start": "00:03:21.780",
+      "end": "00:03:21.790",
+      "text": "rápido porque no tengo"
+    },
+    {
+      "cue_index": 145,
+      "start": "00:03:21.790",
+      "end": "00:03:24.539",
+      "text": "rápido porque no tengo\nburocracia<00:03:22.719><c> digamos</c><00:03:23.319><c> para</c><00:03:23.530><c> poder</c><00:03:23.829><c> acceder</c><00:03:24.370><c> a</c>"
+    },
+    {
+      "cue_index": 146,
+      "start": "00:03:24.539",
+      "end": "00:03:24.549",
+      "text": "burocracia digamos para poder acceder a"
+    },
+    {
+      "cue_index": 147,
+      "start": "00:03:24.549",
+      "end": "00:03:29.170",
+      "text": "burocracia digamos para poder acceder a\nuna<00:03:24.730><c> variable</c><00:03:25.000><c> que</c><00:03:25.120><c> la</c><00:03:25.209><c> tengo</c><00:03:25.480><c> ahí</c><00:03:25.569><c> no</c>"
+    },
+    {
+      "cue_index": 148,
+      "start": "00:03:29.170",
+      "end": "00:03:29.180",
+      "text": ""
+    },
+    {
+      "cue_index": 149,
+      "start": "00:03:29.180",
+      "end": "00:03:32.160",
+      "text": ""
+    },
+    {
+      "cue_index": 150,
+      "start": "00:03:32.160",
+      "end": "00:03:32.170",
+      "text": "cuando los sistemas empezaron a ser"
+    },
+    {
+      "cue_index": 151,
+      "start": "00:03:32.170",
+      "end": "00:03:34.569",
+      "text": "cuando los sistemas empezaron a ser\ndos<00:03:33.170><c> sistemas</c><00:03:33.439><c> arrancas</c><00:03:33.890><c> de</c><00:03:34.129><c> una</c><00:03:34.430><c> manera</c>"
+    },
+    {
+      "cue_index": 152,
+      "start": "00:03:34.569",
+      "end": "00:03:34.579",
+      "text": "dos sistemas arrancas de una manera"
+    },
+    {
+      "cue_index": 153,
+      "start": "00:03:34.579",
+      "end": "00:03:36.490",
+      "text": "dos sistemas arrancas de una manera\nmonolítica<00:03:35.060><c> y</c><00:03:35.450><c> después</c><00:03:36.019><c> cuando</c><00:03:36.109><c> se</c><00:03:36.230><c> vuelve</c>"
+    },
+    {
+      "cue_index": 154,
+      "start": "00:03:36.490",
+      "end": "00:03:36.500",
+      "text": "monolítica y después cuando se vuelve"
+    },
+    {
+      "cue_index": 155,
+      "start": "00:03:36.500",
+      "end": "00:03:40.270",
+      "text": "monolítica y después cuando se vuelve\ngrande<00:03:37.120><c> necesario</c><00:03:38.120><c> pensarlo</c><00:03:38.510><c> distinto</c>"
+    },
+    {
+      "cue_index": 156,
+      "start": "00:03:40.270",
+      "end": "00:03:40.280",
+      "text": "grande necesario pensarlo distinto"
+    },
+    {
+      "cue_index": 157,
+      "start": "00:03:40.280",
+      "end": "00:03:43.040",
+      "text": "grande necesario pensarlo distinto\nno"
+    },
+    {
+      "cue_index": 158,
+      "start": "00:03:43.040",
+      "end": "00:03:43.050",
+      "text": ""
+    },
+    {
+      "cue_index": 159,
+      "start": "00:03:43.050",
+      "end": "00:03:44.480",
+      "text": ""
+    },
+    {
+      "cue_index": 160,
+      "start": "00:03:44.480",
+      "end": "00:03:44.490",
+      "text": "lindo"
+    },
+    {
+      "cue_index": 161,
+      "start": "00:03:44.490",
+      "end": "00:03:46.940",
+      "text": "lindo\ndato<00:03:44.760><c> 2</c><00:03:44.880><c> linux</c><00:03:45.360><c> como</c><00:03:45.600><c> windows</c><00:03:46.260><c> tiene</c><00:03:46.470><c> una</c>"
+    },
+    {
+      "cue_index": 162,
+      "start": "00:03:46.940",
+      "end": "00:03:46.950",
+      "text": "dato 2 linux como windows tiene una"
+    },
+    {
+      "cue_index": 163,
+      "start": "00:03:46.950",
+      "end": "00:03:49.190",
+      "text": "dato 2 linux como windows tiene una\nesencia<00:03:47.130><c> de</c><00:03:47.370><c> arquitectura</c>"
+    },
+    {
+      "cue_index": 164,
+      "start": "00:03:49.190",
+      "end": "00:03:49.200",
+      "text": "esencia de arquitectura"
+    },
+    {
+      "cue_index": 165,
+      "start": "00:03:49.200",
+      "end": "00:03:51.780",
+      "text": "esencia de arquitectura\nmonolítica<00:03:50.200><c> aunque</c><00:03:51.069><c> no</c><00:03:51.220><c> es</c><00:03:51.340><c> un</c><00:03:51.489><c> quilombo</c>"
+    },
+    {
+      "cue_index": 166,
+      "start": "00:03:51.780",
+      "end": "00:03:51.790",
+      "text": "monolítica aunque no es un quilombo"
+    },
+    {
+      "cue_index": 167,
+      "start": "00:03:51.790",
+      "end": "00:03:53.850",
+      "text": "monolítica aunque no es un quilombo\ndentro<00:03:52.629><c> del</c><00:03:52.720><c> módulo</c><00:03:52.900><c> sino</c><00:03:53.200><c> que</c><00:03:53.319><c> hice</c><00:03:53.650><c> como</c>"
+    },
+    {
+      "cue_index": 168,
+      "start": "00:03:53.850",
+      "end": "00:03:53.860",
+      "text": "dentro del módulo sino que hice como"
+    },
+    {
+      "cue_index": 169,
+      "start": "00:03:53.860",
+      "end": "00:03:55.890",
+      "text": "dentro del módulo sino que hice como\nseparaciones<00:03:54.610><c> internas</c><00:03:55.299><c> un</c><00:03:55.569><c> poco</c><00:03:55.780><c> más</c>"
+    },
+    {
+      "cue_index": 170,
+      "start": "00:03:55.890",
+      "end": "00:03:55.900",
+      "text": "separaciones internas un poco más"
+    },
+    {
+      "cue_index": 171,
+      "start": "00:03:55.900",
+      "end": "00:03:59.050",
+      "text": "separaciones internas un poco más\nprolija"
+    },
+    {
+      "cue_index": 172,
+      "start": "00:03:59.050",
+      "end": "00:03:59.060",
+      "text": ""
+    },
+    {
+      "cue_index": 173,
+      "start": "00:03:59.060",
+      "end": "00:04:01.930",
+      "text": ""
+    },
+    {
+      "cue_index": 174,
+      "start": "00:04:01.930",
+      "end": "00:04:01.940",
+      "text": "otra propuesta de arquitectura es una"
+    },
+    {
+      "cue_index": 175,
+      "start": "00:04:01.940",
+      "end": "00:04:03.670",
+      "text": "otra propuesta de arquitectura es una\npregunta<00:04:02.180><c> que</c><00:04:02.540><c> plantea</c><00:04:03.319><c> el</c><00:04:03.440><c> sistema</c>"
+    },
+    {
+      "cue_index": 176,
+      "start": "00:04:03.670",
+      "end": "00:04:03.680",
+      "text": "pregunta que plantea el sistema"
+    },
+    {
+      "cue_index": 177,
+      "start": "00:04:03.680",
+      "end": "00:04:06.710",
+      "text": "pregunta que plantea el sistema\noperativo<00:04:03.890><c> partido</c><00:04:04.489><c> en</c><00:04:04.580><c> capas</c>"
+    },
+    {
+      "cue_index": 178,
+      "start": "00:04:06.710",
+      "end": "00:04:06.720",
+      "text": "operativo partido en capas"
+    },
+    {
+      "cue_index": 179,
+      "start": "00:04:06.720",
+      "end": "00:04:09.760",
+      "text": "operativo partido en capas\nel<00:04:07.110><c> terno</c><00:04:07.560><c> por</c><00:04:07.740><c> capas</c><00:04:08.040><c> o</c><00:04:08.160><c> leyendo</c>"
+    },
+    {
+      "cue_index": 180,
+      "start": "00:04:09.760",
+      "end": "00:04:09.770",
+      "text": "el terno por capas o leyendo"
+    },
+    {
+      "cue_index": 181,
+      "start": "00:04:09.770",
+      "end": "00:04:12.940",
+      "text": "el terno por capas o leyendo\ny<00:04:09.890><c> cada</c><00:04:10.580><c> capa</c><00:04:10.880><c> está</c><00:04:11.570><c> arriba</c><00:04:11.900><c> de</c><00:04:11.990><c> otra</c><00:04:12.290><c> y</c><00:04:12.590><c> sólo</c>"
+    },
+    {
+      "cue_index": 182,
+      "start": "00:04:12.940",
+      "end": "00:04:12.950",
+      "text": "y cada capa está arriba de otra y sólo"
+    },
+    {
+      "cue_index": 183,
+      "start": "00:04:12.950",
+      "end": "00:04:16.080",
+      "text": "y cada capa está arriba de otra y sólo\npuedo<00:04:13.130><c> hablar</c><00:04:13.220><c> con</c><00:04:13.840><c> la</c><00:04:14.840><c> de</c><00:04:14.960><c> abajo</c><00:04:15.110><c> digamos</c><00:04:15.770><c> y</c>"
+    },
+    {
+      "cue_index": 184,
+      "start": "00:04:16.080",
+      "end": "00:04:16.090",
+      "text": "puedo hablar con la de abajo digamos y"
+    },
+    {
+      "cue_index": 185,
+      "start": "00:04:16.090",
+      "end": "00:04:19.930",
+      "text": "puedo hablar con la de abajo digamos y\nrecibir<00:04:17.090><c> peticiones</c><00:04:17.360><c> de</c><00:04:17.660><c> la</c><00:04:17.780><c> de</c><00:04:17.870><c> arriba</c>"
+    },
+    {
+      "cue_index": 186,
+      "start": "00:04:19.930",
+      "end": "00:04:19.940",
+      "text": "recibir peticiones de la de arriba"
+    },
+    {
+      "cue_index": 187,
+      "start": "00:04:19.940",
+      "end": "00:04:25.700",
+      "text": "recibir peticiones de la de arriba\nhay<00:04:20.480><c> un</c><00:04:20.690><c> ejemplo</c><00:04:20.930><c> de</c>"
+    },
+    {
+      "cue_index": 188,
+      "start": "00:04:25.700",
+      "end": "00:04:25.710",
+      "text": ""
+    },
+    {
+      "cue_index": 189,
+      "start": "00:04:25.710",
+      "end": "00:04:27.140",
+      "text": ""
+    },
+    {
+      "cue_index": 190,
+      "start": "00:04:27.140",
+      "end": "00:04:27.150",
+      "text": "como podrían estar ordenados los"
+    },
+    {
+      "cue_index": 191,
+      "start": "00:04:27.150",
+      "end": "00:04:28.550",
+      "text": "como podrían estar ordenados los\nprocesos<00:04:27.720><c> un</c><00:04:27.930><c> poco</c><00:04:28.110><c> lo</c><00:04:28.199><c> que</c><00:04:28.289><c> dice</c><00:04:28.470><c> la</c>"
+    },
+    {
+      "cue_index": 192,
+      "start": "00:04:28.550",
+      "end": "00:04:28.560",
+      "text": "procesos un poco lo que dice la"
+    },
+    {
+      "cue_index": 193,
+      "start": "00:04:28.560",
+      "end": "00:04:29.779",
+      "text": "procesos un poco lo que dice la\nbibliografía<00:04:28.979><c> es</c><00:04:29.069><c> que</c><00:04:29.130><c> es</c><00:04:29.190><c> difícil</c><00:04:29.550><c> lograr</c>"
+    },
+    {
+      "cue_index": 194,
+      "start": "00:04:29.779",
+      "end": "00:04:29.789",
+      "text": "bibliografía es que es difícil lograr"
+    },
+    {
+      "cue_index": 195,
+      "start": "00:04:29.789",
+      "end": "00:04:33.700",
+      "text": "bibliografía es que es difícil lograr\nuna<00:04:30.210><c> organización</c><00:04:30.660><c> que</c><00:04:31.639><c> tiene</c><00:04:32.639><c> sentido</c>"
+    },
+    {
+      "cue_index": 196,
+      "start": "00:04:33.700",
+      "end": "00:04:33.710",
+      "text": "una organización que tiene sentido"
+    },
+    {
+      "cue_index": 197,
+      "start": "00:04:33.710",
+      "end": "00:04:37.040",
+      "text": "una organización que tiene sentido\nporque<00:04:34.710><c> ponen</c><00:04:34.979><c> el</c><00:04:35.130><c> módulo</c><00:04:35.520><c> de</c><00:04:36.050><c> intérpretes</c>"
+    },
+    {
+      "cue_index": 198,
+      "start": "00:04:37.040",
+      "end": "00:04:37.050",
+      "text": "porque ponen el módulo de intérpretes"
+    },
+    {
+      "cue_index": 199,
+      "start": "00:04:37.050",
+      "end": "00:04:38.420",
+      "text": "porque ponen el módulo de intérpretes\ncommunication<00:04:37.590><c> tiene</c><00:04:37.800><c> que</c><00:04:37.919><c> hablar</c><00:04:38.099><c> con</c><00:04:38.190><c> él</c><00:04:38.340><c> de</c>"
+    },
+    {
+      "cue_index": 200,
+      "start": "00:04:38.420",
+      "end": "00:04:38.430",
+      "text": "communication tiene que hablar con él de"
+    },
+    {
+      "cue_index": 201,
+      "start": "00:04:38.430",
+      "end": "00:04:41.629",
+      "text": "communication tiene que hablar con él de\nahora<00:04:38.460><c> virtual</c><00:04:39.080><c> y</c><00:04:40.080><c> hay</c><00:04:40.650><c> que</c><00:04:40.770><c> es</c><00:04:40.860><c> como</c><00:04:41.520><c> que</c>"
+    },
+    {
+      "cue_index": 202,
+      "start": "00:04:41.629",
+      "end": "00:04:41.639",
+      "text": "ahora virtual y hay que es como que"
+    },
+    {
+      "cue_index": 203,
+      "start": "00:04:41.639",
+      "end": "00:04:44.510",
+      "text": "ahora virtual y hay que es como que\nincumplir<00:04:42.210><c> esta</c><00:04:42.509><c> premisa</c><00:04:42.930><c> dt</c><00:04:43.250><c> de</c><00:04:44.250><c> que</c><00:04:44.370><c> están</c>"
+    },
+    {
+      "cue_index": 204,
+      "start": "00:04:44.510",
+      "end": "00:04:44.520",
+      "text": "incumplir esta premisa dt de que están"
+    },
+    {
+      "cue_index": 205,
+      "start": "00:04:44.520",
+      "end": "00:04:47.180",
+      "text": "incumplir esta premisa dt de que están\nordenados<00:04:44.880><c> en</c><00:04:45.090><c> capas</c><00:04:45.389><c> porque</c><00:04:45.949><c> solo</c><00:04:46.949><c> hablan</c>"
+    },
+    {
+      "cue_index": 206,
+      "start": "00:04:47.180",
+      "end": "00:04:47.190",
+      "text": "ordenados en capas porque solo hablan"
+    },
+    {
+      "cue_index": 207,
+      "start": "00:04:47.190",
+      "end": "00:04:50.480",
+      "text": "ordenados en capas porque solo hablan\ncon<00:04:47.370><c> la</c><00:04:47.460><c> capa</c><00:04:47.699><c> subyacente</c>"
+    },
+    {
+      "cue_index": 208,
+      "start": "00:04:50.480",
+      "end": "00:04:50.490",
+      "text": ""
+    },
+    {
+      "cue_index": 209,
+      "start": "00:04:50.490",
+      "end": "00:04:52.730",
+      "text": ""
+    },
+    {
+      "cue_index": 210,
+      "start": "00:04:52.730",
+      "end": "00:04:52.740",
+      "text": "así todos todo esto corremos un modo"
+    },
+    {
+      "cue_index": 211,
+      "start": "00:04:52.740",
+      "end": "00:04:55.279",
+      "text": "así todos todo esto corremos un modo\ncarne<00:04:53.160><c> por</c><00:04:53.819><c> más</c><00:04:54.000><c> que</c><00:04:54.090><c> está</c><00:04:54.210><c> separado</c><00:04:54.690><c> como</c><00:04:54.900><c> en</c>"
+    },
+    {
+      "cue_index": 212,
+      "start": "00:04:55.279",
+      "end": "00:04:55.289",
+      "text": "carne por más que está separado como en"
+    },
+    {
+      "cue_index": 213,
+      "start": "00:04:55.289",
+      "end": "00:04:57.530",
+      "text": "carne por más que está separado como en\ncapas"
+    },
+    {
+      "cue_index": 214,
+      "start": "00:04:57.530",
+      "end": "00:04:57.540",
+      "text": "capas"
+    },
+    {
+      "cue_index": 215,
+      "start": "00:04:57.540",
+      "end": "00:05:00.170",
+      "text": "capas\ny<00:04:58.080><c> por</c><00:04:58.290><c> lo</c><00:04:58.380><c> tanto</c><00:04:58.440><c> al</c><00:04:59.160><c> estar</c><00:04:59.400><c> modo</c><00:04:59.670><c> carmelo</c><00:05:00.030><c> por</c>"
+    },
+    {
+      "cue_index": 216,
+      "start": "00:05:00.170",
+      "end": "00:05:00.180",
+      "text": "y por lo tanto al estar modo carmelo por"
+    },
+    {
+      "cue_index": 217,
+      "start": "00:05:00.180",
+      "end": "00:05:02.350",
+      "text": "y por lo tanto al estar modo carmelo por\nmás<00:05:00.330><c> que</c><00:05:00.450><c> haya</c><00:05:00.660><c> una</c><00:05:00.900><c> regla</c><00:05:01.380><c> de</c><00:05:01.470><c> separación</c>"
+    },
+    {
+      "cue_index": 218,
+      "start": "00:05:02.350",
+      "end": "00:05:02.360",
+      "text": "más que haya una regla de separación"
+    },
+    {
+      "cue_index": 219,
+      "start": "00:05:02.360",
+      "end": "00:05:04.970",
+      "text": "más que haya una regla de separación\nen<00:05:03.360><c> buscar</c><00:05:03.660><c> siempre</c><00:05:03.960><c> esté</c><00:05:04.230><c> a</c><00:05:04.260><c> superpoderes</c>"
+    },
+    {
+      "cue_index": 220,
+      "start": "00:05:04.970",
+      "end": "00:05:04.980",
+      "text": "en buscar siempre esté a superpoderes"
+    },
+    {
+      "cue_index": 221,
+      "start": "00:05:04.980",
+      "end": "00:05:08.260",
+      "text": "en buscar siempre esté a superpoderes\nentonces<00:05:05.250><c> es</c><00:05:05.310><c> un</c><00:05:05.370><c> error</c><00:05:05.640><c> en</c><00:05:05.790><c> el</c><00:05:05.850><c> file</c><00:05:06.090><c> system</c>"
+    },
+    {
+      "cue_index": 222,
+      "start": "00:05:08.260",
+      "end": "00:05:08.270",
+      "text": ""
+    },
+    {
+      "cue_index": 223,
+      "start": "00:05:08.270",
+      "end": "00:05:10.240",
+      "text": ""
+    },
+    {
+      "cue_index": 224,
+      "start": "00:05:10.240",
+      "end": "00:05:10.250",
+      "text": "en un puntero puede generar que escriba"
+    },
+    {
+      "cue_index": 225,
+      "start": "00:05:10.250",
+      "end": "00:05:16.550",
+      "text": "en un puntero puede generar que escriba\nen<00:05:11.210><c> esta</c><00:05:11.420><c> otra</c><00:05:11.630><c> capa</c>"
+    },
+    {
+      "cue_index": 226,
+      "start": "00:05:16.550",
+      "end": "00:05:16.560",
+      "text": ""
+    },
+    {
+      "cue_index": 227,
+      "start": "00:05:16.560",
+      "end": "00:05:19.220",
+      "text": ""
+    },
+    {
+      "cue_index": 228,
+      "start": "00:05:19.220",
+      "end": "00:05:19.230",
+      "text": "una arquitectura de micro carnal por el"
+    },
+    {
+      "cue_index": 229,
+      "start": "00:05:19.230",
+      "end": "00:05:22.520",
+      "text": "una arquitectura de micro carnal por el\ncontrario<00:05:19.800><c> y</c><00:05:20.550><c> ya</c><00:05:20.639><c> estamos</c><00:05:20.910><c> en</c><00:05:21.060><c> la</c><00:05:21.150><c> tercera</c><00:05:21.600><c> y</c>"
+    },
+    {
+      "cue_index": 230,
+      "start": "00:05:22.520",
+      "end": "00:05:22.530",
+      "text": "contrario y ya estamos en la tercera y"
+    },
+    {
+      "cue_index": 231,
+      "start": "00:05:22.530",
+      "end": "00:05:25.580",
+      "text": "contrario y ya estamos en la tercera y\núltima"
+    },
+    {
+      "cue_index": 232,
+      "start": "00:05:25.580",
+      "end": "00:05:25.590",
+      "text": ""
+    },
+    {
+      "cue_index": 233,
+      "start": "00:05:25.590",
+      "end": "00:05:28.700",
+      "text": ""
+    },
+    {
+      "cue_index": 234,
+      "start": "00:05:28.700",
+      "end": "00:05:28.710",
+      "text": "tienen la particularidad de que agarra"
+    },
+    {
+      "cue_index": 235,
+      "start": "00:05:28.710",
+      "end": "00:05:31.340",
+      "text": "tienen la particularidad de que agarra\nlas<00:05:29.430><c> funcionalidades</c><00:05:30.000><c> más</c><00:05:30.330><c> esenciales</c><00:05:31.110><c> unas</c>"
+    },
+    {
+      "cue_index": 236,
+      "start": "00:05:31.340",
+      "end": "00:05:31.350",
+      "text": "las funcionalidades más esenciales unas"
+    },
+    {
+      "cue_index": 237,
+      "start": "00:05:31.350",
+      "end": "00:05:34.700",
+      "text": "las funcionalidades más esenciales unas\npocas<00:05:31.680><c> de</c><00:05:32.550><c> un</c><00:05:32.640><c> kernel</c><00:05:32.970><c> la</c><00:05:33.870><c> mete</c><00:05:34.230><c> en</c><00:05:34.320><c> un</c><00:05:34.380><c> pequeño</c>"
+    },
+    {
+      "cue_index": 238,
+      "start": "00:05:34.700",
+      "end": "00:05:34.710",
+      "text": "pocas de un kernel la mete en un pequeño"
+    },
+    {
+      "cue_index": 239,
+      "start": "00:05:34.710",
+      "end": "00:05:38.450",
+      "text": "pocas de un kernel la mete en un pequeño\nmódulo<00:05:35.300><c> llamado</c><00:05:36.300><c> colocarlo</c><00:05:37.260><c> en</c><00:05:37.320><c> recorrer</c><00:05:37.830><c> el</c>"
+    },
+    {
+      "cue_index": 240,
+      "start": "00:05:38.450",
+      "end": "00:05:38.460",
+      "text": "módulo llamado colocarlo en recorrer el"
+    },
+    {
+      "cue_index": 241,
+      "start": "00:05:38.460",
+      "end": "00:05:42.030",
+      "text": "módulo llamado colocarlo en recorrer el\nkernel<00:05:38.850><c> y</c><00:05:39.780><c> el</c><00:05:39.900><c> resto</c><00:05:40.230><c> de</c><00:05:40.320><c> las</c><00:05:40.440><c> funcionalidades</c>"
+    },
+    {
+      "cue_index": 242,
+      "start": "00:05:42.030",
+      "end": "00:05:42.040",
+      "text": "kernel y el resto de las funcionalidades"
+    },
+    {
+      "cue_index": 243,
+      "start": "00:05:42.040",
+      "end": "00:05:45.600",
+      "text": "kernel y el resto de las funcionalidades\ncorren<00:05:42.790><c> como</c><00:05:42.970><c> procesos</c>"
+    },
+    {
+      "cue_index": 244,
+      "start": "00:05:45.600",
+      "end": "00:05:45.610",
+      "text": ""
+    },
+    {
+      "cue_index": 245,
+      "start": "00:05:45.610",
+      "end": "00:05:48.090",
+      "text": ""
+    },
+    {
+      "cue_index": 246,
+      "start": "00:05:48.090",
+      "end": "00:05:48.100",
+      "text": "comunes"
+    },
+    {
+      "cue_index": 247,
+      "start": "00:05:48.100",
+      "end": "00:05:50.640",
+      "text": "comunes\nacá<00:05:48.670><c> estamos</c><00:05:48.850><c> viendo</c><00:05:49.330><c> el</c><00:05:50.140><c> resto</c><00:05:50.410><c> de</c><00:05:50.530><c> los</c>"
+    },
+    {
+      "cue_index": 248,
+      "start": "00:05:50.640",
+      "end": "00:05:50.650",
+      "text": "acá estamos viendo el resto de los"
+    },
+    {
+      "cue_index": 249,
+      "start": "00:05:50.650",
+      "end": "00:05:52.560",
+      "text": "acá estamos viendo el resto de los\nmódulos<00:05:51.100><c> de</c><00:05:51.160><c> ese</c><00:05:51.340><c> operativo</c><00:05:51.670><c> pero</c><00:05:52.060><c> ya</c><00:05:52.450><c> no</c>"
+    },
+    {
+      "cue_index": 250,
+      "start": "00:05:52.560",
+      "end": "00:05:52.570",
+      "text": "módulos de ese operativo pero ya no"
+    },
+    {
+      "cue_index": 251,
+      "start": "00:05:52.570",
+      "end": "00:05:56.290",
+      "text": "módulos de ese operativo pero ya no\ncorre<00:05:52.840><c> en</c><00:05:52.930><c> el</c><00:05:52.990><c> canal</c><00:05:53.530><c> ordenamos</c><00:05:54.160><c> usuario</c>"
+    },
+    {
+      "cue_index": 252,
+      "start": "00:05:56.290",
+      "end": "00:05:56.300",
+      "text": "corre en el canal ordenamos usuario"
+    },
+    {
+      "cue_index": 253,
+      "start": "00:05:56.300",
+      "end": "00:05:58.029",
+      "text": "corre en el canal ordenamos usuario\ncasi<00:05:56.930><c> a</c><00:05:56.960><c> la</c><00:05:57.080><c> par</c><00:05:57.229><c> que</c><00:05:57.409><c> de</c><00:05:57.500><c> los</c><00:05:57.650><c> procesos</c>"
+    },
+    {
+      "cue_index": 254,
+      "start": "00:05:58.029",
+      "end": "00:05:58.039",
+      "text": "casi a la par que de los procesos"
+    },
+    {
+      "cue_index": 255,
+      "start": "00:05:58.039",
+      "end": "00:05:59.380",
+      "text": "casi a la par que de los procesos\ncomunes"
+    },
+    {
+      "cue_index": 256,
+      "start": "00:05:59.380",
+      "end": "00:05:59.390",
+      "text": "comunes"
+    },
+    {
+      "cue_index": 257,
+      "start": "00:05:59.390",
+      "end": "00:06:02.320",
+      "text": "comunes\nesta<00:06:00.080><c> es</c><00:06:00.170><c> una</c><00:06:00.290><c> lectura</c><00:06:00.530><c> que</c><00:06:00.740><c> se</c><00:06:00.860><c> planteó</c><00:06:01.330><c> por</c>"
+    },
+    {
+      "cue_index": 258,
+      "start": "00:06:02.320",
+      "end": "00:06:02.330",
+      "text": "esta es una lectura que se planteó por"
+    },
+    {
+      "cue_index": 259,
+      "start": "00:06:02.330",
+      "end": "00:06:06.050",
+      "text": "esta es una lectura que se planteó por\n90<00:06:02.660><c> con</c><00:06:02.780><c> un</c><00:06:02.870><c> poco</c><00:06:03.110><c> más</c><00:06:03.230><c> moderna</c><00:06:03.770><c> e</c><00:06:03.800><c> interesante</c>"
+    },
+    {
+      "cue_index": 260,
+      "start": "00:06:06.050",
+      "end": "00:06:06.060",
+      "text": "90 con un poco más moderna e interesante"
+    },
+    {
+      "cue_index": 261,
+      "start": "00:06:06.060",
+      "end": "00:06:09.279",
+      "text": "90 con un poco más moderna e interesante\nporque<00:06:06.780><c> básicamente</c>"
+    },
+    {
+      "cue_index": 262,
+      "start": "00:06:09.279",
+      "end": "00:06:09.289",
+      "text": ""
+    },
+    {
+      "cue_index": 263,
+      "start": "00:06:09.289",
+      "end": "00:06:12.639",
+      "text": ""
+    },
+    {
+      "cue_index": 264,
+      "start": "00:06:12.639",
+      "end": "00:06:12.649",
+      "text": "pero de un poco más de flexibilidad a la"
+    },
+    {
+      "cue_index": 265,
+      "start": "00:06:12.649",
+      "end": "00:06:14.859",
+      "text": "pero de un poco más de flexibilidad a la\nhora<00:06:12.680><c> de</c><00:06:12.860><c> sacar</c><00:06:12.979><c> y</c><00:06:13.219><c> poner</c><00:06:13.249><c> módulos</c>"
+    },
+    {
+      "cue_index": 266,
+      "start": "00:06:14.859",
+      "end": "00:06:14.869",
+      "text": "hora de sacar y poner módulos"
+    },
+    {
+      "cue_index": 267,
+      "start": "00:06:14.869",
+      "end": "00:06:20.090",
+      "text": "hora de sacar y poner módulos\ny<00:06:15.869><c> también</c>"
+    },
+    {
+      "cue_index": 268,
+      "start": "00:06:20.090",
+      "end": "00:06:20.100",
+      "text": ""
+    },
+    {
+      "cue_index": 269,
+      "start": "00:06:20.100",
+      "end": "00:06:22.340",
+      "text": ""
+    },
+    {
+      "cue_index": 270,
+      "start": "00:06:22.340",
+      "end": "00:06:22.350",
+      "text": "se dice que es un poco más estable con"
+    },
+    {
+      "cue_index": 271,
+      "start": "00:06:22.350",
+      "end": "00:06:23.810",
+      "text": "se dice que es un poco más estable con\nrespecto<00:06:22.740><c> a</c><00:06:22.770><c> los</c><00:06:22.890><c> posibles</c><00:06:23.310><c> fallos</c><00:06:23.460><c> en</c><00:06:23.760><c> el</c>"
+    },
+    {
+      "cue_index": 272,
+      "start": "00:06:23.810",
+      "end": "00:06:23.820",
+      "text": "respecto a los posibles fallos en el"
+    },
+    {
+      "cue_index": 273,
+      "start": "00:06:23.820",
+      "end": "00:06:26.390",
+      "text": "respecto a los posibles fallos en el\nsistema<00:06:24.240><c> porque</c><00:06:25.080><c> si</c><00:06:25.440><c> tenemos</c><00:06:25.680><c> un</c><00:06:25.890><c> error</c><00:06:26.190><c> en</c>"
+    },
+    {
+      "cue_index": 274,
+      "start": "00:06:26.390",
+      "end": "00:06:26.400",
+      "text": "sistema porque si tenemos un error en"
+    },
+    {
+      "cue_index": 275,
+      "start": "00:06:26.400",
+      "end": "00:06:29.740",
+      "text": "sistema porque si tenemos un error en\nuna<00:06:26.580><c> capa</c><00:06:26.850><c> como</c><00:06:27.000><c> esta</c><00:06:27.300><c> vaga</c>"
+    },
+    {
+      "cue_index": 276,
+      "start": "00:06:29.740",
+      "end": "00:06:29.750",
+      "text": ""
+    },
+    {
+      "cue_index": 277,
+      "start": "00:06:29.750",
+      "end": "00:06:31.480",
+      "text": ""
+    },
+    {
+      "cue_index": 278,
+      "start": "00:06:31.480",
+      "end": "00:06:31.490",
+      "text": "si tenemos una error y hay una función"
+    },
+    {
+      "cue_index": 279,
+      "start": "00:06:31.490",
+      "end": "00:06:33.850",
+      "text": "si tenemos una error y hay una función\nque<00:06:32.270><c> no</c><00:06:32.750><c> debería</c><00:06:33.080><c> acceder</c><00:06:33.290><c> al</c><00:06:33.470><c> área</c><00:06:33.650><c> global</c>"
+    },
+    {
+      "cue_index": 280,
+      "start": "00:06:33.850",
+      "end": "00:06:33.860",
+      "text": "que no debería acceder al área global"
+    },
+    {
+      "cue_index": 281,
+      "start": "00:06:33.860",
+      "end": "00:06:36.270",
+      "text": "que no debería acceder al área global\npero<00:06:34.250><c> él</c><00:06:34.340><c> accede</c><00:06:34.670><c> por</c><00:06:34.700><c> un</c><00:06:34.940><c> puntero</c><00:06:35.300><c> mal</c><00:06:35.570><c> armado</c>"
+    },
+    {
+      "cue_index": 282,
+      "start": "00:06:36.270",
+      "end": "00:06:36.280",
+      "text": "pero él accede por un puntero mal armado"
+    },
+    {
+      "cue_index": 283,
+      "start": "00:06:36.280",
+      "end": "00:06:38.770",
+      "text": "pero él accede por un puntero mal armado\nese<00:06:37.280><c> error</c><00:06:37.430><c> va</c><00:06:37.850><c> a</c><00:06:37.880><c> tener</c><00:06:38.180><c> consecuencias</c>"
+    },
+    {
+      "cue_index": 284,
+      "start": "00:06:38.770",
+      "end": "00:06:38.780",
+      "text": "ese error va a tener consecuencias"
+    },
+    {
+      "cue_index": 285,
+      "start": "00:06:38.780",
+      "end": "00:06:40.810",
+      "text": "ese error va a tener consecuencias\ndentro<00:06:38.870><c> del</c><00:06:39.110><c> sistema</c>"
+    },
+    {
+      "cue_index": 286,
+      "start": "00:06:40.810",
+      "end": "00:06:40.820",
+      "text": "dentro del sistema"
+    },
+    {
+      "cue_index": 287,
+      "start": "00:06:40.820",
+      "end": "00:06:43.820",
+      "text": "dentro del sistema\nmientras<00:06:41.510><c> que</c><00:06:41.600><c> acá</c>"
+    },
+    {
+      "cue_index": 288,
+      "start": "00:06:43.820",
+      "end": "00:06:43.830",
+      "text": ""
+    },
+    {
+      "cue_index": 289,
+      "start": "00:06:43.830",
+      "end": "00:06:47.150",
+      "text": ""
+    },
+    {
+      "cue_index": 290,
+      "start": "00:06:47.150",
+      "end": "00:06:47.160",
+      "text": "si el dispositivo por un error quiera"
+    },
+    {
+      "cue_index": 291,
+      "start": "00:06:47.160",
+      "end": "00:06:48.590",
+      "text": "si el dispositivo por un error quiera\nacceder<00:06:47.490><c> a</c><00:06:47.580><c> una</c><00:06:47.760><c> variable</c><00:06:48.030><c> de</c><00:06:48.240><c> este</c><00:06:48.390><c> otro</c>"
+    },
+    {
+      "cue_index": 292,
+      "start": "00:06:48.590",
+      "end": "00:06:48.600",
+      "text": "acceder a una variable de este otro"
+    },
+    {
+      "cue_index": 293,
+      "start": "00:06:48.600",
+      "end": "00:06:50.490",
+      "text": "acceder a una variable de este otro\nproceso"
+    },
+    {
+      "cue_index": 294,
+      "start": "00:06:50.490",
+      "end": "00:06:50.500",
+      "text": "proceso"
+    },
+    {
+      "cue_index": 295,
+      "start": "00:06:50.500",
+      "end": "00:06:52.380",
+      "text": "proceso\nlo<00:06:51.040><c> mismo</c><00:06:51.310><c> de</c><00:06:51.400><c> minutos</c><00:06:51.730><c> no</c><00:06:52.030><c> va</c><00:06:52.120><c> a</c><00:06:52.150><c> poder</c>"
+    },
+    {
+      "cue_index": 296,
+      "start": "00:06:52.380",
+      "end": "00:06:52.390",
+      "text": "lo mismo de minutos no va a poder"
+    },
+    {
+      "cue_index": 297,
+      "start": "00:06:52.390",
+      "end": "00:06:55.310",
+      "text": "lo mismo de minutos no va a poder\nhacerlo<00:06:53.100><c> así</c>"
+    },
+    {
+      "cue_index": 298,
+      "start": "00:06:55.310",
+      "end": "00:06:55.320",
+      "text": "hacerlo así"
+    },
+    {
+      "cue_index": 299,
+      "start": "00:06:55.320",
+      "end": "00:06:57.050",
+      "text": "hacerlo así\nno<00:06:55.860><c> se</c><00:06:55.950><c> puede</c><00:06:56.190><c> acceder</c><00:06:56.400><c> al</c><00:06:56.610><c> espacio</c><00:06:56.820><c> de</c>"
+    },
+    {
+      "cue_index": 300,
+      "start": "00:06:57.050",
+      "end": "00:06:57.060",
+      "text": "no se puede acceder al espacio de"
+    },
+    {
+      "cue_index": 301,
+      "start": "00:06:57.060",
+      "end": "00:07:00.260",
+      "text": "no se puede acceder al espacio de\nmemoria<00:06:57.210><c> de</c><00:06:57.480><c> distintos</c><00:06:57.840><c> procesos</c>"
+    },
+    {
+      "cue_index": 302,
+      "start": "00:07:00.260",
+      "end": "00:07:00.270",
+      "text": ""
+    },
+    {
+      "cue_index": 303,
+      "start": "00:07:00.270",
+      "end": "00:07:02.810",
+      "text": ""
+    },
+    {
+      "cue_index": 304,
+      "start": "00:07:02.810",
+      "end": "00:07:02.820",
+      "text": "entonces es como más seguro y más"
+    },
+    {
+      "cue_index": 305,
+      "start": "00:07:02.820",
+      "end": "00:07:05.090",
+      "text": "entonces es como más seguro y más\nestable<00:07:03.200><c> si</c><00:07:04.200><c> hay</c><00:07:04.260><c> un</c><00:07:04.350><c> proceso</c><00:07:04.710><c> de</c><00:07:04.800><c> estos</c><00:07:04.980><c> que</c>"
+    },
+    {
+      "cue_index": 306,
+      "start": "00:07:05.090",
+      "end": "00:07:05.100",
+      "text": "estable si hay un proceso de estos que"
+    },
+    {
+      "cue_index": 307,
+      "start": "00:07:05.100",
+      "end": "00:07:08.720",
+      "text": "estable si hay un proceso de estos que\nse<00:07:05.640><c> tiene</c><00:07:06.240><c> un</c><00:07:06.330><c> crash</c><00:07:06.510><c> que</c><00:07:06.870><c> sea</c><00:07:07.080><c> romo</c><00:07:07.670><c> que</c><00:07:08.670><c> hay</c>"
+    },
+    {
+      "cue_index": 308,
+      "start": "00:07:08.720",
+      "end": "00:07:08.730",
+      "text": "se tiene un crash que sea romo que hay"
+    },
+    {
+      "cue_index": 309,
+      "start": "00:07:08.730",
+      "end": "00:07:10.180",
+      "text": "se tiene un crash que sea romo que hay\nque<00:07:08.850><c> reiniciar</c>"
+    },
+    {
+      "cue_index": 310,
+      "start": "00:07:10.180",
+      "end": "00:07:10.190",
+      "text": "que reiniciar"
+    },
+    {
+      "cue_index": 311,
+      "start": "00:07:10.190",
+      "end": "00:07:12.260",
+      "text": "que reiniciar\nnada<00:07:11.190><c> y</c><00:07:11.220><c> micro</c><00:07:11.430><c> que</c><00:07:11.550><c> no</c><00:07:11.670><c> se</c><00:07:11.730><c> reinicia</c><00:07:12.120><c> es</c><00:07:12.180><c> el</c>"
+    },
+    {
+      "cue_index": 312,
+      "start": "00:07:12.260",
+      "end": "00:07:12.270",
+      "text": "nada y micro que no se reinicia es el"
+    },
+    {
+      "cue_index": 313,
+      "start": "00:07:12.270",
+      "end": "00:07:13.730",
+      "text": "nada y micro que no se reinicia es el\nproceso<00:07:12.570><c> de</c><00:07:12.630><c> vuelta</c><00:07:12.750><c> y</c><00:07:13.020><c> el</c><00:07:13.410><c> resto</c><00:07:13.620><c> de</c><00:07:13.680><c> los</c>"
+    },
+    {
+      "cue_index": 314,
+      "start": "00:07:13.730",
+      "end": "00:07:13.740",
+      "text": "proceso de vuelta y el resto de los"
+    },
+    {
+      "cue_index": 315,
+      "start": "00:07:13.740",
+      "end": "00:07:15.020",
+      "text": "proceso de vuelta y el resto de los\nprocesos<00:07:13.980><c> no</c><00:07:14.100><c> se</c><00:07:14.220><c> van</c><00:07:14.370><c> a</c><00:07:14.460><c> ser</c><00:07:14.610><c> afectados</c>"
+    },
+    {
+      "cue_index": 316,
+      "start": "00:07:15.020",
+      "end": "00:07:15.030",
+      "text": "procesos no se van a ser afectados"
+    },
+    {
+      "cue_index": 317,
+      "start": "00:07:15.030",
+      "end": "00:07:16.970",
+      "text": "procesos no se van a ser afectados\nporque<00:07:15.270><c> cada</c><00:07:15.510><c> proceso</c>"
+    },
+    {
+      "cue_index": 318,
+      "start": "00:07:16.970",
+      "end": "00:07:16.980",
+      "text": "porque cada proceso"
+    },
+    {
+      "cue_index": 319,
+      "start": "00:07:16.980",
+      "end": "00:07:18.800",
+      "text": "porque cada proceso\nque<00:07:17.520><c> corre</c><00:07:17.820><c> una</c><00:07:17.940><c> funcionalidad</c><00:07:18.660><c> del</c><00:07:18.750><c> sistema</c>"
+    },
+    {
+      "cue_index": 320,
+      "start": "00:07:18.800",
+      "end": "00:07:18.810",
+      "text": "que corre una funcionalidad del sistema"
+    },
+    {
+      "cue_index": 321,
+      "start": "00:07:18.810",
+      "end": "00:07:20.940",
+      "text": "que corre una funcionalidad del sistema\noperativo<00:07:19.350><c> corre</c><00:07:19.650><c> aislado</c>"
+    },
+    {
+      "cue_index": 322,
+      "start": "00:07:20.940",
+      "end": "00:07:20.950",
+      "text": "operativo corre aislado"
+    },
+    {
+      "cue_index": 323,
+      "start": "00:07:20.950",
+      "end": "00:07:22.920",
+      "text": "operativo corre aislado\nacá<00:07:21.550><c> no</c><00:07:21.670><c> estaban</c><00:07:22.030><c> aislados</c><00:07:22.480><c> aislados</c>"
+    },
+    {
+      "cue_index": 324,
+      "start": "00:07:22.920",
+      "end": "00:07:22.930",
+      "text": "acá no estaban aislados aislados"
+    },
+    {
+      "cue_index": 325,
+      "start": "00:07:22.930",
+      "end": "00:07:25.550",
+      "text": "acá no estaban aislados aislados\nrealmente<00:07:23.670><c> exacto</c><00:07:24.540><c> eso</c><00:07:24.810><c> iba</c><00:07:24.900><c> a</c><00:07:24.930><c> comentar</c><00:07:25.200><c> de</c>"
+    },
+    {
+      "cue_index": 326,
+      "start": "00:07:25.550",
+      "end": "00:07:25.560",
+      "text": "realmente exacto eso iba a comentar de"
+    },
+    {
+      "cue_index": 327,
+      "start": "00:07:25.560",
+      "end": "00:07:28.220",
+      "text": "realmente exacto eso iba a comentar de\nesteban<00:07:25.890><c> que</c><00:07:26.070><c> una</c><00:07:26.910><c> falla</c><00:07:27.270><c> que</c><00:07:28.020><c> no</c><00:07:28.110><c> está</c>"
+    },
+    {
+      "cue_index": 328,
+      "start": "00:07:28.220",
+      "end": "00:07:28.230",
+      "text": "esteban que una falla que no está"
+    },
+    {
+      "cue_index": 329,
+      "start": "00:07:28.230",
+      "end": "00:07:31.100",
+      "text": "esteban que una falla que no está\nrelacionada<00:07:28.740><c> con</c><00:07:28.770><c> la</c><00:07:29.100><c> ejecución</c><00:07:29.520><c> normal</c><00:07:30.110><c> se</c>"
+    },
+    {
+      "cue_index": 330,
+      "start": "00:07:31.100",
+      "end": "00:07:31.110",
+      "text": "relacionada con la ejecución normal se"
+    },
+    {
+      "cue_index": 331,
+      "start": "00:07:31.110",
+      "end": "00:07:32.500",
+      "text": "relacionada con la ejecución normal se\nda<00:07:31.230><c> en</c><00:07:31.410><c> un</c>"
+    },
+    {
+      "cue_index": 332,
+      "start": "00:07:32.500",
+      "end": "00:07:32.510",
+      "text": "da en un"
+    },
+    {
+      "cue_index": 333,
+      "start": "00:07:32.510",
+      "end": "00:07:36.590",
+      "text": "da en un\nkernel<00:07:33.510><c> que</c><00:07:34.350><c> no</c><00:07:34.500><c> está</c><00:07:35.120><c> tiene</c><00:07:36.120><c> mi</c><00:07:36.210><c> local</c><00:07:36.420><c> en</c><00:07:36.540><c> el</c>"
+    },
+    {
+      "cue_index": 334,
+      "start": "00:07:36.590",
+      "end": "00:07:36.600",
+      "text": "kernel que no está tiene mi local en el"
+    },
+    {
+      "cue_index": 335,
+      "start": "00:07:36.600",
+      "end": "00:07:37.580",
+      "text": "kernel que no está tiene mi local en el\nque<00:07:36.660><c> estamos</c><00:07:36.810><c> que</c><00:07:37.020><c> no</c><00:07:37.110><c> está</c><00:07:37.200><c> bien</c><00:07:37.470><c> muy</c>"
+    },
+    {
+      "cue_index": 336,
+      "start": "00:07:37.580",
+      "end": "00:07:37.590",
+      "text": "que estamos que no está bien muy"
+    },
+    {
+      "cue_index": 337,
+      "start": "00:07:37.590",
+      "end": "00:07:39.590",
+      "text": "que estamos que no está bien muy\nrealizado<00:07:38.070><c> va</c><00:07:38.670><c> a</c><00:07:38.700><c> afectar</c><00:07:38.940><c> los</c><00:07:39.120><c> demás</c><00:07:39.330><c> iba</c><00:07:39.570><c> a</c>"
+    },
+    {
+      "cue_index": 338,
+      "start": "00:07:39.590",
+      "end": "00:07:39.600",
+      "text": "realizado va a afectar los demás iba a"
+    },
+    {
+      "cue_index": 339,
+      "start": "00:07:39.600",
+      "end": "00:07:41.090",
+      "text": "realizado va a afectar los demás iba a\ncausar<00:07:39.750><c> posiblemente</c><00:07:40.470><c> el</c><00:07:40.530><c> colapso</c><00:07:40.920><c> del</c>"
+    },
+    {
+      "cue_index": 340,
+      "start": "00:07:41.090",
+      "end": "00:07:41.100",
+      "text": "causar posiblemente el colapso del"
+    },
+    {
+      "cue_index": 341,
+      "start": "00:07:41.100",
+      "end": "00:07:43.730",
+      "text": "causar posiblemente el colapso del\nsistema<00:07:41.310><c> en</c><00:07:41.640><c> ese</c><00:07:41.790><c> momento</c>"
+    },
+    {
+      "cue_index": 342,
+      "start": "00:07:43.730",
+      "end": "00:07:43.740",
+      "text": "sistema en ese momento"
+    },
+    {
+      "cue_index": 343,
+      "start": "00:07:43.740",
+      "end": "00:07:47.110",
+      "text": "sistema en ese momento\nexactamente"
+    },
+    {
+      "cue_index": 344,
+      "start": "00:07:47.110",
+      "end": "00:07:47.120",
+      "text": ""
+    },
+    {
+      "cue_index": 345,
+      "start": "00:07:47.120",
+      "end": "00:07:48.730",
+      "text": ""
+    },
+    {
+      "cue_index": 346,
+      "start": "00:07:48.730",
+      "end": "00:07:48.740",
+      "text": "entonces esto lo interesante esta"
+    },
+    {
+      "cue_index": 347,
+      "start": "00:07:48.740",
+      "end": "00:07:50.100",
+      "text": "entonces esto lo interesante esta\npropuesta"
+    },
+    {
+      "cue_index": 348,
+      "start": "00:07:50.100",
+      "end": "00:07:50.110",
+      "text": "propuesta"
+    },
+    {
+      "cue_index": 349,
+      "start": "00:07:50.110",
+      "end": "00:07:53.379",
+      "text": "propuesta\nesta<00:07:51.110><c> separación</c><00:07:51.530><c> que</c><00:07:51.979><c> hace</c><00:07:52.250><c> que</c><00:07:52.400><c> la</c><00:07:53.090><c> idea</c><00:07:53.300><c> es</c>"
+    },
+    {
+      "cue_index": 350,
+      "start": "00:07:53.379",
+      "end": "00:07:53.389",
+      "text": "esta separación que hace que la idea es"
+    },
+    {
+      "cue_index": 351,
+      "start": "00:07:53.389",
+      "end": "00:07:55.270",
+      "text": "esta separación que hace que la idea es\nque<00:07:53.449><c> acá</c><00:07:53.870><c> ya</c><00:07:54.020><c> muy</c><00:07:54.199><c> poca</c><00:07:54.470><c> funcionalidad</c><00:07:54.650><c> es</c><00:07:55.190><c> el</c>"
+    },
+    {
+      "cue_index": 352,
+      "start": "00:07:55.270",
+      "end": "00:07:55.280",
+      "text": "que acá ya muy poca funcionalidad es el"
+    },
+    {
+      "cue_index": 353,
+      "start": "00:07:55.280",
+      "end": "00:07:58.159",
+      "text": "que acá ya muy poca funcionalidad es el\nmero<00:07:55.520><c> guerra</c><00:07:55.790><c> para</c><00:07:56.210><c> que</c><00:07:56.300><c> sea</c><00:07:56.540><c> chiquitito</c>"
+    },
+    {
+      "cue_index": 354,
+      "start": "00:07:58.159",
+      "end": "00:07:58.169",
+      "text": "mero guerra para que sea chiquitito"
+    },
+    {
+      "cue_index": 355,
+      "start": "00:07:58.169",
+      "end": "00:08:00.619",
+      "text": "mero guerra para que sea chiquitito\nen<00:07:58.319><c> tres</c><00:07:58.830><c> mientras</c><00:07:59.699><c> más</c><00:07:59.999><c> grande</c><00:08:00.270><c> sea</c><00:08:00.300><c> el</c>"
+    },
+    {
+      "cue_index": 356,
+      "start": "00:08:00.619",
+      "end": "00:08:00.629",
+      "text": "en tres mientras más grande sea el"
+    },
+    {
+      "cue_index": 357,
+      "start": "00:08:00.629",
+      "end": "00:08:03.589",
+      "text": "en tres mientras más grande sea el\nmódulo<00:08:01.139><c> de</c><00:08:01.259><c> correr</c><00:08:01.560><c> modo</c><00:08:01.770><c> carne</c><00:08:02.159><c> no</c><00:08:02.490><c> acá</c><00:08:03.419><c> son</c>"
+    },
+    {
+      "cue_index": 358,
+      "start": "00:08:03.589",
+      "end": "00:08:03.599",
+      "text": "módulo de correr modo carne no acá son"
+    },
+    {
+      "cue_index": 359,
+      "start": "00:08:03.599",
+      "end": "00:08:05.540",
+      "text": "módulo de correr modo carne no acá son\nmuchos<00:08:03.900><c> pero</c><00:08:04.020><c> son</c><00:08:04.319><c> todos</c><00:08:04.590><c> corremos</c><00:08:04.830><c> o</c><00:08:05.009><c> carmelo</c>"
+    },
+    {
+      "cue_index": 360,
+      "start": "00:08:05.540",
+      "end": "00:08:05.550",
+      "text": "muchos pero son todos corremos o carmelo"
+    },
+    {
+      "cue_index": 361,
+      "start": "00:08:05.550",
+      "end": "00:08:08.230",
+      "text": "muchos pero son todos corremos o carmelo\nacá<00:08:05.789><c> es</c><00:08:06.060><c> todo</c>"
+    },
+    {
+      "cue_index": 362,
+      "start": "00:08:08.230",
+      "end": "00:08:08.240",
+      "text": "acá es todo"
+    },
+    {
+      "cue_index": 363,
+      "start": "00:08:08.240",
+      "end": "00:08:11.450",
+      "text": "acá es todo\nmayores<00:08:09.240><c> riesgos</c><00:08:09.659><c> hay</c><00:08:09.810><c> de</c><00:08:10.379><c> que</c><00:08:10.529><c> en</c><00:08:11.219><c> algún</c>"
+    },
+    {
+      "cue_index": 364,
+      "start": "00:08:11.450",
+      "end": "00:08:11.460",
+      "text": "mayores riesgos hay de que en algún"
+    },
+    {
+      "cue_index": 365,
+      "start": "00:08:11.460",
+      "end": "00:08:13.369",
+      "text": "mayores riesgos hay de que en algún\ncomponente<00:08:11.909><c> adentro</c><00:08:12.599><c> de</c><00:08:12.689><c> ese</c><00:08:12.779><c> módulo</c><00:08:13.050><c> hace</c><00:08:13.289><c> un</c>"
+    },
+    {
+      "cue_index": 366,
+      "start": "00:08:13.369",
+      "end": "00:08:13.379",
+      "text": "componente adentro de ese módulo hace un"
+    },
+    {
+      "cue_index": 367,
+      "start": "00:08:13.379",
+      "end": "00:08:15.860",
+      "text": "componente adentro de ese módulo hace un\nerror<00:08:13.620><c> y</c><00:08:14.490><c> como</c><00:08:14.639><c> se</c><00:08:14.849><c> corre</c><00:08:15.120><c> modo</c><00:08:15.360><c> carril</c><00:08:15.689><c> si</c>"
+    },
+    {
+      "cue_index": 368,
+      "start": "00:08:15.860",
+      "end": "00:08:15.870",
+      "text": "error y como se corre modo carril si"
+    },
+    {
+      "cue_index": 369,
+      "start": "00:08:15.870",
+      "end": "00:08:18.350",
+      "text": "error y como se corre modo carril si\ntiene<00:08:16.080><c> superpoderes</c><00:08:16.439><c> para</c><00:08:16.919><c> poder</c><00:08:17.360><c> generar</c>"
+    },
+    {
+      "cue_index": 370,
+      "start": "00:08:18.350",
+      "end": "00:08:18.360",
+      "text": "tiene superpoderes para poder generar"
+    },
+    {
+      "cue_index": 371,
+      "start": "00:08:18.360",
+      "end": "00:08:21.050",
+      "text": "tiene superpoderes para poder generar\ncualquier<00:08:18.539><c> destrozo</c><00:08:19.229><c> no</c><00:08:19.379><c> intencional</c><00:08:20.060><c> acá</c>"
+    },
+    {
+      "cue_index": 372,
+      "start": "00:08:21.050",
+      "end": "00:08:21.060",
+      "text": "cualquier destrozo no intencional acá"
+    },
+    {
+      "cue_index": 373,
+      "start": "00:08:21.060",
+      "end": "00:08:23.469",
+      "text": "cualquier destrozo no intencional acá\neste<00:08:21.300><c> módulo</c><00:08:21.719><c> es</c><00:08:21.749><c> lo</c><00:08:22.259><c> más</c><00:08:22.439><c> chiquito</c><00:08:22.889><c> posible</c>"
+    },
+    {
+      "cue_index": 374,
+      "start": "00:08:23.469",
+      "end": "00:08:23.479",
+      "text": "este módulo es lo más chiquito posible"
+    },
+    {
+      "cue_index": 375,
+      "start": "00:08:23.479",
+      "end": "00:08:25.820",
+      "text": "este módulo es lo más chiquito posible\nentonces<00:08:24.479><c> menor</c><00:08:24.779><c> la</c><00:08:24.960><c> probabilidad</c><00:08:25.529><c> de</c><00:08:25.650><c> que</c>"
+    },
+    {
+      "cue_index": 376,
+      "start": "00:08:25.820",
+      "end": "00:08:25.830",
+      "text": "entonces menor la probabilidad de que"
+    },
+    {
+      "cue_index": 377,
+      "start": "00:08:25.830",
+      "end": "00:08:28.519",
+      "text": "entonces menor la probabilidad de que\nhaya<00:08:26.789><c> algún</c><00:08:27.029><c> error</c><00:08:27.090><c> haga</c><00:08:27.389><c> y</c><00:08:28.169><c> si</c><00:08:28.259><c> tienes</c>"
+    },
+    {
+      "cue_index": 378,
+      "start": "00:08:28.519",
+      "end": "00:08:28.529",
+      "text": "haya algún error haga y si tienes"
+    },
+    {
+      "cue_index": 379,
+      "start": "00:08:28.529",
+      "end": "00:08:32.779",
+      "text": "haya algún error haga y si tienes\nerrores<00:08:29.039><c> acá</c><00:08:29.509><c> no</c><00:08:30.509><c> se</c><00:08:30.689><c> van</c><00:08:30.810><c> a</c><00:08:30.930><c> de</c><00:08:31.770><c> alguna</c><00:08:32.370><c> manera</c>"
+    },
+    {
+      "cue_index": 380,
+      "start": "00:08:32.779",
+      "end": "00:08:32.789",
+      "text": "errores acá no se van a de alguna manera"
+    },
+    {
+      "cue_index": 381,
+      "start": "00:08:32.789",
+      "end": "00:08:34.610",
+      "text": "errores acá no se van a de alguna manera\npropagar<00:08:33.300><c> esos</c><00:08:33.839><c> problemas</c><00:08:34.199><c> en</c><00:08:34.289><c> el</c><00:08:34.349><c> resto</c>"
+    },
+    {
+      "cue_index": 382,
+      "start": "00:08:34.610",
+      "end": "00:08:34.620",
+      "text": "propagar esos problemas en el resto"
+    },
+    {
+      "cue_index": 383,
+      "start": "00:08:34.620",
+      "end": "00:08:36.589",
+      "text": "propagar esos problemas en el resto\nporque<00:08:34.860><c> el</c><00:08:35.639><c> correo</c><00:08:35.940><c> de</c><00:08:36.029><c> modo</c><00:08:36.240><c> usuario</c>"
+    },
+    {
+      "cue_index": 384,
+      "start": "00:08:36.589",
+      "end": "00:08:36.599",
+      "text": "porque el correo de modo usuario"
+    },
+    {
+      "cue_index": 385,
+      "start": "00:08:36.599",
+      "end": "00:08:39.110",
+      "text": "porque el correo de modo usuario\ncorrección<00:08:36.990><c> un</c><00:08:37.019><c> modo</c><00:08:37.260><c> más</c><00:08:37.409><c> controlado</c><00:08:38.219><c> no</c><00:08:38.579><c> no</c>"
+    },
+    {
+      "cue_index": 386,
+      "start": "00:08:39.110",
+      "end": "00:08:39.120",
+      "text": "corrección un modo más controlado no no"
+    },
+    {
+      "cue_index": 387,
+      "start": "00:08:39.120",
+      "end": "00:08:41.329",
+      "text": "corrección un modo más controlado no no\npuedes<00:08:39.360><c> afectar</c><00:08:39.750><c> de</c><00:08:39.930><c> un</c><00:08:40.019><c> proceso</c><00:08:40.289><c> al</c><00:08:40.440><c> lado</c><00:08:40.709><c> no</c>"
+    },
+    {
+      "cue_index": 388,
+      "start": "00:08:41.329",
+      "end": "00:08:41.339",
+      "text": "puedes afectar de un proceso al lado no"
+    },
+    {
+      "cue_index": 389,
+      "start": "00:08:41.339",
+      "end": "00:08:44.610",
+      "text": "puedes afectar de un proceso al lado no\npuedes<00:08:41.639><c> afectar</c><00:08:41.940><c> el</c><00:08:42.089><c> programa</c>"
+    },
+    {
+      "cue_index": 390,
+      "start": "00:08:44.610",
+      "end": "00:08:44.620",
+      "text": ""
+    },
+    {
+      "cue_index": 391,
+      "start": "00:08:44.620",
+      "end": "00:08:46.890",
+      "text": ""
+    },
+    {
+      "cue_index": 392,
+      "start": "00:08:46.890",
+      "end": "00:08:46.900",
+      "text": "se supone que"
+    },
+    {
+      "cue_index": 393,
+      "start": "00:08:46.900",
+      "end": "00:08:50.940",
+      "text": "se supone que\ncomo<00:08:47.560><c> contra</c><00:08:48.100><c> este</c><00:08:48.580><c> diseño</c><00:08:49.150><c> más</c><00:08:49.330><c> lindo</c><00:08:49.950><c> tiene</c>"
+    },
+    {
+      "cue_index": 394,
+      "start": "00:08:50.940",
+      "end": "00:08:50.950",
+      "text": "como contra este diseño más lindo tiene"
+    },
+    {
+      "cue_index": 395,
+      "start": "00:08:50.950",
+      "end": "00:08:53.370",
+      "text": "como contra este diseño más lindo tiene\nun<00:08:51.040><c> poco</c><00:08:51.220><c> más</c><00:08:51.250><c> de</c><00:08:51.400><c> origen</c><00:08:51.880><c> como</c><00:08:52.360><c> por</c><00:08:52.570><c> exceso</c><00:08:53.350><c> de</c>"
+    },
+    {
+      "cue_index": 396,
+      "start": "00:08:53.370",
+      "end": "00:08:53.380",
+      "text": "un poco más de origen como por exceso de"
+    },
+    {
+      "cue_index": 397,
+      "start": "00:08:53.380",
+      "end": "00:08:57.300",
+      "text": "un poco más de origen como por exceso de\ncomunicación<00:08:54.390><c> porque</c><00:08:55.440><c> para</c><00:08:56.440><c> que</c><00:08:56.650><c> el</c><00:08:56.740><c> proceso</c>"
+    },
+    {
+      "cue_index": 398,
+      "start": "00:08:57.300",
+      "end": "00:08:57.310",
+      "text": "comunicación porque para que el proceso"
+    },
+    {
+      "cue_index": 399,
+      "start": "00:08:57.310",
+      "end": "00:09:01.100",
+      "text": "comunicación porque para que el proceso\nserver<00:08:57.820><c> y</c><00:08:57.940><c> el</c><00:08:58.510><c> faisán</c>"
+    },
+    {
+      "cue_index": 400,
+      "start": "00:09:01.100",
+      "end": "00:09:01.110",
+      "text": ""
+    },
+    {
+      "cue_index": 401,
+      "start": "00:09:01.110",
+      "end": "00:09:03.090",
+      "text": ""
+    },
+    {
+      "cue_index": 402,
+      "start": "00:09:03.090",
+      "end": "00:09:03.100",
+      "text": "necesitan comunicarse entre sí"
+    },
+    {
+      "cue_index": 403,
+      "start": "00:09:03.100",
+      "end": "00:09:05.110",
+      "text": "necesitan comunicarse entre sí\neventualmente"
+    },
+    {
+      "cue_index": 404,
+      "start": "00:09:05.110",
+      "end": "00:09:05.120",
+      "text": "eventualmente"
+    },
+    {
+      "cue_index": 405,
+      "start": "00:09:05.120",
+      "end": "00:09:07.090",
+      "text": "eventualmente\ny<00:09:05.660><c> nada</c><00:09:05.960><c> al</c><00:09:06.110><c> ser</c><00:09:06.260><c> procesos</c><00:09:06.560><c> lo</c><00:09:06.710><c> tienen</c><00:09:06.950><c> que</c>"
+    },
+    {
+      "cue_index": 406,
+      "start": "00:09:07.090",
+      "end": "00:09:07.100",
+      "text": "y nada al ser procesos lo tienen que"
+    },
+    {
+      "cue_index": 407,
+      "start": "00:09:07.100",
+      "end": "00:09:09.579",
+      "text": "y nada al ser procesos lo tienen que\nhacer<00:09:07.190><c> como</c><00:09:07.720><c> cualquier</c><00:09:08.720><c> otro</c><00:09:08.900><c> hijo</c><00:09:09.020><c> de</c><00:09:09.170><c> vecino</c>"
+    },
+    {
+      "cue_index": 408,
+      "start": "00:09:09.579",
+      "end": "00:09:09.589",
+      "text": "hacer como cualquier otro hijo de vecino"
+    },
+    {
+      "cue_index": 409,
+      "start": "00:09:09.589",
+      "end": "00:09:12.310",
+      "text": "hacer como cualquier otro hijo de vecino\na<00:09:10.160><c> través</c><00:09:10.339><c> del</c><00:09:10.700><c> carné</c><00:09:11.180><c> le</c><00:09:11.660><c> manda</c><00:09:11.930><c> no</c><00:09:12.020><c> me</c><00:09:12.110><c> saca</c>"
+    },
+    {
+      "cue_index": 410,
+      "start": "00:09:12.310",
+      "end": "00:09:12.320",
+      "text": "a través del carné le manda no me saca"
+    },
+    {
+      "cue_index": 411,
+      "start": "00:09:12.320",
+      "end": "00:09:16.230",
+      "text": "a través del carné le manda no me saca\ncarne<00:09:12.740><c> glee</c><00:09:12.920><c> carnal</c><00:09:13.250><c> te</c><00:09:14.120><c> lo</c><00:09:14.240><c> manda</c><00:09:14.450><c> al</c><00:09:14.540><c> otro</c>"
+    },
+    {
+      "cue_index": 412,
+      "start": "00:09:16.230",
+      "end": "00:09:16.240",
+      "text": "carne glee carnal te lo manda al otro"
+    },
+    {
+      "cue_index": 413,
+      "start": "00:09:16.240",
+      "end": "00:09:19.880",
+      "text": "carne glee carnal te lo manda al otro\nentonces<00:09:16.990><c> ahí</c><00:09:17.080><c> de</c><00:09:17.230><c> golpe</c><00:09:17.529><c> una</c><00:09:17.820><c> burocracia</c><00:09:18.820><c> que</c>"
+    },
+    {
+      "cue_index": 414,
+      "start": "00:09:19.880",
+      "end": "00:09:19.890",
+      "text": "entonces ahí de golpe una burocracia que"
+    },
+    {
+      "cue_index": 415,
+      "start": "00:09:19.890",
+      "end": "00:09:24.570",
+      "text": "entonces ahí de golpe una burocracia que\nacá<00:09:20.890><c> era</c><00:09:21.459><c> menor</c><00:09:21.730><c> y</c><00:09:22.510><c> que</c><00:09:22.660><c> acá</c><00:09:22.899><c> ni</c><00:09:23.740><c> existía</c><00:09:24.220><c> diga</c>"
+    },
+    {
+      "cue_index": 416,
+      "start": "00:09:24.570",
+      "end": "00:09:24.580",
+      "text": "acá era menor y que acá ni existía diga"
+    },
+    {
+      "cue_index": 417,
+      "start": "00:09:24.580",
+      "end": "00:09:25.820",
+      "text": "acá era menor y que acá ni existía diga\no<00:09:24.610><c> no</c>"
+    },
+    {
+      "cue_index": 418,
+      "start": "00:09:25.820",
+      "end": "00:09:25.830",
+      "text": "o no"
+    },
+    {
+      "cue_index": 419,
+      "start": "00:09:25.830",
+      "end": "00:09:27.550",
+      "text": "o no\nsería<00:09:26.400><c> un</c><00:09:26.460><c> poco</c><00:09:26.550><c> el</c><00:09:26.760><c> costo</c>"
+    },
+    {
+      "cue_index": 420,
+      "start": "00:09:27.550",
+      "end": "00:09:27.560",
+      "text": "sería un poco el costo"
+    },
+    {
+      "cue_index": 421,
+      "start": "00:09:27.560",
+      "end": "00:09:29.770",
+      "text": "sería un poco el costo\npero<00:09:28.560><c> en</c><00:09:28.650><c> algún</c><00:09:28.860><c> punto</c>"
+    },
+    {
+      "cue_index": 422,
+      "start": "00:09:29.770",
+      "end": "00:09:29.780",
+      "text": "pero en algún punto"
+    },
+    {
+      "cue_index": 423,
+      "start": "00:09:29.780",
+      "end": "00:09:31.760",
+      "text": "pero en algún punto\ndepende<00:09:30.780><c> de</c><00:09:30.840><c> cómo</c><00:09:30.960><c> esté</c><00:09:31.110><c> implementado</c><00:09:31.620><c> cada</c>"
+    },
+    {
+      "cue_index": 424,
+      "start": "00:09:31.760",
+      "end": "00:09:31.770",
+      "text": "depende de cómo esté implementado cada"
+    },
+    {
+      "cue_index": 425,
+      "start": "00:09:31.770",
+      "end": "00:09:33.470",
+      "text": "depende de cómo esté implementado cada\nsistema<00:09:32.010><c> medio</c><00:09:32.430><c> que</c><00:09:32.550><c> podrías</c><00:09:32.910><c> tener</c><00:09:33.060><c> un</c><00:09:33.270><c> local</c>"
+    },
+    {
+      "cue_index": 426,
+      "start": "00:09:33.470",
+      "end": "00:09:33.480",
+      "text": "sistema medio que podrías tener un local"
+    },
+    {
+      "cue_index": 427,
+      "start": "00:09:33.480",
+      "end": "00:09:36.440",
+      "text": "sistema medio que podrías tener un local\nreal<00:09:34.040><c> no</c><00:09:35.040><c> está</c><00:09:35.310><c> todo</c><00:09:35.520><c> dicho</c><00:09:35.610><c> digamos</c><00:09:36.150><c> sobre</c><00:09:36.270><c> sí</c>"
+    },
+    {
+      "cue_index": 428,
+      "start": "00:09:36.440",
+      "end": "00:09:36.450",
+      "text": "real no está todo dicho digamos sobre sí"
+    },
+    {
+      "cue_index": 429,
+      "start": "00:09:36.450",
+      "end": "00:09:38.930",
+      "text": "real no está todo dicho digamos sobre sí\nmicrokernel<00:09:36.800><c> va</c><00:09:37.800><c> a</c><00:09:37.830><c> ser</c><00:09:37.980><c> definitivamente</c><00:09:38.580><c> más</c>"
+    },
+    {
+      "cue_index": 430,
+      "start": "00:09:38.930",
+      "end": "00:09:38.940",
+      "text": "microkernel va a ser definitivamente más"
+    },
+    {
+      "cue_index": 431,
+      "start": "00:09:38.940",
+      "end": "00:09:41.020",
+      "text": "microkernel va a ser definitivamente más\nlento"
+    },
+    {
+      "cue_index": 432,
+      "start": "00:09:41.020",
+      "end": "00:09:41.030",
+      "text": "lento"
+    },
+    {
+      "cue_index": 433,
+      "start": "00:09:41.030",
+      "end": "00:09:43.319",
+      "text": "lento\n2<00:09:41.720><c> y</c><00:09:41.840><c> 1</c>"
+    },
+    {
+      "cue_index": 434,
+      "start": "00:09:43.319",
+      "end": "00:09:43.329",
+      "text": "2 y 1"
+    },
+    {
+      "cue_index": 435,
+      "start": "00:09:43.329",
+      "end": "00:09:45.210",
+      "text": "2 y 1\nes<00:09:43.839><c> monolítico</c><00:09:44.439><c> va</c><00:09:44.529><c> a</c><00:09:44.559><c> ser</c><00:09:44.649><c> definitivamente</c>"
+    },
+    {
+      "cue_index": 436,
+      "start": "00:09:45.210",
+      "end": "00:09:45.220",
+      "text": "es monolítico va a ser definitivamente"
+    },
+    {
+      "cue_index": 437,
+      "start": "00:09:45.220",
+      "end": "00:09:46.799",
+      "text": "es monolítico va a ser definitivamente\nel<00:09:45.459><c> máximo</c><00:09:45.759><c> estable</c><00:09:46.119><c> o</c><00:09:46.149><c> más</c><00:09:46.299><c> difícil</c><00:09:46.720><c> de</c>"
+    },
+    {
+      "cue_index": 438,
+      "start": "00:09:46.799",
+      "end": "00:09:46.809",
+      "text": "el máximo estable o más difícil de"
+    },
+    {
+      "cue_index": 439,
+      "start": "00:09:46.809",
+      "end": "00:09:47.669",
+      "text": "el máximo estable o más difícil de\nmantener"
+    },
+    {
+      "cue_index": 440,
+      "start": "00:09:47.669",
+      "end": "00:09:47.679",
+      "text": "mantener"
+    },
+    {
+      "cue_index": 441,
+      "start": "00:09:47.679",
+      "end": "00:09:51.950",
+      "text": "mantener\nno<00:09:47.939><c> creo</c><00:09:48.939><c> que</c><00:09:49.079><c> puede</c><00:09:50.079><c> pasar</c><00:09:50.410><c> digámoslo</c>"
+    },
+    {
+      "cue_index": 442,
+      "start": "00:09:51.950",
+      "end": "00:09:51.960",
+      "text": "no creo que puede pasar digámoslo"
+    },
+    {
+      "cue_index": 443,
+      "start": "00:09:51.960",
+      "end": "00:09:55.340",
+      "text": "no creo que puede pasar digámoslo\ny<00:09:52.470><c> yo</c><00:09:52.650><c> necesito</c><00:09:53.100><c> cambiar</c><00:09:53.580><c> alguna</c><00:09:54.200><c> lógica</c><00:09:55.200><c> de</c>"
+    },
+    {
+      "cue_index": 444,
+      "start": "00:09:55.340",
+      "end": "00:09:55.350",
+      "text": "y yo necesito cambiar alguna lógica de"
+    },
+    {
+      "cue_index": 445,
+      "start": "00:09:55.350",
+      "end": "00:09:58.300",
+      "text": "y yo necesito cambiar alguna lógica de\neste<00:09:55.560><c> mono</c><00:09:56.040><c> terra</c><00:09:56.250><c> monolítico</c>"
+    },
+    {
+      "cue_index": 446,
+      "start": "00:09:58.300",
+      "end": "00:09:58.310",
+      "text": "este mono terra monolítico"
+    },
+    {
+      "cue_index": 447,
+      "start": "00:09:58.310",
+      "end": "00:10:00.640",
+      "text": "este mono terra monolítico\ncambio<00:09:58.940><c> la</c><00:09:59.060><c> función</c><00:09:59.480><c> y</c><00:09:59.510><c> tengo</c><00:09:59.750><c> que</c><00:09:59.840><c> recopilar</c>"
+    },
+    {
+      "cue_index": 448,
+      "start": "00:10:00.640",
+      "end": "00:10:00.650",
+      "text": "cambio la función y tengo que recopilar"
+    },
+    {
+      "cue_index": 449,
+      "start": "00:10:00.650",
+      "end": "00:10:02.590",
+      "text": "cambio la función y tengo que recopilar\ntodo<00:10:00.980><c> este</c><00:10:01.130><c> gran</c><00:10:01.310><c> botón</c><00:10:01.640><c> que</c><00:10:01.850><c> entonces</c><00:10:02.480><c> el</c>"
+    },
+    {
+      "cue_index": 450,
+      "start": "00:10:02.590",
+      "end": "00:10:02.600",
+      "text": "todo este gran botón que entonces el"
+    },
+    {
+      "cue_index": 451,
+      "start": "00:10:02.600",
+      "end": "00:10:04.120",
+      "text": "todo este gran botón que entonces el\nproceso<00:10:02.930><c> de</c><00:10:03.020><c> construcción</c><00:10:03.410><c> y</c><00:10:03.830><c> actualización</c>"
+    },
+    {
+      "cue_index": 452,
+      "start": "00:10:04.120",
+      "end": "00:10:04.130",
+      "text": "proceso de construcción y actualización"
+    },
+    {
+      "cue_index": 453,
+      "start": "00:10:04.130",
+      "end": "00:10:07.320",
+      "text": "proceso de construcción y actualización\nes<00:10:04.430><c> más</c><00:10:04.610><c> laborioso</c><00:10:05.560><c> acá</c>"
+    },
+    {
+      "cue_index": 454,
+      "start": "00:10:07.320",
+      "end": "00:10:07.330",
+      "text": "es más laborioso acá"
+    },
+    {
+      "cue_index": 455,
+      "start": "00:10:07.330",
+      "end": "00:10:09.370",
+      "text": "es más laborioso acá\nprotocol<00:10:08.330><c> acá</c><00:10:08.600><c> para</c><00:10:08.810><c> que</c><00:10:08.930><c> tengo</c><00:10:09.200><c> que</c>"
+    },
+    {
+      "cue_index": 456,
+      "start": "00:10:09.370",
+      "end": "00:10:09.380",
+      "text": "protocol acá para que tengo que"
+    },
+    {
+      "cue_index": 457,
+      "start": "00:10:09.380",
+      "end": "00:10:11.580",
+      "text": "protocol acá para que tengo que\nactualizar"
+    },
+    {
+      "cue_index": 458,
+      "start": "00:10:11.580",
+      "end": "00:10:11.590",
+      "text": "actualizar"
+    },
+    {
+      "cue_index": 459,
+      "start": "00:10:11.590",
+      "end": "00:10:15.990",
+      "text": "actualizar\ny<00:10:12.040><c> por</c><00:10:12.310><c> juntó</c><00:10:12.730><c> todo</c><00:10:13.050><c> y</c><00:10:14.050><c> acá</c><00:10:14.230><c> sólo</c><00:10:14.560><c> compiló</c><00:10:15.070><c> tocó</c>"
+    },
+    {
+      "cue_index": 460,
+      "start": "00:10:15.990",
+      "end": "00:10:16.000",
+      "text": "y por juntó todo y acá sólo compiló tocó"
+    },
+    {
+      "cue_index": 461,
+      "start": "00:10:16.000",
+      "end": "00:10:17.250",
+      "text": "y por juntó todo y acá sólo compiló tocó\ny<00:10:16.030><c> compiló</c><00:10:16.420><c> el</c><00:10:16.540><c> módulo</c><00:10:16.960><c> que</c><00:10:17.080><c> quiero</c>"
+    },
+    {
+      "cue_index": 462,
+      "start": "00:10:17.250",
+      "end": "00:10:17.260",
+      "text": "y compiló el módulo que quiero"
+    },
+    {
+      "cue_index": 463,
+      "start": "00:10:17.260",
+      "end": "00:10:20.190",
+      "text": "y compiló el módulo que quiero\nactualizar<00:10:18.030><c> y</c><00:10:19.030><c> casi</c><00:10:19.300><c> que</c><00:10:19.390><c> puedo</c><00:10:19.630><c> actualizarlo</c>"
+    },
+    {
+      "cue_index": 464,
+      "start": "00:10:20.190",
+      "end": "00:10:20.200",
+      "text": "actualizar y casi que puedo actualizarlo"
+    },
+    {
+      "cue_index": 465,
+      "start": "00:10:20.200",
+      "end": "00:10:21.660",
+      "text": "actualizar y casi que puedo actualizarlo\nen<00:10:20.230><c> caliente</c><00:10:20.950><c> o</c><00:10:20.980><c> sea</c><00:10:21.160><c> mientras</c><00:10:21.340><c> el</c><00:10:21.550><c> sistema</c>"
+    },
+    {
+      "cue_index": 466,
+      "start": "00:10:21.660",
+      "end": "00:10:21.670",
+      "text": "en caliente o sea mientras el sistema"
+    },
+    {
+      "cue_index": 467,
+      "start": "00:10:21.670",
+      "end": "00:10:24.630",
+      "text": "en caliente o sea mientras el sistema\nestá<00:10:21.940><c> funcionando</c><00:10:22.770><c> yo</c><00:10:23.770><c> podría</c><00:10:24.100><c> generar</c><00:10:24.490><c> una</c>"
+    },
+    {
+      "cue_index": 468,
+      "start": "00:10:24.630",
+      "end": "00:10:24.640",
+      "text": "está funcionando yo podría generar una"
+    },
+    {
+      "cue_index": 469,
+      "start": "00:10:24.640",
+      "end": "00:10:26.280",
+      "text": "está funcionando yo podría generar una\nnueva<00:10:24.670><c> versión</c><00:10:24.970><c> de</c><00:10:25.240><c> nuestros</c><00:10:25.540><c> módulos</c><00:10:25.960><c> y</c>"
+    },
+    {
+      "cue_index": 470,
+      "start": "00:10:26.280",
+      "end": "00:10:26.290",
+      "text": "nueva versión de nuestros módulos y"
+    },
+    {
+      "cue_index": 471,
+      "start": "00:10:26.290",
+      "end": "00:10:29.820",
+      "text": "nueva versión de nuestros módulos y\nlanzarle<00:10:26.860><c> y</c><00:10:26.890><c> rebajan</c><00:10:27.340><c> la</c><00:10:27.430><c> otra</c><00:10:27.730><c> no</c>"
+    },
+    {
+      "cue_index": 472,
+      "start": "00:10:29.820",
+      "end": "00:10:29.830",
+      "text": "lanzarle y rebajan la otra no"
+    },
+    {
+      "cue_index": 473,
+      "start": "00:10:29.830",
+      "end": "00:10:33.120",
+      "text": "lanzarle y rebajan la otra no\nasí<00:10:30.400><c> que</c><00:10:30.520><c> es</c><00:10:30.580><c> más</c><00:10:30.700><c> flexible</c><00:10:31.620><c> un</c><00:10:32.620><c> esquema</c><00:10:32.890><c> como</c>"
+    },
+    {
+      "cue_index": 474,
+      "start": "00:10:33.120",
+      "end": "00:10:33.130",
+      "text": "así que es más flexible un esquema como"
+    },
+    {
+      "cue_index": 475,
+      "start": "00:10:33.130",
+      "end": "00:10:34.190",
+      "text": "así que es más flexible un esquema como\néste<00:10:33.370><c> para</c>"
+    },
+    {
+      "cue_index": 476,
+      "start": "00:10:34.190",
+      "end": "00:10:34.200",
+      "text": "éste para"
+    },
+    {
+      "cue_index": 477,
+      "start": "00:10:34.200",
+      "end": "00:10:37.710",
+      "text": "éste para\nactualizar<00:10:35.200><c> y</c><00:10:35.880><c> modificar</c><00:10:36.880><c> el</c><00:10:37.300><c> sistema</c><00:10:37.630><c> en</c>"
+    },
+    {
+      "cue_index": 478,
+      "start": "00:10:37.710",
+      "end": "00:10:37.720",
+      "text": "actualizar y modificar el sistema en"
+    },
+    {
+      "cue_index": 479,
+      "start": "00:10:37.720",
+      "end": "00:10:38.260",
+      "text": "actualizar y modificar el sistema en\ngeneral"
+    },
+    {
+      "cue_index": 480,
+      "start": "00:10:38.260",
+      "end": "00:10:38.270",
+      "text": "general"
+    },
+    {
+      "cue_index": 481,
+      "start": "00:10:38.270",
+      "end": "00:10:40.060",
+      "text": "general\n[Música]"
+    },
+    {
+      "cue_index": 482,
+      "start": "00:10:40.060",
+      "end": "00:10:40.070",
+      "text": "[Música]"
+    },
+    {
+      "cue_index": 483,
+      "start": "00:10:40.070",
+      "end": "00:10:41.620",
+      "text": "[Música]\nasí<00:10:40.550><c> como</c><00:10:40.730><c> estos</c><00:10:40.970><c> son</c><00:10:41.090><c> tres</c><00:10:41.300><c> posibles</c>"
+    },
+    {
+      "cue_index": 484,
+      "start": "00:10:41.620",
+      "end": "00:10:41.630",
+      "text": "así como estos son tres posibles"
+    },
+    {
+      "cue_index": 485,
+      "start": "00:10:41.630",
+      "end": "00:10:43.740",
+      "text": "así como estos son tres posibles\narquitecturas"
+    },
+    {
+      "cue_index": 486,
+      "start": "00:10:43.740",
+      "end": "00:10:43.750",
+      "text": "arquitecturas"
+    },
+    {
+      "cue_index": 487,
+      "start": "00:10:43.750",
+      "end": "00:10:45.600",
+      "text": "arquitecturas\na<00:10:44.140><c> linux</c><00:10:44.470><c> y</c><00:10:44.590><c> windows</c><00:10:44.860><c> tienen</c><00:10:45.100><c> un</c><00:10:45.190><c> esquema</c><00:10:45.490><c> más</c>"
+    },
+    {
+      "cue_index": 488,
+      "start": "00:10:45.600",
+      "end": "00:10:45.610",
+      "text": "a linux y windows tienen un esquema más"
+    },
+    {
+      "cue_index": 489,
+      "start": "00:10:45.610",
+      "end": "00:10:49.129",
+      "text": "a linux y windows tienen un esquema más\nmonolítico"
+    },
+    {
+      "cue_index": 490,
+      "start": "00:10:49.129",
+      "end": "00:10:49.139",
+      "text": ""
+    },
+    {
+      "cue_index": 491,
+      "start": "00:10:49.139",
+      "end": "00:10:54.170",
+      "text": ""
+    },
+    {
+      "cue_index": 492,
+      "start": "00:10:54.170",
+      "end": "00:10:54.180",
+      "text": ""
+    },
+    {
+      "cue_index": 493,
+      "start": "00:10:54.180",
+      "end": "00:10:57.019",
+      "text": ""
+    },
+    {
+      "cue_index": 494,
+      "start": "00:10:57.019",
+      "end": "00:10:57.029",
+      "text": "mareas en linux no es simplemente un"
+    },
+    {
+      "cue_index": 495,
+      "start": "00:10:57.029",
+      "end": "00:10:58.310",
+      "text": "mareas en linux no es simplemente un\nmodo<00:10:57.240><c> que</c><00:10:57.360><c> ha</c><00:10:57.390><c> sido</c><00:10:57.630><c> más</c><00:10:57.779><c> sino</c><00:10:58.020><c> que</c><00:10:58.140><c> es</c><00:10:58.230><c> la</c>"
+    },
+    {
+      "cue_index": 496,
+      "start": "00:10:58.310",
+      "end": "00:10:58.320",
+      "text": "modo que ha sido más sino que es la"
+    },
+    {
+      "cue_index": 497,
+      "start": "00:10:58.320",
+      "end": "00:11:00.860",
+      "text": "modo que ha sido más sino que es la\nseparación<00:10:58.680><c> como</c><00:10:58.980><c> en</c><00:10:59.160><c> capas</c><00:10:59.520><c> y</c><00:11:00.450><c> se</c><00:11:00.540><c> le</c><00:11:00.630><c> pueden</c>"
+    },
+    {
+      "cue_index": 498,
+      "start": "00:11:00.860",
+      "end": "00:11:00.870",
+      "text": "separación como en capas y se le pueden"
+    },
+    {
+      "cue_index": 499,
+      "start": "00:11:00.870",
+      "end": "00:11:03.200",
+      "text": "separación como en capas y se le pueden\nhasta<00:11:01.110><c> echar</c><00:11:01.290><c> módulos</c><00:11:01.920><c> en</c><00:11:02.700><c> tiempo</c><00:11:03.120><c> de</c>"
+    },
+    {
+      "cue_index": 500,
+      "start": "00:11:03.200",
+      "end": "00:11:03.210",
+      "text": "hasta echar módulos en tiempo de"
+    },
+    {
+      "cue_index": 501,
+      "start": "00:11:03.210",
+      "end": "00:11:04.579",
+      "text": "hasta echar módulos en tiempo de\nejecución<00:11:03.480><c> que</c><00:11:03.990><c> después</c><00:11:04.260><c> se</c><00:11:04.350><c> pueden</c>"
+    },
+    {
+      "cue_index": 502,
+      "start": "00:11:04.579",
+      "end": "00:11:04.589",
+      "text": "ejecución que después se pueden"
+    },
+    {
+      "cue_index": 503,
+      "start": "00:11:04.589",
+      "end": "00:11:06.980",
+      "text": "ejecución que después se pueden\ndesarrollar<00:11:05.000><c> así</c><00:11:06.000><c> que</c><00:11:06.089><c> lo</c><00:11:06.270><c> hacen</c><00:11:06.540><c> un</c><00:11:06.660><c> buen</c><00:11:06.810><c> un</c>"
+    },
+    {
+      "cue_index": 504,
+      "start": "00:11:06.980",
+      "end": "00:11:06.990",
+      "text": "desarrollar así que lo hacen un buen un"
+    },
+    {
+      "cue_index": 505,
+      "start": "00:11:06.990",
+      "end": "00:11:15.290",
+      "text": "desarrollar así que lo hacen un buen un\ncarro<00:11:07.200><c> político</c><00:11:07.910><c> con</c><00:11:08.910><c> flexibilidad</c>"
+    },
+    {
+      "cue_index": 506,
+      "start": "00:11:15.290",
+      "end": "00:11:15.300",
+      "text": ""
+    },
+    {
+      "cue_index": 507,
+      "start": "00:11:15.300",
+      "end": "00:11:17.690",
+      "text": ""
+    },
+    {
+      "cue_index": 508,
+      "start": "00:11:17.690",
+      "end": "00:11:17.700",
+      "text": "así que no es tan tan tan tan tan malo"
+    },
+    {
+      "cue_index": 509,
+      "start": "00:11:17.700",
+      "end": "00:11:21.550",
+      "text": "así que no es tan tan tan tan tan malo\ndigamos<00:11:18.089><c> pero</c><00:11:18.810><c> bueno</c>"
+    },
+    {
+      "cue_index": 510,
+      "start": "00:11:21.550",
+      "end": "00:11:21.560",
+      "text": ""
+    },
+    {
+      "cue_index": 511,
+      "start": "00:11:21.560",
+      "end": "00:11:26.340",
+      "text": ""
+    },
+    {
+      "cue_index": 512,
+      "start": "00:11:26.340",
+      "end": "00:11:26.350",
+      "text": ""
+    },
+    {
+      "cue_index": 513,
+      "start": "00:11:26.350",
+      "end": "00:11:29.340",
+      "text": ""
+    },
+    {
+      "cue_index": 514,
+      "start": "00:11:29.340",
+      "end": "00:11:29.350",
+      "text": "hacemos dos líneas sobre hilos porque al"
+    },
+    {
+      "cue_index": 515,
+      "start": "00:11:29.350",
+      "end": "00:11:31.350",
+      "text": "hacemos dos líneas sobre hilos porque al\nfinal<00:11:29.560><c> es</c><00:11:29.650><c> más</c><00:11:30.070><c> caro</c><00:11:30.250><c> más</c><00:11:30.880><c> corto</c><00:11:31.150><c> de</c><00:11:31.210><c> lo</c><00:11:31.270><c> que</c>"
+    },
+    {
+      "cue_index": 516,
+      "start": "00:11:31.350",
+      "end": "00:11:31.360",
+      "text": "final es más caro más corto de lo que"
+    },
+    {
+      "cue_index": 517,
+      "start": "00:11:31.360",
+      "end": "00:11:34.410",
+      "text": "final es más caro más corto de lo que\npensaba<00:11:31.720><c> y</c><00:11:32.590><c> ya</c><00:11:32.940><c> cortamos</c><00:11:33.940><c> porque</c><00:11:34.120><c> éste</c><00:11:34.240><c> dejó</c>"
+    },
+    {
+      "cue_index": 518,
+      "start": "00:11:34.410",
+      "end": "00:11:34.420",
+      "text": "pensaba y ya cortamos porque éste dejó"
+    },
+    {
+      "cue_index": 519,
+      "start": "00:11:34.420",
+      "end": "00:11:38.080",
+      "text": "pensaba y ya cortamos porque éste dejó\nplanteado<00:11:34.930><c> el</c><00:11:35.020><c> tema</c><00:11:35.170><c> de</c><00:11:35.410><c> agua</c>"
+    },
+    {
+      "cue_index": 520,
+      "start": "00:11:38.080",
+      "end": "00:11:38.090",
+      "text": ""
+    },
+    {
+      "cue_index": 521,
+      "start": "00:11:38.090",
+      "end": "00:11:43.540",
+      "text": ""
+    },
+    {
+      "cue_index": 522,
+      "start": "00:11:43.540",
+      "end": "00:11:43.550",
+      "text": ""
+    },
+    {
+      "cue_index": 523,
+      "start": "00:11:43.550",
+      "end": "00:11:46.390",
+      "text": ""
+    },
+    {
+      "cue_index": 524,
+      "start": "00:11:46.390",
+      "end": "00:11:46.400",
+      "text": "espero que me haga"
+    },
+    {
+      "cue_index": 525,
+      "start": "00:11:46.400",
+      "end": "00:11:50.500",
+      "text": "espero que me haga\ne"
+    },
+    {
+      "cue_index": 526,
+      "start": "00:11:50.500",
+      "end": "00:11:50.510",
+      "text": ""
+    },
+    {
+      "cue_index": 527,
+      "start": "00:11:50.510",
+      "end": "00:11:56.050",
+      "text": ""
+    },
+    {
+      "cue_index": 528,
+      "start": "00:11:56.050",
+      "end": "00:11:56.060",
+      "text": "la idea de y los tres en inglés es"
+    },
+    {
+      "cue_index": 529,
+      "start": "00:11:56.060",
+      "end": "00:11:58.009",
+      "text": "la idea de y los tres en inglés es\ntener<00:11:56.660><c> una</c>"
+    },
+    {
+      "cue_index": 530,
+      "start": "00:11:58.009",
+      "end": "00:11:58.019",
+      "text": "tener una"
+    },
+    {
+      "cue_index": 531,
+      "start": "00:11:58.019",
+      "end": "00:12:01.210",
+      "text": "tener una\nuna<00:11:58.649><c> estrategia</c><00:11:59.429><c> de</c>"
+    },
+    {
+      "cue_index": 532,
+      "start": "00:12:01.210",
+      "end": "00:12:01.220",
+      "text": "una estrategia de"
+    },
+    {
+      "cue_index": 533,
+      "start": "00:12:01.220",
+      "end": "00:12:02.910",
+      "text": "una estrategia de\nde<00:12:01.790><c> multiprogramación</c>"
+    },
+    {
+      "cue_index": 534,
+      "start": "00:12:02.910",
+      "end": "00:12:02.920",
+      "text": "de multiprogramación"
+    },
+    {
+      "cue_index": 535,
+      "start": "00:12:02.920",
+      "end": "00:12:06.460",
+      "text": "de multiprogramación\nun<00:12:03.920><c> poco</c><00:12:04.189><c> más</c><00:12:04.339><c> eficiente</c><00:12:05.149><c> que</c><00:12:06.139><c> simplemente</c>"
+    },
+    {
+      "cue_index": 536,
+      "start": "00:12:06.460",
+      "end": "00:12:06.470",
+      "text": "un poco más eficiente que simplemente"
+    },
+    {
+      "cue_index": 537,
+      "start": "00:12:06.470",
+      "end": "00:12:08.770",
+      "text": "un poco más eficiente que simplemente\narmar<00:12:06.949><c> procesos</c>"
+    },
+    {
+      "cue_index": 538,
+      "start": "00:12:08.770",
+      "end": "00:12:08.780",
+      "text": "armar procesos"
+    },
+    {
+      "cue_index": 539,
+      "start": "00:12:08.780",
+      "end": "00:12:11.769",
+      "text": "armar procesos\nvarios<00:12:09.620><c> en</c><00:12:10.100><c> el</c><00:12:10.220><c> sistema</c>"
+    },
+    {
+      "cue_index": 540,
+      "start": "00:12:11.769",
+      "end": "00:12:11.779",
+      "text": "varios en el sistema"
+    },
+    {
+      "cue_index": 541,
+      "start": "00:12:11.779",
+      "end": "00:12:14.410",
+      "text": "varios en el sistema\nporque<00:12:12.499><c> porque</c><00:12:13.040><c> los</c><00:12:13.160><c> procesos</c><00:12:13.519><c> dijimos</c><00:12:14.329><c> que</c>"
+    },
+    {
+      "cue_index": 542,
+      "start": "00:12:14.410",
+      "end": "00:12:14.420",
+      "text": "porque porque los procesos dijimos que"
+    },
+    {
+      "cue_index": 543,
+      "start": "00:12:14.420",
+      "end": "00:12:16.319",
+      "text": "porque porque los procesos dijimos que\neran<00:12:14.569><c> entidades</c><00:12:14.779><c> independientes</c>"
+    },
+    {
+      "cue_index": 544,
+      "start": "00:12:16.319",
+      "end": "00:12:16.329",
+      "text": "eran entidades independientes"
+    },
+    {
+      "cue_index": 545,
+      "start": "00:12:16.329",
+      "end": "00:12:18.180",
+      "text": "eran entidades independientes\nautosuficientes"
+    },
+    {
+      "cue_index": 546,
+      "start": "00:12:18.180",
+      "end": "00:12:18.190",
+      "text": "autosuficientes"
+    },
+    {
+      "cue_index": 547,
+      "start": "00:12:18.190",
+      "end": "00:12:20.520",
+      "text": "autosuficientes\ny<00:12:18.640><c> por</c><00:12:18.820><c> lo</c><00:12:18.880><c> tanto</c><00:12:19.240><c> como</c><00:12:19.990><c> tiene</c><00:12:20.260><c> todo</c><00:12:20.410><c> lo</c><00:12:20.500><c> que</c>"
+    },
+    {
+      "cue_index": 548,
+      "start": "00:12:20.520",
+      "end": "00:12:20.530",
+      "text": "y por lo tanto como tiene todo lo que"
+    },
+    {
+      "cue_index": 549,
+      "start": "00:12:20.530",
+      "end": "00:12:23.750",
+      "text": "y por lo tanto como tiene todo lo que\nnecesita<00:12:20.620><c> para</c><00:12:20.950><c> vivir</c>"
+    },
+    {
+      "cue_index": 550,
+      "start": "00:12:23.750",
+      "end": "00:12:23.760",
+      "text": ""
+    },
+    {
+      "cue_index": 551,
+      "start": "00:12:23.760",
+      "end": "00:12:25.700",
+      "text": ""
+    },
+    {
+      "cue_index": 552,
+      "start": "00:12:25.700",
+      "end": "00:12:25.710",
+      "text": "para crearlo requiere cierta cantidad"
+    },
+    {
+      "cue_index": 553,
+      "start": "00:12:25.710",
+      "end": "00:12:28.530",
+      "text": "para crearlo requiere cierta cantidad\nestructura<00:12:26.430><c> cierto</c><00:12:26.970><c> tiempo</c>"
+    },
+    {
+      "cue_index": 554,
+      "start": "00:12:28.530",
+      "end": "00:12:28.540",
+      "text": "estructura cierto tiempo"
+    },
+    {
+      "cue_index": 555,
+      "start": "00:12:28.540",
+      "end": "00:12:31.449",
+      "text": "estructura cierto tiempo\ny<00:12:28.990><c> a</c><00:12:29.050><c> veces</c><00:12:29.290><c> pasa</c><00:12:29.500><c> que</c><00:12:29.530><c> las</c><00:12:29.740><c> aplicaciones</c>"
+    },
+    {
+      "cue_index": 556,
+      "start": "00:12:31.449",
+      "end": "00:12:31.459",
+      "text": "y a veces pasa que las aplicaciones"
+    },
+    {
+      "cue_index": 557,
+      "start": "00:12:31.459",
+      "end": "00:12:33.609",
+      "text": "y a veces pasa que las aplicaciones\nle<00:12:32.029><c> sirve</c><00:12:32.420><c> por</c><00:12:32.600><c> una</c><00:12:32.779><c> cuestión</c><00:12:33.050><c> de</c><00:12:33.079><c> diseño</c><00:12:33.350><c> o</c>"
+    },
+    {
+      "cue_index": 558,
+      "start": "00:12:33.609",
+      "end": "00:12:33.619",
+      "text": "le sirve por una cuestión de diseño o"
+    },
+    {
+      "cue_index": 559,
+      "start": "00:12:33.619",
+      "end": "00:12:37.240",
+      "text": "le sirve por una cuestión de diseño o\npor<00:12:33.980><c> formas</c><00:12:34.369><c> ser</c><00:12:35.209><c> pensadas</c><00:12:35.720><c> como</c><00:12:35.899><c> varios</c>"
+    },
+    {
+      "cue_index": 560,
+      "start": "00:12:37.240",
+      "end": "00:12:37.250",
+      "text": "por formas ser pensadas como varios"
+    },
+    {
+      "cue_index": 561,
+      "start": "00:12:37.250",
+      "end": "00:12:39.630",
+      "text": "por formas ser pensadas como varios\nentidades<00:12:38.150><c> varios</c><00:12:38.480><c> procesos</c><00:12:38.870><c> en</c><00:12:39.020><c> ejecución</c>"
+    },
+    {
+      "cue_index": 562,
+      "start": "00:12:39.630",
+      "end": "00:12:39.640",
+      "text": "entidades varios procesos en ejecución"
+    },
+    {
+      "cue_index": 563,
+      "start": "00:12:39.640",
+      "end": "00:12:41.950",
+      "text": "entidades varios procesos en ejecución\ncada<00:12:40.640><c> uno</c><00:12:40.940><c> haciendo</c><00:12:41.180><c> la</c><00:12:41.300><c> responsabilidad</c>"
+    },
+    {
+      "cue_index": 564,
+      "start": "00:12:41.950",
+      "end": "00:12:41.960",
+      "text": "cada uno haciendo la responsabilidad"
+    },
+    {
+      "cue_index": 565,
+      "start": "00:12:41.960",
+      "end": "00:12:45.000",
+      "text": "cada uno haciendo la responsabilidad\ndistinta"
+    },
+    {
+      "cue_index": 566,
+      "start": "00:12:45.000",
+      "end": "00:12:45.010",
+      "text": ""
+    },
+    {
+      "cue_index": 567,
+      "start": "00:12:45.010",
+      "end": "00:12:48.290",
+      "text": ""
+    },
+    {
+      "cue_index": 568,
+      "start": "00:12:48.290",
+      "end": "00:12:48.300",
+      "text": "pero con un grado de cooperación fuerte"
+    },
+    {
+      "cue_index": 569,
+      "start": "00:12:48.300",
+      "end": "00:12:49.320",
+      "text": "pero con un grado de cooperación fuerte\ncomunicación"
+    },
+    {
+      "cue_index": 570,
+      "start": "00:12:49.320",
+      "end": "00:12:49.330",
+      "text": "comunicación"
+    },
+    {
+      "cue_index": 571,
+      "start": "00:12:49.330",
+      "end": "00:12:51.120",
+      "text": "comunicación\n[Música]"
+    },
+    {
+      "cue_index": 572,
+      "start": "00:12:51.120",
+      "end": "00:12:51.130",
+      "text": "[Música]"
+    },
+    {
+      "cue_index": 573,
+      "start": "00:12:51.130",
+      "end": "00:12:52.519",
+      "text": "[Música]\ny"
+    },
+    {
+      "cue_index": 574,
+      "start": "00:12:52.519",
+      "end": "00:12:52.529",
+      "text": "y"
+    },
+    {
+      "cue_index": 575,
+      "start": "00:12:52.529",
+      "end": "00:12:56.629",
+      "text": "y\ny<00:12:53.069><c> ahí</c><00:12:53.300><c> se</c><00:12:54.300><c> sufre</c><00:12:54.660><c> un</c><00:12:54.779><c> poco</c><00:12:55.019><c> porque</c><00:12:55.519><c> como</c><00:12:56.519><c> los</c>"
+    },
+    {
+      "cue_index": 576,
+      "start": "00:12:56.629",
+      "end": "00:12:56.639",
+      "text": "y ahí se sufre un poco porque como los"
+    },
+    {
+      "cue_index": 577,
+      "start": "00:12:56.639",
+      "end": "00:12:58.280",
+      "text": "y ahí se sufre un poco porque como los\nprocesos<00:12:57.029><c> no</c><00:12:57.149><c> se</c><00:12:57.240><c> conocen</c><00:12:57.660><c> por</c><00:12:57.779><c> defecto</c><00:12:58.259><c> no</c>"
+    },
+    {
+      "cue_index": 578,
+      "start": "00:12:58.280",
+      "end": "00:12:58.290",
+      "text": "procesos no se conocen por defecto no"
+    },
+    {
+      "cue_index": 579,
+      "start": "00:12:58.290",
+      "end": "00:13:00.679",
+      "text": "procesos no se conocen por defecto no\ncomparten<00:12:58.800><c> nada</c><00:12:58.920><c> necesitan</c><00:12:59.519><c> a</c><00:13:00.300><c> través</c><00:13:00.449><c> del</c>"
+    },
+    {
+      "cue_index": 580,
+      "start": "00:13:00.679",
+      "end": "00:13:00.689",
+      "text": "comparten nada necesitan a través del"
+    },
+    {
+      "cue_index": 581,
+      "start": "00:13:00.689",
+      "end": "00:13:02.389",
+      "text": "comparten nada necesitan a través del\nsistema<00:13:00.779><c> operativo</c><00:13:01.170><c> poder</c><00:13:01.589><c> cooperar</c><00:13:01.769><c> poder</c>"
+    },
+    {
+      "cue_index": 582,
+      "start": "00:13:02.389",
+      "end": "00:13:02.399",
+      "text": "sistema operativo poder cooperar poder"
+    },
+    {
+      "cue_index": 583,
+      "start": "00:13:02.399",
+      "end": "00:13:04.630",
+      "text": "sistema operativo poder cooperar poder\nenviar<00:13:02.639><c> sus</c><00:13:02.790><c> mensajes</c>"
+    },
+    {
+      "cue_index": 584,
+      "start": "00:13:04.630",
+      "end": "00:13:04.640",
+      "text": "enviar sus mensajes"
+    },
+    {
+      "cue_index": 585,
+      "start": "00:13:04.640",
+      "end": "00:13:07.450",
+      "text": "enviar sus mensajes\nentonces<00:13:05.210><c> los</c><00:13:05.360><c> hilos</c><00:13:05.660><c> vienen</c><00:13:05.900><c> a</c><00:13:06.310><c> solventar</c><00:13:07.310><c> un</c>"
+    },
+    {
+      "cue_index": 586,
+      "start": "00:13:07.450",
+      "end": "00:13:07.460",
+      "text": "entonces los hilos vienen a solventar un"
+    },
+    {
+      "cue_index": 587,
+      "start": "00:13:07.460",
+      "end": "00:13:09.520",
+      "text": "entonces los hilos vienen a solventar un\npoco<00:13:07.640><c> esa</c><00:13:08.270><c> situación</c><00:13:08.570><c> problemática</c><00:13:09.230><c> en</c><00:13:09.470><c> la</c>"
+    },
+    {
+      "cue_index": 588,
+      "start": "00:13:09.520",
+      "end": "00:13:09.530",
+      "text": "poco esa situación problemática en la"
+    },
+    {
+      "cue_index": 589,
+      "start": "00:13:09.530",
+      "end": "00:13:12.160",
+      "text": "poco esa situación problemática en la\ncual<00:13:09.740><c> quiero</c><00:13:10.220><c> multiprogramación</c>"
+    },
+    {
+      "cue_index": 590,
+      "start": "00:13:12.160",
+      "end": "00:13:12.170",
+      "text": "cual quiero multiprogramación"
+    },
+    {
+      "cue_index": 591,
+      "start": "00:13:12.170",
+      "end": "00:13:14.379",
+      "text": "cual quiero multiprogramación\npero<00:13:12.740><c> quiero</c><00:13:13.040><c> tener</c><00:13:13.279><c> un</c><00:13:13.399><c> aún</c><00:13:13.820><c> más</c><00:13:14.089><c> varios</c>"
+    },
+    {
+      "cue_index": 592,
+      "start": "00:13:14.379",
+      "end": "00:13:14.389",
+      "text": "pero quiero tener un aún más varios"
+    },
+    {
+      "cue_index": 593,
+      "start": "00:13:14.389",
+      "end": "00:13:16.960",
+      "text": "pero quiero tener un aún más varios\naspectos<00:13:14.779><c> en</c><00:13:14.899><c> común</c><00:13:15.380><c> porque</c><00:13:16.130><c> forma</c><00:13:16.459><c> parte</c><00:13:16.850><c> de</c>"
+    },
+    {
+      "cue_index": 594,
+      "start": "00:13:16.960",
+      "end": "00:13:16.970",
+      "text": "aspectos en común porque forma parte de"
+    },
+    {
+      "cue_index": 595,
+      "start": "00:13:16.970",
+      "end": "00:13:22.300",
+      "text": "aspectos en común porque forma parte de\nuna<00:13:17.149><c> aplicación</c><00:13:17.930><c> macro</c>"
+    },
+    {
+      "cue_index": 596,
+      "start": "00:13:22.300",
+      "end": "00:13:22.310",
+      "text": ""
+    },
+    {
+      "cue_index": 597,
+      "start": "00:13:22.310",
+      "end": "00:13:25.880",
+      "text": ""
+    },
+    {
+      "cue_index": 598,
+      "start": "00:13:25.880",
+      "end": "00:13:25.890",
+      "text": "este es un poco la idea la idea de ella"
+    },
+    {
+      "cue_index": 599,
+      "start": "00:13:25.890",
+      "end": "00:13:27.660",
+      "text": "este es un poco la idea la idea de ella\n[Música]"
+    },
+    {
+      "cue_index": 600,
+      "start": "00:13:27.660",
+      "end": "00:13:27.670",
+      "text": "[Música]"
+    },
+    {
+      "cue_index": 601,
+      "start": "00:13:27.670",
+      "end": "00:13:30.840",
+      "text": "[Música]\ny<00:13:28.210><c> un</c><00:13:28.330><c> poco</c><00:13:28.650><c> vamos</c><00:13:29.650><c> a</c><00:13:29.800><c> hacer</c><00:13:29.950><c> una</c><00:13:30.100><c> máquina</c><00:13:30.460><c> una</c>"
+    },
+    {
+      "cue_index": 602,
+      "start": "00:13:30.840",
+      "end": "00:13:30.850",
+      "text": "y un poco vamos a hacer una máquina una"
+    },
+    {
+      "cue_index": 603,
+      "start": "00:13:30.850",
+      "end": "00:13:32.570",
+      "text": "y un poco vamos a hacer una máquina una\nprimera<00:13:31.150><c> parte</c><00:13:31.420><c> de</c><00:13:31.510><c> este</c>"
+    },
+    {
+      "cue_index": 604,
+      "start": "00:13:32.570",
+      "end": "00:13:32.580",
+      "text": "primera parte de este"
+    },
+    {
+      "cue_index": 605,
+      "start": "00:13:32.580",
+      "end": "00:13:38.009",
+      "text": "primera parte de este\nvamos<00:13:33.580><c> a</c><00:13:33.670><c> llegar</c><00:13:33.790><c> hasta</c><00:13:34.060><c> ahí</c>"
+    },
+    {
+      "cue_index": 606,
+      "start": "00:13:38.009",
+      "end": "00:13:38.019",
+      "text": ""
+    },
+    {
+      "cue_index": 607,
+      "start": "00:13:38.019",
+      "end": "00:13:40.410",
+      "text": ""
+    },
+    {
+      "cue_index": 608,
+      "start": "00:13:40.410",
+      "end": "00:13:40.420",
+      "text": "pero que desarrollar un ftp server"
+    },
+    {
+      "cue_index": 609,
+      "start": "00:13:40.420",
+      "end": "00:13:44.100",
+      "text": "pero que desarrollar un ftp server\nbuenafuente<00:13:41.079><c> empresario</c><00:13:41.410><c> resume</c>"
+    },
+    {
+      "cue_index": 610,
+      "start": "00:13:44.100",
+      "end": "00:13:44.110",
+      "text": ""
+    },
+    {
+      "cue_index": 611,
+      "start": "00:13:44.110",
+      "end": "00:13:47.780",
+      "text": ""
+    },
+    {
+      "cue_index": 612,
+      "start": "00:13:47.780",
+      "end": "00:13:47.790",
+      "text": "una aplicación de tipo servidor"
+    },
+    {
+      "cue_index": 613,
+      "start": "00:13:47.790",
+      "end": "00:13:50.840",
+      "text": "una aplicación de tipo servidor\nqué<00:13:48.330><c> sirve</c><00:13:49.140><c> archivos</c><00:13:49.560><c> se</c><00:13:50.220><c> les</c><00:13:50.580><c> pidió</c><00:13:50.790><c> un</c>"
+    },
+    {
+      "cue_index": 614,
+      "start": "00:13:50.840",
+      "end": "00:13:50.850",
+      "text": "qué sirve archivos se les pidió un"
+    },
+    {
+      "cue_index": 615,
+      "start": "00:13:50.850",
+      "end": "00:13:53.510",
+      "text": "qué sirve archivos se les pidió un\narchivo<00:13:51.180><c> me</c><00:13:51.300><c> lo</c><00:13:51.390><c> devuelve</c><00:13:51.840><c> de</c><00:13:52.680><c> poder</c><00:13:53.220><c> puesto</c><00:13:53.460><c> a</c>"
+    },
+    {
+      "cue_index": 616,
+      "start": "00:13:53.510",
+      "end": "00:13:53.520",
+      "text": "archivo me lo devuelve de poder puesto a"
+    },
+    {
+      "cue_index": 617,
+      "start": "00:13:53.520",
+      "end": "00:13:55.060",
+      "text": "archivo me lo devuelve de poder puesto a\nun<00:13:53.580><c> equipo</c><00:13:53.820><c> nuevo</c>"
+    },
+    {
+      "cue_index": 618,
+      "start": "00:13:55.060",
+      "end": "00:13:55.070",
+      "text": "un equipo nuevo"
+    },
+    {
+      "cue_index": 619,
+      "start": "00:13:55.070",
+      "end": "00:13:56.940",
+      "text": "un equipo nuevo\ne"
+    },
+    {
+      "cue_index": 620,
+      "start": "00:13:56.940",
+      "end": "00:13:56.950",
+      "text": "e"
+    },
+    {
+      "cue_index": 621,
+      "start": "00:13:56.950",
+      "end": "00:13:58.770",
+      "text": "e\nel<00:13:57.460><c> fichero</c><00:13:57.670><c> porque</c><00:13:58.030><c> si</c><00:13:58.120><c> el</c><00:13:58.210><c> protocolo</c><00:13:58.690><c> de</c>"
+    },
+    {
+      "cue_index": 622,
+      "start": "00:13:58.770",
+      "end": "00:13:58.780",
+      "text": "el fichero porque si el protocolo de"
+    },
+    {
+      "cue_index": 623,
+      "start": "00:13:58.780",
+      "end": "00:14:01.440",
+      "text": "el fichero porque si el protocolo de\ncomunicación<00:13:58.930><c> que</c><00:13:59.410><c> respeto</c><00:13:59.860><c> pero</c><00:14:00.300><c> podría</c><00:14:01.300><c> ser</c>"
+    },
+    {
+      "cue_index": 624,
+      "start": "00:14:01.440",
+      "end": "00:14:01.450",
+      "text": "comunicación que respeto pero podría ser"
+    },
+    {
+      "cue_index": 625,
+      "start": "00:14:01.450",
+      "end": "00:14:01.970",
+      "text": "comunicación que respeto pero podría ser\ncualquiera"
+    },
+    {
+      "cue_index": 626,
+      "start": "00:14:01.970",
+      "end": "00:14:01.980",
+      "text": "cualquiera"
+    },
+    {
+      "cue_index": 627,
+      "start": "00:14:01.980",
+      "end": "00:14:03.199",
+      "text": "cualquiera\n[Música]"
+    },
+    {
+      "cue_index": 628,
+      "start": "00:14:03.199",
+      "end": "00:14:03.209",
+      "text": "[Música]"
+    },
+    {
+      "cue_index": 629,
+      "start": "00:14:03.209",
+      "end": "00:14:06.309",
+      "text": "[Música]\nentonces<00:14:03.959><c> si</c><00:14:04.050><c> yo</c><00:14:04.079><c> desarrollo</c><00:14:04.709><c> mi</c><00:14:04.829><c> aplicación</c>"
+    },
+    {
+      "cue_index": 630,
+      "start": "00:14:06.309",
+      "end": "00:14:06.319",
+      "text": "entonces si yo desarrollo mi aplicación"
+    },
+    {
+      "cue_index": 631,
+      "start": "00:14:06.319",
+      "end": "00:14:08.540",
+      "text": "entonces si yo desarrollo mi aplicación\ny<00:14:07.319><c> después</c><00:14:07.589><c> quiero</c><00:14:07.769><c> que</c><00:14:07.860><c> pueda</c><00:14:08.040><c> tener</c><00:14:08.279><c> un</c><00:14:08.369><c> otro</c>"
+    },
+    {
+      "cue_index": 632,
+      "start": "00:14:08.540",
+      "end": "00:14:08.550",
+      "text": "y después quiero que pueda tener un otro"
+    },
+    {
+      "cue_index": 633,
+      "start": "00:14:08.550",
+      "end": "00:14:10.160",
+      "text": "y después quiero que pueda tener un otro\nproceso<00:14:08.999><c> otro</c><00:14:09.389><c> programa</c><00:14:09.720><c> que</c><00:14:09.839><c> es</c><00:14:09.929><c> un</c><00:14:09.990><c> cliente</c>"
+    },
+    {
+      "cue_index": 634,
+      "start": "00:14:10.160",
+      "end": "00:14:10.170",
+      "text": "proceso otro programa que es un cliente"
+    },
+    {
+      "cue_index": 635,
+      "start": "00:14:10.170",
+      "end": "00:14:12.990",
+      "text": "proceso otro programa que es un cliente\nque<00:14:10.499><c> le</c><00:14:10.619><c> quiere</c><00:14:10.949><c> poder</c><00:14:11.160><c> pedir</c>"
+    },
+    {
+      "cue_index": 636,
+      "start": "00:14:12.990",
+      "end": "00:14:13.000",
+      "text": "que le quiere poder pedir"
+    },
+    {
+      "cue_index": 637,
+      "start": "00:14:13.000",
+      "end": "00:14:15.090",
+      "text": "que le quiere poder pedir\nbueno<00:14:13.570><c> quiero</c><00:14:13.750><c> listar</c><00:14:14.230><c> los</c><00:14:14.350><c> archivos</c><00:14:14.830><c> que</c><00:14:14.980><c> hay</c>"
+    },
+    {
+      "cue_index": 638,
+      "start": "00:14:15.090",
+      "end": "00:14:15.100",
+      "text": "bueno quiero listar los archivos que hay"
+    },
+    {
+      "cue_index": 639,
+      "start": "00:14:15.100",
+      "end": "00:14:16.820",
+      "text": "bueno quiero listar los archivos que hay\nen<00:14:15.280><c> uno</c>"
+    },
+    {
+      "cue_index": 640,
+      "start": "00:14:16.820",
+      "end": "00:14:16.830",
+      "text": "en uno"
+    },
+    {
+      "cue_index": 641,
+      "start": "00:14:16.830",
+      "end": "00:14:18.370",
+      "text": "en uno\nen<00:14:17.400><c> un</c>"
+    },
+    {
+      "cue_index": 642,
+      "start": "00:14:18.370",
+      "end": "00:14:18.380",
+      "text": "en un"
+    },
+    {
+      "cue_index": 643,
+      "start": "00:14:18.380",
+      "end": "00:14:20.530",
+      "text": "en un\nservidor<00:14:19.380><c> no</c>"
+    },
+    {
+      "cue_index": 644,
+      "start": "00:14:20.530",
+      "end": "00:14:20.540",
+      "text": "servidor no"
+    },
+    {
+      "cue_index": 645,
+      "start": "00:14:20.540",
+      "end": "00:14:22.470",
+      "text": "servidor no\nremotamente"
+    },
+    {
+      "cue_index": 646,
+      "start": "00:14:22.470",
+      "end": "00:14:22.480",
+      "text": "remotamente"
+    },
+    {
+      "cue_index": 647,
+      "start": "00:14:22.480",
+      "end": "00:14:25.530",
+      "text": "remotamente\nquiero<00:14:23.110><c> poder</c><00:14:23.610><c> obtener</c><00:14:24.610><c> el</c><00:14:24.699><c> contenido</c><00:14:25.029><c> de</c><00:14:25.480><c> un</c>"
+    },
+    {
+      "cue_index": 648,
+      "start": "00:14:25.530",
+      "end": "00:14:25.540",
+      "text": "quiero poder obtener el contenido de un"
+    },
+    {
+      "cue_index": 649,
+      "start": "00:14:25.540",
+      "end": "00:14:27.079",
+      "text": "quiero poder obtener el contenido de un\narchivo"
+    },
+    {
+      "cue_index": 650,
+      "start": "00:14:27.079",
+      "end": "00:14:27.089",
+      "text": "archivo"
+    },
+    {
+      "cue_index": 651,
+      "start": "00:14:27.089",
+      "end": "00:14:31.900",
+      "text": "archivo\nel<00:14:27.930><c> servidor</c><00:14:28.379><c> está</c><00:14:28.559><c> almacenando</c>"
+    },
+    {
+      "cue_index": 652,
+      "start": "00:14:31.900",
+      "end": "00:14:31.910",
+      "text": ""
+    },
+    {
+      "cue_index": 653,
+      "start": "00:14:31.910",
+      "end": "00:14:35.310",
+      "text": ""
+    },
+    {
+      "cue_index": 654,
+      "start": "00:14:35.310",
+      "end": "00:14:35.320",
+      "text": "y que puede almacenar algún archivo"
+    },
+    {
+      "cue_index": 655,
+      "start": "00:14:35.320",
+      "end": "00:14:37.020",
+      "text": "y que puede almacenar algún archivo\nentonces"
+    },
+    {
+      "cue_index": 656,
+      "start": "00:14:37.020",
+      "end": "00:14:37.030",
+      "text": "entonces"
+    },
+    {
+      "cue_index": 657,
+      "start": "00:14:37.030",
+      "end": "00:14:40.120",
+      "text": "entonces\ncomo<00:14:38.030><c> podríamos</c><00:14:38.390><c> pensar</c><00:14:38.570><c> esta</c><00:14:38.870><c> solución</c><00:14:39.130><c> si</c>"
+    },
+    {
+      "cue_index": 658,
+      "start": "00:14:40.120",
+      "end": "00:14:40.130",
+      "text": "como podríamos pensar esta solución si"
+    },
+    {
+      "cue_index": 659,
+      "start": "00:14:40.130",
+      "end": "00:14:42.000",
+      "text": "como podríamos pensar esta solución si\nyo<00:14:40.250><c> tuviera</c><00:14:40.490><c> que</c><00:14:40.580><c> programar</c>"
+    },
+    {
+      "cue_index": 660,
+      "start": "00:14:42.000",
+      "end": "00:14:42.010",
+      "text": "yo tuviera que programar"
+    },
+    {
+      "cue_index": 661,
+      "start": "00:14:42.010",
+      "end": "00:14:45.780",
+      "text": "yo tuviera que programar\nen<00:14:42.550><c> el</c><00:14:43.000><c> código</c><00:14:43.630><c> de</c><00:14:43.810><c> este</c><00:14:43.960><c> servidor</c><00:14:44.550><c> que</c><00:14:45.550><c> tiene</c>"
+    },
+    {
+      "cue_index": 662,
+      "start": "00:14:45.780",
+      "end": "00:14:45.790",
+      "text": "en el código de este servidor que tiene"
+    },
+    {
+      "cue_index": 663,
+      "start": "00:14:45.790",
+      "end": "00:14:48.150",
+      "text": "en el código de este servidor que tiene\nque<00:14:45.880><c> poder</c><00:14:46.030><c> recibir</c><00:14:46.450><c> conexiones</c><00:14:47.140><c> vamos</c><00:14:48.100><c> a</c>"
+    },
+    {
+      "cue_index": 664,
+      "start": "00:14:48.150",
+      "end": "00:14:48.160",
+      "text": "que poder recibir conexiones vamos a"
+    },
+    {
+      "cue_index": 665,
+      "start": "00:14:48.160",
+      "end": "00:14:49.470",
+      "text": "que poder recibir conexiones vamos a\nimaginarnos<00:14:48.490><c> como</c><00:14:48.730><c> un</c><00:14:48.850><c> sistema</c><00:14:49.000><c> al</c><00:14:49.180><c> cliente</c>"
+    },
+    {
+      "cue_index": 666,
+      "start": "00:14:49.470",
+      "end": "00:14:49.480",
+      "text": "imaginarnos como un sistema al cliente"
+    },
+    {
+      "cue_index": 667,
+      "start": "00:14:49.480",
+      "end": "00:14:51.540",
+      "text": "imaginarnos como un sistema al cliente\nservidor"
+    },
+    {
+      "cue_index": 668,
+      "start": "00:14:51.540",
+      "end": "00:14:51.550",
+      "text": "servidor"
+    },
+    {
+      "cue_index": 669,
+      "start": "00:14:51.550",
+      "end": "00:14:53.730",
+      "text": "servidor\nde<00:14:52.089><c> varios</c><00:14:52.360><c> clientes</c><00:14:52.540><c> cada</c><00:14:53.019><c> uno</c><00:14:53.200><c> mandando</c><00:14:53.620><c> un</c>"
+    },
+    {
+      "cue_index": 670,
+      "start": "00:14:53.730",
+      "end": "00:14:53.740",
+      "text": "de varios clientes cada uno mandando un"
+    },
+    {
+      "cue_index": 671,
+      "start": "00:14:53.740",
+      "end": "00:14:57.680",
+      "text": "de varios clientes cada uno mandando un\ncomando<00:14:54.190><c> que</c><00:14:54.339><c> podría</c><00:14:54.640><c> ser</c><00:14:54.790><c> distinto</c>"
+    },
+    {
+      "cue_index": 672,
+      "start": "00:14:57.680",
+      "end": "00:14:57.690",
+      "text": ""
+    },
+    {
+      "cue_index": 673,
+      "start": "00:14:57.690",
+      "end": "00:14:59.480",
+      "text": ""
+    },
+    {
+      "cue_index": 674,
+      "start": "00:14:59.480",
+      "end": "00:14:59.490",
+      "text": "si yo no pienso en una crema de"
+    },
+    {
+      "cue_index": 675,
+      "start": "00:14:59.490",
+      "end": "00:15:03.009",
+      "text": "si yo no pienso en una crema de\nmultiprogramación"
+    },
+    {
+      "cue_index": 676,
+      "start": "00:15:03.009",
+      "end": "00:15:03.019",
+      "text": ""
+    },
+    {
+      "cue_index": 677,
+      "start": "00:15:03.019",
+      "end": "00:15:06.739",
+      "text": ""
+    },
+    {
+      "cue_index": 678,
+      "start": "00:15:06.739",
+      "end": "00:15:06.749",
+      "text": "si yo no pienso en ni siquiera en varios"
+    },
+    {
+      "cue_index": 679,
+      "start": "00:15:06.749",
+      "end": "00:15:09.470",
+      "text": "si yo no pienso en ni siquiera en varios\nprocesos<00:15:07.100><c> álbum</c><00:15:08.100><c> por</c><00:15:08.339><c> la</c><00:15:08.429><c> mitad</c><00:15:08.699><c> un</c><00:15:08.970><c> mail</c><00:15:09.269><c> y</c>"
+    },
+    {
+      "cue_index": 680,
+      "start": "00:15:09.470",
+      "end": "00:15:09.480",
+      "text": "procesos álbum por la mitad un mail y"
+    },
+    {
+      "cue_index": 681,
+      "start": "00:15:09.480",
+      "end": "00:15:11.109",
+      "text": "procesos álbum por la mitad un mail y\nempiezo<00:15:09.869><c> a</c><00:15:09.899><c> aliviar</c><00:15:10.529><c> con</c><00:15:10.619><c> ese</c><00:15:10.739><c> problema</c>"
+    },
+    {
+      "cue_index": 682,
+      "start": "00:15:11.109",
+      "end": "00:15:11.119",
+      "text": "empiezo a aliviar con ese problema"
+    },
+    {
+      "cue_index": 683,
+      "start": "00:15:11.119",
+      "end": "00:15:13.340",
+      "text": "empiezo a aliviar con ese problema\nprobablemente<00:15:12.119><c> termine</c><00:15:12.809><c> con</c><00:15:12.959><c> un</c><00:15:13.079><c> pseudo</c>"
+    },
+    {
+      "cue_index": 684,
+      "start": "00:15:13.340",
+      "end": "00:15:13.350",
+      "text": "probablemente termine con un pseudo"
+    },
+    {
+      "cue_index": 685,
+      "start": "00:15:13.350",
+      "end": "00:15:15.770",
+      "text": "probablemente termine con un pseudo\ncódigo<00:15:13.619><c> como</c><00:15:13.799><c> el</c><00:15:13.889><c> que</c><00:15:13.949><c> estamos</c><00:15:14.160><c> viendo</c><00:15:14.249><c> va</c>"
+    },
+    {
+      "cue_index": 686,
+      "start": "00:15:15.770",
+      "end": "00:15:15.780",
+      "text": "código como el que estamos viendo va"
+    },
+    {
+      "cue_index": 687,
+      "start": "00:15:15.780",
+      "end": "00:15:19.620",
+      "text": "código como el que estamos viendo va\nft<00:15:16.780><c> preservar</c><00:15:17.760><c> armó</c><00:15:18.760><c> una</c><00:15:18.880><c> especie</c><00:15:19.180><c> de</c><00:15:19.240><c> while</c>"
+    },
+    {
+      "cue_index": 688,
+      "start": "00:15:19.620",
+      "end": "00:15:19.630",
+      "text": "ft preservar armó una especie de while"
+    },
+    {
+      "cue_index": 689,
+      "start": "00:15:19.630",
+      "end": "00:15:21.230",
+      "text": "ft preservar armó una especie de while\ninfinito<00:15:20.290><c> donde</c>"
+    },
+    {
+      "cue_index": 690,
+      "start": "00:15:21.230",
+      "end": "00:15:21.240",
+      "text": "infinito donde"
+    },
+    {
+      "cue_index": 691,
+      "start": "00:15:21.240",
+      "end": "00:15:25.330",
+      "text": "infinito donde\nrecibo<00:15:22.240><c> estos</c><00:15:22.480><c> pedidos</c>"
+    },
+    {
+      "cue_index": 692,
+      "start": "00:15:25.330",
+      "end": "00:15:25.340",
+      "text": ""
+    },
+    {
+      "cue_index": 693,
+      "start": "00:15:25.340",
+      "end": "00:15:27.230",
+      "text": ""
+    },
+    {
+      "cue_index": 694,
+      "start": "00:15:27.230",
+      "end": "00:15:27.240",
+      "text": "un ls"
+    },
+    {
+      "cue_index": 695,
+      "start": "00:15:27.240",
+      "end": "00:15:29.350",
+      "text": "un ls\nhuguet"
+    },
+    {
+      "cue_index": 696,
+      "start": "00:15:29.350",
+      "end": "00:15:29.360",
+      "text": "huguet"
+    },
+    {
+      "cue_index": 697,
+      "start": "00:15:29.360",
+      "end": "00:15:31.420",
+      "text": "huguet\ndependiendo<00:15:30.230><c> del</c><00:15:30.350><c> comando</c><00:15:30.769><c> ao</c><00:15:30.980><c> lo</c><00:15:31.190><c> que</c><00:15:31.279><c> tenga</c>"
+    },
+    {
+      "cue_index": 698,
+      "start": "00:15:31.420",
+      "end": "00:15:31.430",
+      "text": "dependiendo del comando ao lo que tenga"
+    },
+    {
+      "cue_index": 699,
+      "start": "00:15:31.430",
+      "end": "00:15:33.009",
+      "text": "dependiendo del comando ao lo que tenga\nque<00:15:31.459><c> hacer</c><00:15:31.579><c> procesos</c><00:15:32.360><c> información</c><00:15:32.959><c> y</c>"
+    },
+    {
+      "cue_index": 700,
+      "start": "00:15:33.009",
+      "end": "00:15:33.019",
+      "text": "que hacer procesos información y"
+    },
+    {
+      "cue_index": 701,
+      "start": "00:15:33.019",
+      "end": "00:15:36.450",
+      "text": "que hacer procesos información y\ndevuelvo<00:15:33.440><c> el</c><00:15:33.500><c> contenido</c><00:15:34.040><c> agua</c><00:15:34.399><c> o</c><00:15:34.459><c> no</c>"
+    },
+    {
+      "cue_index": 702,
+      "start": "00:15:36.450",
+      "end": "00:15:36.460",
+      "text": "devuelvo el contenido agua o no"
+    },
+    {
+      "cue_index": 703,
+      "start": "00:15:36.460",
+      "end": "00:15:38.700",
+      "text": "devuelvo el contenido agua o no\nme<00:15:37.000><c> dio</c><00:15:37.090><c> que</c><00:15:37.210><c> mi</c><00:15:37.330><c> pseudo</c><00:15:37.870><c> código</c><00:15:38.140><c> podría</c><00:15:38.440><c> tener</c>"
+    },
+    {
+      "cue_index": 704,
+      "start": "00:15:38.700",
+      "end": "00:15:38.710",
+      "text": "me dio que mi pseudo código podría tener"
+    },
+    {
+      "cue_index": 705,
+      "start": "00:15:38.710",
+      "end": "00:15:41.810",
+      "text": "me dio que mi pseudo código podría tener\nesa<00:15:38.860><c> esencia</c><00:15:39.040><c> y</c><00:15:39.280><c> funcionaría</c>"
+    },
+    {
+      "cue_index": 706,
+      "start": "00:15:41.810",
+      "end": "00:15:41.820",
+      "text": "esa esencia y funcionaría"
+    },
+    {
+      "cue_index": 707,
+      "start": "00:15:41.820",
+      "end": "00:15:44.420",
+      "text": "esa esencia y funcionaría\npero<00:15:42.450><c> tenemos</c><00:15:42.720><c> algunas</c><00:15:43.140><c> limitaciones</c><00:15:44.100><c> si</c><00:15:44.280><c> nos</c>"
+    },
+    {
+      "cue_index": 708,
+      "start": "00:15:44.420",
+      "end": "00:15:44.430",
+      "text": "pero tenemos algunas limitaciones si nos"
+    },
+    {
+      "cue_index": 709,
+      "start": "00:15:44.430",
+      "end": "00:15:45.490",
+      "text": "pero tenemos algunas limitaciones si nos\nponemos<00:15:44.610><c> a</c><00:15:44.730><c> pensar</c>"
+    },
+    {
+      "cue_index": 710,
+      "start": "00:15:45.490",
+      "end": "00:15:45.500",
+      "text": "ponemos a pensar"
+    },
+    {
+      "cue_index": 711,
+      "start": "00:15:45.500",
+      "end": "00:15:47.840",
+      "text": "ponemos a pensar\na<00:15:46.500><c> la</c><00:15:46.650><c> hora</c><00:15:46.680><c> de</c><00:15:46.920><c> poder</c><00:15:47.130><c> quedar</c><00:15:47.520><c> a</c><00:15:47.550><c> atender</c>"
+    },
+    {
+      "cue_index": 712,
+      "start": "00:15:47.840",
+      "end": "00:15:47.850",
+      "text": "a la hora de poder quedar a atender"
+    },
+    {
+      "cue_index": 713,
+      "start": "00:15:47.850",
+      "end": "00:15:49.880",
+      "text": "a la hora de poder quedar a atender\nvarios<00:15:48.090><c> corrientes</c><00:15:48.600><c> concurrentemente</c><00:15:49.560><c> al</c>"
+    },
+    {
+      "cue_index": 714,
+      "start": "00:15:49.880",
+      "end": "00:15:49.890",
+      "text": "varios corrientes concurrentemente al"
+    },
+    {
+      "cue_index": 715,
+      "start": "00:15:49.890",
+      "end": "00:15:52.630",
+      "text": "varios corrientes concurrentemente al\nmismo<00:15:50.070><c> tiempo</c><00:15:50.550><c> idealmente</c>"
+    },
+    {
+      "cue_index": 716,
+      "start": "00:15:52.630",
+      "end": "00:15:52.640",
+      "text": "mismo tiempo idealmente"
+    },
+    {
+      "cue_index": 717,
+      "start": "00:15:52.640",
+      "end": "00:15:55.650",
+      "text": "mismo tiempo idealmente\npor<00:15:53.150><c> conocerlo</c><00:15:53.510><c> podemos</c><00:15:53.870><c> como</c><00:15:54.050><c> este</c><00:15:54.260><c> que</c><00:15:54.380><c> pasa</c>"
+    },
+    {
+      "cue_index": 718,
+      "start": "00:15:55.650",
+      "end": "00:15:55.660",
+      "text": "por conocerlo podemos como este que pasa"
+    },
+    {
+      "cue_index": 719,
+      "start": "00:15:55.660",
+      "end": "00:15:57.740",
+      "text": "por conocerlo podemos como este que pasa\nprocesa<00:15:56.440><c> los</c><00:15:56.590><c> comandos</c><00:15:56.980><c> de</c><00:15:57.070><c> a</c><00:15:57.100><c> uno</c><00:15:57.340><c> a</c><00:15:57.370><c> la</c><00:15:57.460><c> vez</c>"
+    },
+    {
+      "cue_index": 720,
+      "start": "00:15:57.740",
+      "end": "00:15:57.750",
+      "text": "procesa los comandos de a uno a la vez"
+    },
+    {
+      "cue_index": 721,
+      "start": "00:15:57.750",
+      "end": "00:15:59.670",
+      "text": "procesa los comandos de a uno a la vez\nno"
+    },
+    {
+      "cue_index": 722,
+      "start": "00:15:59.670",
+      "end": "00:15:59.680",
+      "text": "no"
+    },
+    {
+      "cue_index": 723,
+      "start": "00:15:59.680",
+      "end": "00:16:02.100",
+      "text": "no\npero<00:16:00.160><c> que</c><00:16:00.250><c> esto</c><00:16:00.370><c> sea</c><00:16:00.550><c> muy</c><00:16:00.760><c> clara</c><00:16:01.120><c> salida</c><00:16:01.810><c> claro</c>"
+    },
+    {
+      "cue_index": 724,
+      "start": "00:16:02.100",
+      "end": "00:16:02.110",
+      "text": "pero que esto sea muy clara salida claro"
+    },
+    {
+      "cue_index": 725,
+      "start": "00:16:02.110",
+      "end": "00:16:03.689",
+      "text": "pero que esto sea muy clara salida claro\nen<00:16:02.170><c> el</c><00:16:02.230><c> código</c>"
+    },
+    {
+      "cue_index": 726,
+      "start": "00:16:03.689",
+      "end": "00:16:03.699",
+      "text": "en el código"
+    },
+    {
+      "cue_index": 727,
+      "start": "00:16:03.699",
+      "end": "00:16:07.150",
+      "text": "en el código\nun<00:16:04.239><c> poco</c><00:16:04.480><c> lo</c><00:16:04.600><c> que</c><00:16:04.689><c> vamos</c><00:16:04.839><c> a</c><00:16:05.049><c> ver</c><00:16:05.199><c> s</c>"
+    },
+    {
+      "cue_index": 728,
+      "start": "00:16:07.150",
+      "end": "00:16:07.160",
+      "text": "un poco lo que vamos a ver s"
+    },
+    {
+      "cue_index": 729,
+      "start": "00:16:07.160",
+      "end": "00:16:10.329",
+      "text": "un poco lo que vamos a ver s\nen<00:16:07.519><c> la</c><00:16:07.610><c> clase</c><00:16:07.850><c> que</c><00:16:07.940><c> viene</c><00:16:08.120><c> el</c><00:16:08.180><c> sábado</c><00:16:08.509><c> es</c><00:16:08.660><c> este</c>"
+    },
+    {
+      "cue_index": 730,
+      "start": "00:16:10.329",
+      "end": "00:16:10.339",
+      "text": "en la clase que viene el sábado es este"
+    },
+    {
+      "cue_index": 731,
+      "start": "00:16:10.339",
+      "end": "00:16:13.049",
+      "text": "en la clase que viene el sábado es este\ncomo<00:16:10.939><c> resuelvo</c><00:16:11.420><c> esto</c><00:16:11.689><c> con</c>"
+    },
+    {
+      "cue_index": 732,
+      "start": "00:16:13.049",
+      "end": "00:16:13.059",
+      "text": "como resuelvo esto con"
+    },
+    {
+      "cue_index": 733,
+      "start": "00:16:13.059",
+      "end": "00:16:15.289",
+      "text": "como resuelvo esto con\nmultiprogramación<00:16:13.809><c> usando</c><00:16:14.439><c> procesos</c>"
+    },
+    {
+      "cue_index": 734,
+      "start": "00:16:15.289",
+      "end": "00:16:15.299",
+      "text": "multiprogramación usando procesos"
+    },
+    {
+      "cue_index": 735,
+      "start": "00:16:15.299",
+      "end": "00:16:17.849",
+      "text": "multiprogramación usando procesos\ny<00:16:16.299><c> después</c><00:16:16.569><c> como</c><00:16:16.719><c> lo</c><00:16:16.839><c> resuelve</c><00:16:17.199><c> usando</c><00:16:17.529><c> hilos</c>"
+    },
+    {
+      "cue_index": 736,
+      "start": "00:16:17.849",
+      "end": "00:16:17.859",
+      "text": "y después como lo resuelve usando hilos"
+    },
+    {
+      "cue_index": 737,
+      "start": "00:16:17.859",
+      "end": "00:16:20.579",
+      "text": "y después como lo resuelve usando hilos\ny<00:16:18.699><c> ahí</c><00:16:19.149><c> vamos</c><00:16:19.359><c> a</c><00:16:19.539><c> entonces</c><00:16:19.719><c> darle</c><00:16:20.079><c> forma</c><00:16:20.409><c> a</c><00:16:20.439><c> ese</c>"
+    },
+    {
+      "cue_index": 738,
+      "start": "00:16:20.579",
+      "end": "00:16:20.589",
+      "text": "y ahí vamos a entonces darle forma a ese"
+    },
+    {
+      "cue_index": 739,
+      "start": "00:16:20.589",
+      "end": "00:16:25.590",
+      "text": "y ahí vamos a entonces darle forma a ese\nconcepto<00:16:20.949><c> de</c><00:16:21.549><c> un</c><00:16:21.669><c> hilo</c><00:16:22.269><c> de</c><00:16:22.749><c> ejecución</c>"
+    },
+    {
+      "cue_index": 740,
+      "start": "00:16:25.590",
+      "end": "00:16:25.600",
+      "text": ""
+    },
+    {
+      "cue_index": 741,
+      "start": "00:16:25.600",
+      "end": "00:16:28.769",
+      "text": ""
+    },
+    {
+      "cue_index": 742,
+      "start": "00:16:28.769",
+      "end": "00:16:28.779",
+      "text": "bueno con esto más o menos pero que se"
+    },
+    {
+      "cue_index": 743,
+      "start": "00:16:28.779",
+      "end": "00:16:31.759",
+      "text": "bueno con esto más o menos pero que se\nquedó<00:16:28.990><c> planteado</c><00:16:29.860><c> como</c><00:16:30.279><c> para</c>"
+    },
+    {
+      "cue_index": 744,
+      "start": "00:16:31.759",
+      "end": "00:16:31.769",
+      "text": "quedó planteado como para"
+    },
+    {
+      "cue_index": 745,
+      "start": "00:16:31.769",
+      "end": "00:16:35.830",
+      "text": "quedó planteado como para\nse<00:16:32.369><c> hace</c><00:16:32.519><c> una</c><00:16:32.699><c> una</c><00:16:33.029><c> interesa</c><00:16:33.720><c> parte</c>"
+    },
+    {
+      "cue_index": 746,
+      "start": "00:16:35.830",
+      "end": "00:16:35.840",
+      "text": "se hace una una interesa parte"
+    },
+    {
+      "cue_index": 747,
+      "start": "00:16:35.840",
+      "end": "00:16:39.100",
+      "text": "se hace una una interesa parte\ndejamos<00:16:36.560><c> de</c><00:16:36.620><c> lado</c><00:16:36.740><c> por</c><00:16:36.920><c> acá</c>"
+    }
+  ]
+}

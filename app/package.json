@@ -12,7 +12,9 @@
     "sync-tp": "node scripts/sync-tp.mjs",
     "format": "prettier --write src scripts",
     "serve": "node server/serve.mjs",
-    "portable": "tsc -b && vite build --config vite.portable.config.ts"
+    "portable": "tsc -b && vite build --config vite.portable.config.ts",
+    "ingest": "python3 ../scripts/source_ingestion.py",
+    "test:ingest": "python3 -m unittest discover ../scripts -p 'test_source_ingestion.py'"
   },
   "dependencies": {
     "@codesandbox/sandpack-react": "^2.20.0",

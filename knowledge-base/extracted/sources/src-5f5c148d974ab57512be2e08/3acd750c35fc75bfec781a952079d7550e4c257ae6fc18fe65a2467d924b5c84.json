@@ -1,0 +1,12 @@
+{
+  "source_id": "src-5f5c148d974ab57512be2e08",
+  "source_sha256": "3acd750c35fc75bfec781a952079d7550e4c257ae6fc18fe65a2467d924b5c84",
+  "relative_path": "sources/shared/finales/Final 2023-12-12.pdf",
+  "format": "pdf",
+  "blocks": [
+    {
+      "page_number": 1,
+      "text": "                                                                                         Nota:\n                 Final de Sistemas                                12/12/2023\n                 Operativos\n\n Apellido y Nombre                                   Profesor                          Tomé conocimiento de la nota: (Sólo aplazos)\n\n\n\n\n                          Preguntas teóricas                                                     Ejercicios\n      1             2              3             4                5                     1                             2\n\n\n\nA) Teoría: Explícitamente deﬁna como VERDADERA o FALSA cada una de estas aﬁrmaciones justiﬁcando brevemente.\n\n1) Una syscall es necesaria para comunicar dos hilos, cuando los mismos son KLTs.\n\n2) Si un programa compilado contiene instrucciones privilegiadas, logrará ejecutar acciones críticas poniendo en peligro el\nsistema\n\n3) Si un archivo no puede crecer en tamaño en FAT32 signiﬁca que el ﬁle system está completo porque ocupó todos los clusters\n(asumiendo que no hay clusters dañados). Esto aplica también para ext2.\n\n4) La segmentación paginada no sufre de fragmentación externa\n\n5) Todos los algoritmos sin desalojo presentan el riesgo de que el sistema operativo pierda el control del sistema.\n\nB) Práctica: Resuelva los ejercicios justiﬁcando las respuestas\n\n1) Graﬁque las estructuras administrativas generadas al disponer de un archivo /home/user/ﬁle1.doc, con el contenido “hola”, con\ndos links:\n             - Un symbolic link: /etc/s-ﬁle1.doc\n             - Un hard link: /etc/h-ﬁle1.doc\nPara todos los casos, graﬁque las entradas de directorio e inodos, indicando el tipo de archivo y contador de hardlinks en cada\ncaso. Incluya los bloques de datos en uso.\n\n2) Proponga una solución utilizando semáforos a un problema bajo el cual existen cuatro procesos: “PA, PB, PC y PD”, que deben\nejecutar bajo el siguiente patrón: PA, PB, PA, PC, PA, PD, PA, PB, ….\n\n\n\n\nEl tiempo de duración del examen final será de 90’ a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo\ncomenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.\n"
+    }
+  ]
+}

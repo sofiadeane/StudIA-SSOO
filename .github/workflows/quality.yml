@@ -39,6 +39,9 @@ jobs:
       - name: Tests
         run: npm test
 
+      - name: Ingestion unit tests
+        run: npm run test:ingest
+
       - name: Production build
         run: npm run build
 

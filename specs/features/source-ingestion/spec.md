@@ -14,7 +14,7 @@ Construir un pipeline local, reproducible e idempotente que inventaríe fuentes 
 ## Requisitos funcionales
 
 1. Recorrer únicamente las raíces configuradas y excluir `.DS_Store`, archivos de sistema y artefactos temporales del corpus; la exclusión no implica borrado.
-2. Generar un manifiesto con, como mínimo: `source_id`, ruta relativa, nombre original, formato, tamaño, SHA-256, procedencia, estado de extracción y metadatos explícitos.
+2. Generar un manifiesto con, como mínimo: `source_id`, ruta relativa, nombre original, formato, tamaño, SHA-256, procedencia, estado de extracción, estado de cambio (`new`/`changed`/`unchanged`) y metadatos explícitos.
 3. Generar IDs determinísticos y estables a partir de una identidad canónica de fuente, sin depender del orden de recorrido ni de la fecha de ejecución.
 4. Mantener físicamente separados originales, extraídos, normalizados y curados. El pipeline no escribe dentro de las raíces originales.
 5. Extraer PDF por página, conservando número de página física, encabezados, tablas y, cuando sea detectable, la segmentación consigna/resolución.
