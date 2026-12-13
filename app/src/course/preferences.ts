@@ -39,7 +39,7 @@ export interface CoursePreferences {
 /** Configuración default: a fondo, como reemplazo de los apuntes. */
 export const DEFAULT: CoursePreferences = {
   depth: 'reemplazo',
-  exerciseKinds: ['flashcard', 'match', 'order', 'classify', 'written'],
+  exerciseKinds: ['flashcard', 'match', 'order', 'classify', 'spot', 'written'],
   requireReview: true,
   formalDefinitions: 'desplegable',
   resources: ['ejemplos', 'analogias', 'diagramas'],

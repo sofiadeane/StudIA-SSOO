@@ -1,6 +1,6 @@
 # Diseño — Módulo piloto M03: Planificación (G6)
 
-Estado: propuesta — pendiente de aprobación.
+Estado: implementado — pendiente de aceptación humana G6.
 
 ## Estructura propuesta
 
@@ -63,4 +63,4 @@ La lección y sus fuentes son idénticas. Sofía inicia con diagnóstico de recu
 
 ## Gate
 
-Este diseño no crea `m03-planificacion.ts`. Requiere aprobación explícita antes de implementar el piloto.
+La aprobación explícita autorizó crear `m03-planificacion.ts`. El piloto está implementado y verificado; requiere aceptación humana antes de producir el resto del curso.

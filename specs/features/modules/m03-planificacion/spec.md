@@ -1,6 +1,6 @@
 # Especificación — Módulo piloto M03: Planificación de procesos y procesadores (G6)
 
-Estado: propuesta — pendiente de aprobación explícita.
+Estado: implementada y verificada — pendiente de aceptación humana G6.
 Gate: G6. Este paquete especifica el piloto; no crea aún el módulo en `app/src/course/modules/`.
 
 ## Selección y justificación

@@ -304,6 +304,12 @@ interface ExerciseBase {
   hint: string
   /** Explicación completa: se muestra tras el 2º intento o a pedido. */
   explanation: string
+  /** Metadata pedagógica y trazabilidad opcional de la actividad. */
+  objectiveId?: string
+  competencyId?: string
+  cognitiveOperation?: string
+  sourceRefs?: SourceRef[]
+  assessmentMode?: 'ordinary' | 'mock_exam'
 }
 
 export interface ChoiceExercise extends ExerciseBase {
