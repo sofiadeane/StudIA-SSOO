@@ -77,6 +77,7 @@ export interface IntuitionBlock extends BlockBase {
   type: 'intuition'
   problem: string
   paragraphs: string[]
+  source?: SourceRef
 }
 
 export interface TextBlock extends BlockBase {

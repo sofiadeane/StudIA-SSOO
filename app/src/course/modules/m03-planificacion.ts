@@ -1,4 +1,4 @@
-import type { Exercise, Module, SourceRef } from '../model'
+import type { Exercise, Lesson, Module, SourceRef } from '../model'
 
 const program: SourceRef = { kind: 'bitacora', label: 'Programa analítico de Sistemas Operativos · source_id src-565ee8e5448b0d068e4af256', file: 'sources/shared/programa/programa sintetico y analitico.pdf', anchor: 'páginas 2–3 · Unidad 3: Planificación de procesos y procesadores' }
 const final: SourceRef = { kind: 'examen', label: 'Final 2022-12-06 · source_id src-01eca97abaaa8cc5aad81c64', file: 'sources/shared/finales/Final 2022-12-06.pdf', anchor: 'página 2 · ejercicio de planificación con RR y llegadas' }
@@ -42,3 +42,121 @@ export const m03Planificacion: Module = {
     { id: 'm03-l04', title: 'Integrar y transferir', minutes: 40, goal: 'Aplicar la secuencia completa a variantes de parámetros y declarar supuestos.', conceptIds: ['m03-c06'], sources: [program, final], blocks: [{ type: 'case', stage: 'caso', scenario: ['Dos procesos llegan en instantes distintos y RR usa quantum 2.', 'Una segunda versión agrega costo de cambio de contexto.', 'Tu tarea es rehacer la traza, no desplazar números a mano.'], exerciseIds: ['m03-e09', 'm03-e10'] }, { type: 'callout', stage: 'actividad', tone: 'exam', body: 'En una resolución de examen, escribí los supuestos antes de la traza: desempate, llegada coincidente y C_switch.' }, { type: 'exercise', stage: 'ejercicio', ids: ['m03-e09', 'm03-e10'] }, { type: 'summary', stage: 'sintesis', ideas: ['Transferir es rehacer el procedimiento con datos nuevos.', 'Una convención explícita vuelve auditable la respuesta.'] }] },
   ], exercises,
 }
+
+// Las lecciones siguientes se escriben como capítulos continuos: cada una
+// retoma las referencias construidas en L1 antes de introducir una política.
+const m03Lesson02: Lesson = {
+  id: 'm03-l02',
+  title: 'Políticas no apropiativas',
+  minutes: 40,
+  goal: 'Comparar FCFS, SPF/SPN y prioridad y resolver una traza corta.',
+  conceptIds: ['m03-c03', 'm03-c05'],
+  sources: [program, final, videoMetrics],
+  blocks: [
+    { type: 'review', stage: 'mapa', title: 'Lo que ya sabemos de la traza', items: [
+      { term: 'Traza', idea: 'Una línea de tiempo que muestra qué proceso recibe CPU en cada intervalo.', example: 'En L1 vimos A de 0 a 3 y B de 3 a 5.', formal: 'Representación temporal de las decisiones de planificación y sus eventos.' },
+      { term: 'Proceso listo', idea: 'Un proceso que puede ejecutar, pero todavía espera que la política le asigne la CPU.', example: 'B está listo desde t=1 mientras A sigue ejecutando.', formal: 'Proceso preparado para ejecutar y ubicado en la cola de listos.' },
+    ] },
+    { type: 'intuition', stage: 'intuicion', problem: '¿Qué hace el sistema cuando termina la ráfaga que estaba usando la CPU?', paragraphs: [
+      'En L1 aprendimos a leer el resultado de una decisión. Ahora vamos a estudiar las reglas que producen ese resultado. Una política de planificación responde siempre la misma pregunta: entre los procesos que están listos, ¿cuál recibe la CPU a continuación?',
+      'En una política no apropiativa, una vez que un proceso recibe la CPU no se lo interrumpe porque haya llegado otro proceso o porque aparezca un candidato más conveniente. La decisión vuelve a tomarse cuando la ráfaga termina o cuando el proceso se bloquea.',
+    ], source: program },
+    { type: 'text', stage: 'teoria', title: 'Tres reglas para elegir entre procesos listos', paragraphs: [
+      'La primera regla es FCFS, “primero en llegar, primero en ser atendido”. No compara duraciones ni prioridades: conserva el orden de llegada a la cola. La segunda es SPF o SPN, “primero el trabajo más corto”: cuando la CPU queda libre, compara las ráfagas de los candidatos que ya están listos y elige la menor. La tercera es una política por prioridad: elige el proceso con mayor prioridad según la convención indicada en el ejercicio.',
+      'Estas reglas no son intercambiables. Para resolver un ejercicio hay que escribir cuál se usa, si es apropiativa o no, cómo se resuelven los empates y qué se supone sobre el costo de cambio de contexto. Si esos datos no están escritos, dos trazas distintas pueden parecer igualmente razonables.',
+      'La palabra “no apropiativa” describe qué ocurre durante una ráfaga que ya empezó. No significa que el sistema ignore las llegadas nuevas: las registra en la cola de listos, pero espera hasta el próximo punto de decisión para compararlas.',
+    ], source: program },
+    { type: 'gantt', stage: 'ejemplo', title: 'Ejemplo 1 · FCFS conserva el orden de llegada', end: 7, lanes: [{ label: 'CPU', intervals: [{ label: 'A', start: 0, end: 4, semantic: 'activity' }, { label: 'B', start: 4, end: 6, semantic: 'concept' }, { label: 'C', start: 6, end: 7, semantic: 'relation' }] }], source: final },
+    { type: 'text', stage: 'ejemplo', title: 'Cómo se construye la primera traza', paragraphs: [
+      'Supongamos que A llega en t=0 y necesita 4 unidades; B llega en t=1 y necesita 2; C llega en t=2 y necesita 1. Con FCFS, A empieza apenas llega y no se lo interrumpe. B y C llegan mientras A ejecuta, por eso quedan esperando en ese orden.',
+      'Cuando A termina en t=4, la cola contiene B y C. FCFS no mira que C tenga una ráfaga más corta: B llegó antes y ocupa la CPU de t=4 a t=6. Recién después ejecuta C. La llegada de un proceso nuevo puede cambiar la cola, pero no cambia el tramo que ya empezó.',
+    ], source: final },
+    { type: 'gantt', stage: 'ejemplo', title: 'Ejemplo 2 · SPF elige entre los candidatos', end: 7, lanes: [{ label: 'CPU', intervals: [{ label: 'A', start: 0, end: 4, semantic: 'activity' }, { label: 'C', start: 4, end: 5, semantic: 'relation' }, { label: 'B', start: 5, end: 7, semantic: 'concept' }] }], source: program },
+    { type: 'text', stage: 'ejemplo', title: 'La decisión se toma solo con quienes ya están listos', paragraphs: [
+      'Con los mismos procesos, SPF no apropiativo también deja que A termine: la política no puede sacar la CPU de una ráfaga en curso. La diferencia aparece en t=4. En ese momento B y C están listos; C necesita 1 unidad y B necesita 2, así que C va primero.',
+      'Este detalle evita un error frecuente: SPF no mira procesos que todavía no llegaron. Si D tuviera una ráfaga de 0,5 pero llegara en t=4,5, no podría desplazar a C, que ya fue elegido en t=4. La política compara el conjunto disponible en el instante concreto de decisión.',
+    ], source: program },
+    { type: 'table', stage: 'mapa', title: 'Qué cambia y qué permanece', columns: ['Regla', 'Cuándo decide', 'Qué compara'], rows: [['FCFS', 'Al quedar libre la CPU', 'Orden de llegada'], ['SPF/SPN', 'Al quedar libre la CPU', 'Duración estimada de las ráfagas listas'], ['Prioridad', 'Al quedar libre la CPU', 'Nivel de prioridad de las ráfagas listas']] },
+    { type: 'text', stage: 'mapa', title: 'Una guía para no perderse en la traza', paragraphs: [
+      'Primero dibujá una línea de tiempo y marcá las llegadas. Después, cada vez que termina o se bloquea el proceso actual, armá la lista de procesos listos en ese instante. Recién entonces aplicá la regla de la política. Por último calculá retorno, espera y respuesta como aprendimos en L1.',
+      'La tabla resume las diferencias, pero no reemplaza el recorrido: el ejercicio se resuelve siguiendo los eventos en orden. Si aparece un empate, anotá la convención usada antes de continuar.',
+    ], source: videoMetrics },
+    { type: 'exercise', stage: 'ejercicio', ids: ['m03-e02', 'm03-e03', 'm03-e05'] },
+    { type: 'summary', stage: 'sintesis', ideas: ['Una política es una regla para elegir el próximo proceso listo.', 'No apropiativa significa que una ráfaga que empezó no se corta por una llegada nueva.', 'FCFS, SPF/SPN y prioridad comparan cosas distintas.', 'La cola se actualiza en cada evento y la política se aplica solo a los candidatos disponibles.'] },
+  ],
+}
+
+const m03Lesson03: Lesson = {
+  id: 'm03-l03',
+  title: 'Políticas apropiativas',
+  minutes: 40,
+  goal: 'Resolver Round Robin y reconocer cuándo una decisión desaloja o reencola un proceso.',
+  conceptIds: ['m03-c04', 'm03-c05'],
+  sources: [program, videoRoundRobin, videoMetrics],
+  blocks: [
+    { type: 'review', stage: 'mapa', title: 'Antes de permitir un cambio de proceso', items: [
+      { term: 'Apropiación', idea: 'La política puede retirar la CPU de un proceso aunque todavía no haya terminado su ráfaga.', example: 'Un proceso puede ejecutar un tramo, volver a la cola y recibir otro turno más adelante.', formal: 'Desalojo de la CPU antes de la finalización de la ráfaga actual.' },
+      { term: 'Quantum', idea: 'El límite de tiempo que un proceso puede usar la CPU en un turno de Round Robin.', example: 'Con quantum 2, un proceso puede ejecutar como máximo dos unidades antes de revisarse su estado.', formal: 'Intervalo máximo de ejecución asignado por vuelta a cada proceso listo.' },
+    ] },
+    { type: 'intuition', stage: 'intuicion', problem: '¿Qué cambia cuando la política puede cortar un turno?', paragraphs: [
+      'En las políticas no apropiativas, la CPU cambia de proceso cuando la ráfaga termina o aparece un bloqueo. Ahora agregamos un nuevo evento: puede vencer un límite de tiempo aunque el proceso todavía tenga trabajo pendiente.',
+      'Round Robin organiza la cola de listos por orden de llegada y le da a cada proceso una oportunidad acotada. El límite se llama quantum. Si el proceso termina antes, no se lo fuerza a seguir; si el quantum vence y todavía está listo, se lo reencola al final.',
+    ], source: videoRoundRobin },
+    { type: 'text', stage: 'teoria', title: 'Qué significa desalojar', paragraphs: [
+      'Desalojar no significa borrar el trabajo restante. Significa guardar el estado del proceso, retirar temporalmente la CPU y dejar que otro proceso listo use su turno. El proceso desalojado conserva la parte de ráfaga que todavía necesita.',
+      'Por eso cada vencimiento de quantum exige dos preguntas en orden: ¿el proceso terminó o se bloqueó? Si no, ¿sigue listo para volver a la cola? Solo en el último caso se reencola. Suponer que todo vencimiento produce una reencolación es incorrecto.',
+    ], source: videoRoundRobin },
+    { type: 'gantt', stage: 'ejemplo', title: 'Ejemplo 1 · Round Robin con quantum 2', end: 7, lanes: [{ label: 'CPU', intervals: [{ label: 'A', start: 0, end: 2, semantic: 'activity' }, { label: 'B', start: 2, end: 4, semantic: 'concept' }, { label: 'A', start: 4, end: 5, semantic: 'activity' }, { label: 'C', start: 5, end: 7, semantic: 'relation' }] }], source: videoRoundRobin },
+    { type: 'text', stage: 'ejemplo', title: 'Recorrer una vuelta de la cola', paragraphs: [
+      'Supongamos A con 3 unidades, B con 2 y C con 2, todos listos en ese orden, y quantum 2. A ejecuta de 0 a 2: todavía necesita 1 unidad, así que vuelve al final. B ejecuta de 2 a 4 y termina exactamente cuando vence el quantum; como terminó, no vuelve a la cola. A ejecuta su última unidad de 4 a 5 y termina. C ocupa la CPU después.',
+      'El Gantt muestra por qué Round Robin puede mejorar la primera respuesta de varios procesos: no deja que A consuma toda la CPU antes de que B o C tengan su primer turno. A cambio, una misma ráfaga puede aparecer en varios bloques y hay que volver a actualizar la cola en cada evento.',
+    ], source: videoRoundRobin },
+    { type: 'flow', stage: 'mapa', title: 'Qué revisar cuando vence el quantum', nodes: [{ id: 'cpu', label: 'Transcurre el quantum', detail: 'El proceso ejecuta como máximo el intervalo permitido.', semantic: 'activity' }, { id: 'estado', label: 'Revisar el estado', detail: 'Puede haber terminado, bloqueado o seguir listo con trabajo pendiente.', semantic: 'relation' }, { id: 'cola', label: 'Actualizar la cola', detail: 'Solo se reencola si sigue listo; después se elige el próximo proceso.', semantic: 'concept' }], edges: ['vence', 'decide'], simulation: { label: 'Recorrido de un evento', steps: [{ nodeId: 'cpu', text: 'Anotá cuánto ejecutó y cuánto trabajo queda.' }, { nodeId: 'estado', text: 'No confundas “venció el quantum” con “el proceso sigue listo”.' }, { nodeId: 'cola', text: 'Actualizá la cola antes de seleccionar el siguiente turno.' }] } },
+    { type: 'text', stage: 'mapa', title: 'Cómo leer el diagrama', paragraphs: [
+      'El primer cuadrado representa el intervalo que acaba de terminar. El segundo obliga a mirar el estado real del proceso; no alcanza con mirar el reloj. El tercero muestra la consecuencia: la cola se modifica solo si corresponde y recién entonces se elige el próximo turno.',
+      'Esta secuencia es la misma que vas a repetir en una resolución de examen. La diferencia entre una traza correcta y una incorrecta suele estar en el instante en que se actualiza la cola.',
+    ], source: videoRoundRobin },
+    { type: 'exercise', stage: 'ejercicio', ids: ['m03-e06', 'm03-e07', 'm03-e08'] },
+    { type: 'summary', stage: 'sintesis', ideas: ['Apropiar es retirar la CPU antes del final de la ráfaga.', 'El quantum limita un turno, no garantiza que el proceso vuelva a la cola.', 'La cola se actualiza después de revisar si el proceso terminó, se bloqueó o sigue listo.', 'Round Robin alterna turnos y puede mejorar la primera respuesta, pero agrega decisiones y cambios de contexto.'] },
+  ],
+}
+
+const m03Lesson04: Lesson = {
+  id: 'm03-l04',
+  title: 'Integrar y transferir',
+  minutes: 40,
+  goal: 'Aplicar la secuencia completa a variantes de parámetros y declarar supuestos.',
+  conceptIds: ['m03-c06'],
+  sources: [program, final, videoRoundRobin],
+  blocks: [
+    { type: 'review', stage: 'mapa', title: 'La receta completa', items: [
+      { term: 'Supuesto', idea: 'Una decisión que debe quedar escrita porque cambia la traza.', example: 'Qué ocurre si una llegada coincide con el vencimiento del quantum.', formal: 'Condición de resolución que fija una convención no determinada por los datos.' },
+      { term: 'Cambio de contexto', idea: 'El costo de retirar un proceso y preparar otro para ejecutar.', example: 'Si cuesta 1 unidad, la CPU no puede pasar de A a B sin reservar ese intervalo.', formal: 'Tiempo consumido por guardar y restaurar el estado asociado al cambio de proceso.' },
+    ] },
+    { type: 'intuition', stage: 'intuicion', problem: '¿Por qué no alcanza con memorizar la traza de un ejemplo?', paragraphs: [
+      'Una política se aprende cuando podés volver a aplicarla después de cambiar los datos. En un final pueden cambiar las llegadas, las ráfagas, el quantum, el criterio de desempate o el costo de cambio de contexto.',
+      'La respuesta no consiste en mover números de una resolución anterior. Consiste en volver al procedimiento: declarar los supuestos, ubicar eventos, actualizar la cola, dibujar cada intervalo y recién después calcular las métricas.',
+    ], source: final },
+    { type: 'text', stage: 'teoria', title: 'Qué supuestos deben quedar visibles', paragraphs: [
+      'Antes de dibujar, escribí la política y si es apropiativa. Después aclarà el quantum, el orden usado cuando dos procesos llegan juntos y el momento en que se atiende una llegada que coincide con el vencimiento del quantum. Finalmente indicá si el cambio de contexto cuesta cero o consume tiempo.',
+      'Estos supuestos no son detalles de redacción. Pueden cambiar quién aparece primero en la cola, el instante de finalización y, por lo tanto, retorno, espera y respuesta. Una traza auditable permite que otra persona reconstruya por qué elegiste cada bloque.',
+    ], source: final },
+    { type: 'gantt', stage: 'ejemplo', title: 'Ejemplo · Round Robin y costo de contexto', end: 8, lanes: [{ label: 'CPU', intervals: [{ label: 'A', start: 0, end: 2, semantic: 'activity' }, { label: 'C', start: 2, end: 3, semantic: 'warning' }, { label: 'B', start: 3, end: 5, semantic: 'concept' }, { label: 'C', start: 5, end: 6, semantic: 'warning' }, { label: 'A', start: 6, end: 7, semantic: 'activity' }, { label: 'C', start: 7, end: 8, semantic: 'warning' }] }], source: final },
+    { type: 'text', stage: 'ejemplo', title: 'Rehacer la traza cuando aparece un costo', paragraphs: [
+      'En el ejemplo, los bloques marcados C no son procesos: representan el tiempo que la CPU usa para cambiar de contexto. Si ese costo fuera cero, desaparecerían y los siguientes turnos empezarían antes. Si vale 1, cada cambio desplaza los instantes posteriores y hay que recalcular las métricas desde la nueva traza.',
+      'La idea importante es que el costo no se agrega al final como un ajuste aislado. Se inserta en cada cambio que corresponda y puede modificar qué procesos están listos cuando la CPU vuelve a estar disponible. Por eso se dibuja antes de calcular.',
+    ], source: final },
+    { type: 'text', stage: 'mapa', title: 'Cómo usar el mapa para resolver un ejercicio nuevo', paragraphs: [
+      'El modelo te dice qué datos leer: procesos, estados, llegadas y ráfagas. La política te dice qué criterio aplicar. La traza registra las decisiones y los eventos. Las métricas resumen el resultado. La transferencia aparece cuando cambiás un parámetro y repetís la secuencia completa.',
+      'Si una respuesta salta directamente a los números finales, falta la parte que permite revisarla. En cambio, una solución con supuestos, cola y Gantt muestra dónde se tomó cada decisión y permite detectar el primer error.',
+    ], source: program },
+    { type: 'case', stage: 'caso', scenario: ['Dos procesos llegan en instantes distintos y Round Robin usa quantum 2.', 'Una segunda versión agrega costo de cambio de contexto.', 'Construí un Gantt para cada versión y compará qué métricas cambian.', 'Escribí la convención usada para una llegada coincidente con el vencimiento del quantum.'], exerciseIds: ['m03-e09', 'm03-e10'] },
+    { type: 'callout', stage: 'actividad', tone: 'exam', body: 'En una resolución de examen, escribí los supuestos antes de la traza: política, apropiación, quantum, desempate, llegada coincidente y C_switch.', source: final },
+    { type: 'exercise', stage: 'ejercicio', ids: ['m03-e09', 'm03-e10'] },
+    { type: 'summary', stage: 'sintesis', ideas: ['Transferir es rehacer el procedimiento con datos nuevos.', 'Los supuestos deben quedar visibles antes del Gantt.', 'El costo de cambio de contexto se inserta en la traza y desplaza los eventos posteriores.', 'Las métricas se calculan al final, sobre la traza que realmente construiste.'] },
+  ],
+}
+
+// Reemplazamos las tres entradas iniciales del piloto por capítulos narrativos
+// completos; L1 queda como el capítulo base ya validado con la usuaria.
+m03Planificacion.lessons = [m03Planificacion.lessons[0], m03Lesson02, m03Lesson03, m03Lesson04]

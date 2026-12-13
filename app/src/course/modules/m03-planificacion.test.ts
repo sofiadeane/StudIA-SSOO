@@ -38,4 +38,15 @@ describe('piloto M03 planificación', () => {
     expect(gantts).toHaveLength(3)
     expect(gantts.every((block) => block.type === 'gantt' && block.lanes.length > 0 && block.source?.label.includes('source_id'))).toBe(true)
   })
+
+  it('mantiene desarrollo narrativo, fuentes y visuales en L2-L4', () => {
+    for (const lesson of module.lessons.slice(1)) {
+      const textBlocks = lesson.blocks.filter((block) => block.type === 'text' || block.type === 'intuition')
+      const gantts = lesson.blocks.filter((block) => block.type === 'gantt')
+      expect(textBlocks.length).toBeGreaterThanOrEqual(3)
+      expect(gantts.length).toBeGreaterThanOrEqual(1)
+      expect(textBlocks.every((block) => (block.type === 'text' || block.type === 'intuition') && block.source?.label.includes('source_id'))).toBe(true)
+      expect(gantts.every((block) => block.type === 'gantt' && block.source?.label.includes('source_id'))).toBe(true)
+    }
+  })
 })
