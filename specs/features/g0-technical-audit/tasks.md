@@ -20,8 +20,10 @@
 - [x] Inspección de archivos y documentación.
 - [x] Mapeo de arquitectura y persistencia.
 - [x] Lint ejecutado.
-- [ ] Tests ejecutados exitosamente en entorno con permisos.
-- [ ] Build ejecutado exitosamente en entorno con permisos.
+- [x] Tests ejecutados exitosamente en entorno con permisos: 4 archivos, 40 tests.
+- [x] Build ejecutado exitosamente en entorno con permisos.
+- [x] Build portable ejecutado exitosamente.
+- [x] Lint ejecutado; warnings preexistentes documentados.
 - [ ] Aprobación G0.
 
 ## Gate de aceptación

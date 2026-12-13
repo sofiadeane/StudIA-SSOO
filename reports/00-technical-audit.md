@@ -52,13 +52,15 @@ Se observaron rutas y componentes para curso, lecciones, práctica, flashcards, 
 
 Scripts declarados en `app/package.json`: `npm run dev`, `build`, `lint`, `test`, `serve`, `portable`, `sync-tp`. Tests principales: `app/src/course/integrity.test.ts`, `app/src/learning/state.test.ts`, `app/src/course/render.test.tsx` y `app/server/progressApi.test.mjs`.
 
-Resultados de esta auditoría:
+Resultados de esta auditoría, repetidos con permisos completos:
 
 - `npm run lint`: finalizó con warnings preexistentes, sin error fatal.
-- `npm test`: no pudo arrancar porque Vitest no pudo escribir `.vite-temp` por `EPERM`.
-- `npm run build`: no pudo escribir `.tmp/*.tsbuildinfo` por `EPERM`.
+- `npm test`: pasó: 4 archivos y 40 tests.
+- `npm run build`: pasó.
+- `npm run portable`: pasó y generó `app/dist-portable/index.html`.
+- El build informa un warning de chunks mayores a 500 kB; no bloquea la compilación, pero queda como riesgo de performance.
 
-Repetir ambos comandos desde Terminal local con permisos de escritura en `app/node_modules` antes de declarar la base técnica verificada.
+La primera ejecución desde el entorno restringido había fallado por `EPERM` al escribir temporales; esa limitación queda resuelta en la verificación local actual.
 
 ## 9. Build y distribución
 
