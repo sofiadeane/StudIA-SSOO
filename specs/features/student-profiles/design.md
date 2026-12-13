@@ -1,6 +1,6 @@
 # Diseño — Perfiles independientes y diagnóstico comparativo (G4)
 
-Estado: propuesta — pendiente de aprobación.
+Estado: implementado — pendiente de aceptación humana.
 
 ## Separación de datos
 
@@ -31,6 +31,9 @@ StudentProfile {
   baselineStatus: 'not_assessed' | 'assessed'
   diagnosticVersion: string | null
   privateStateKey: string
+  sourceStatus: 'not_provided' | 'available'
+  studyMode: 'review' | 'intensive'
+  horizonDays: number
 }
 ```
 
@@ -47,7 +50,7 @@ CrosswalkEntry {
 }
 ```
 
-La plantilla actual de `knowledge-base/learning/faculty-crosswalk-template.json` queda como contrato de faltantes. No se llena hasta que aparezcan fuentes en `sources/personal/agus/`.
+La plantilla actual de `knowledge-base/learning/faculty-crosswalk-template.json` queda como contrato de faltantes. Agus confirmó que no tiene fuentes personales: se conserva `sourceStatus=not_provided`, el crosswalk queda bloqueado y se usa el diagnóstico contra el currículum común.
 
 ## Diagnóstico
 
@@ -77,6 +80,8 @@ flowchart LR
 
 El selector debe bloquear carga de otro scope en la misma sesión. Si existe servidor local, la API debe recibir/validar el scope; nunca se acepta un estado de estudiante sin `studentId` validado. No se diseña sincronización remota.
 
+Agus usa `studyMode=intensive` y `horizonDays=9`. Esto configura el recorrido, no el dominio: el orden y la carga concreta se definirán en el plan de estudio posterior a partir del diagnóstico.
+
 ## Privacidad, errores y casos límite
 
 - `studentId` desconocido: rechazar y volver al selector.
@@ -95,4 +100,4 @@ El selector debe bloquear carga de otro scope en la misma sesión. Si existe ser
 
 ## Gate
 
-Este diseño no modifica la app ni crea diagnóstico final. Requiere aprobación explícita y decisiones sobre scope de instalación, repositorio local/servidor local y batería concreta.
+La aprobación explícita confirmó selector, servidor local scoped y batería diagnóstica. Se implementaron perfiles y persistencia; el crosswalk real y los ítems académicos finales quedan fuera de esta implementación.

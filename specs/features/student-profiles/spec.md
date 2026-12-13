@@ -1,6 +1,6 @@
 # Especificación — Perfiles independientes y diagnóstico comparativo (G4)
 
-Estado: propuesta — pendiente de aprobación explícita.
+Estado: implementada y verificada — pendiente de aceptación humana.
 Gate: G4. Este prompt solicita diseño; no implementa perfiles ni diagnósticos.
 
 ## Problema y objetivo
@@ -34,6 +34,7 @@ StudIA necesita un currículum común y dos recorridos privados: Sofía debe rec
 - FR-SP-006: No mostrar soluciones antes de cerrar la respuesta del diagnóstico.
 - FR-SP-007: Registrar evidencia por competencia, intentos y nivel de ayuda dentro del perfil correspondiente.
 - FR-SP-008: Generar recomendaciones privadas sin cambiar el contenido común.
+- FR-SP-009: Permitir un modo `intensive` de 9 días para Agus cuando no existan fuentes personales.
 
 ## Requisitos no funcionales
 
@@ -47,6 +48,7 @@ StudIA necesita un currículum común y dos recorridos privados: Sofía debe rec
 - ACAD-SP-001: El diagnóstico debe cubrir competencias del mapa G3 con fuentes y criterios verificables.
 - ACAD-SP-002: La ausencia de un tema en las fuentes de Agus se marca `not_covered_in_source`, no como desconocimiento.
 - ACAD-SP-003: Los conflictos de terminología o procedimiento se conservan visibles.
+- ACAD-SP-004: Sin fuentes personales de Agus, el curso usa únicamente el currículum común validado y el diagnóstico; no fabrica crosswalk.
 - PED-SP-001: No usar pistas de longitud, formulación u opciones para volver deducible la respuesta.
 - PED-SP-002: La evidencia asistida no equivale a independiente.
 - PED-SP-003: El diagnóstico debe ser breve, variado y accionable.
@@ -62,6 +64,7 @@ StudIA necesita un currículum común y dos recorridos privados: Sofía debe rec
 
 ## Decisiones abiertas
 
-- Confirmar selector inicial de perfil y si una instalación puede contener ambos perfiles o si cada copia será de un solo estudiante.
-- Confirmar si el servidor local existente se mantiene como opción explícita o si G4 fuerza modo exclusivamente local.
-- Aprobar el conjunto concreto de ítems del diagnóstico antes de escribir contenido académico.
+- Selector inicial confirmado; la instalación puede contener ambos perfiles y cambiar entre ellos.
+- Servidor local existente confirmado como opción, con scope por `studentId` y fallback local.
+- Batería diagnóstica de seis tipos aprobada; sus ítems concretos se producirán en etapas de contenido posteriores.
+- El horizonte intensivo de Agus queda fijado en 9 días; su carga diaria y orden de unidades se concretarán en el plan del prompt 13.

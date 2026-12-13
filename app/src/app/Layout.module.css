@@ -114,6 +114,22 @@
   justify-content: space-between;
   color: var(--night-mute);
 }
+.profileButton {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  width: 100%;
+  padding: 8px 0 10px;
+  border: 0;
+  border-bottom: 1px solid var(--night-3);
+  background: transparent;
+  color: var(--night-mute);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.profileButton b { color: #fff; }
+.profileButton:hover b { color: var(--concept-c); }
 .sideRow b {
   color: #fff;
 }

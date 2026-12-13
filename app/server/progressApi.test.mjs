@@ -47,6 +47,18 @@ describe('API de progreso', () => {
   })
 })
 
+describe('scopes independientes por studentId', () => {
+  it('no mezcla estados ni eventos entre Sofía y Agus', async () => {
+    await fetch(`${base}/progreso?studentId=sofia`, { method: 'POST', body: JSON.stringify(estado(21)) })
+    await fetch(`${base}/progreso?studentId=agus`, { method: 'POST', body: JSON.stringify(estado(22)) })
+    expect((await (await fetch(`${base}/progreso?studentId=sofia`)).json()).lessonsSeen).toEqual({ l21: 'x' })
+    expect((await (await fetch(`${base}/progreso?studentId=agus`)).json()).lessonsSeen).toEqual({ l22: 'x' })
+    await fetch(`${base}/eventos?studentId=agus`, { method: 'POST', body: JSON.stringify({ type: 'diagnostico', id: 'agus', at: 'x' }) })
+    expect(await (await fetch(`${base}/eventos?studentId=sofia`)).json()).toEqual([])
+    expect((await (await fetch(`${base}/eventos?studentId=agus`)).json()).map((x) => x.id)).toEqual(['agus'])
+  })
+})
+
 describe('marcar módulo completado a mano', () => {
   it('PUT marca, DELETE desmarca y queda registrado', async () => {
     const put = await fetch(`${base}/modulos/m03/completado`, { method: 'PUT' })

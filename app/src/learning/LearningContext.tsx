@@ -9,6 +9,7 @@
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from 'react'
 import { emptyLearning, learningReducer, mergeLearning, normalizeLearning, type LearningAction, type LearningState } from './state'
+import type { StudentId } from './profiles'
 
 export type SyncStatus = 'cargando' | 'servidor' | 'guardando' | 'solo-local'
 
@@ -36,8 +37,10 @@ const PENDING = 'studia:eventos-pendientes'
 export class LocalStorageLearningRepository implements LearningRepository {
   private readonly storage: Storage | undefined
   private readonly key: string
-  constructor(storage?: Storage, key: string = KEY) {
+  private readonly legacyKey?: string
+  constructor(storage?: Storage, key: string = KEY, legacyKey?: string) {
     this.key = key
+    this.legacyKey = legacyKey
     try {
       this.storage = storage ?? window.localStorage
     } catch {
@@ -47,7 +50,9 @@ export class LocalStorageLearningRepository implements LearningRepository {
   async load() {
     try {
       const raw = this.storage?.getItem(this.key)
-      return normalizeLearning(raw ? JSON.parse(raw) : undefined)
+      if (raw) return normalizeLearning(JSON.parse(raw))
+      const legacy = this.legacyKey ? this.storage?.getItem(this.legacyKey) : undefined
+      return normalizeLearning(legacy ? JSON.parse(legacy) : undefined)
     } catch {
       return normalizeLearning(undefined)
     }
@@ -67,12 +72,15 @@ export class LocalStorageLearningRepository implements LearningRepository {
  * reintenta en cada guardado; los hitos quedan en cola hasta poder enviarse.
  */
 export class ServerLearningRepository implements LearningRepository {
-  private readonly local = new LocalStorageLearningRepository()
+  private readonly local: LocalStorageLearningRepository
   private listener: ((s: SyncStatus, savedAt?: string) => void) | undefined
   private readonly base: string
+  private readonly studentId: StudentId
 
-  constructor(base = './api') {
+  constructor(base = './api', studentId: StudentId = 'sofia') {
     this.base = base
+    this.studentId = studentId
+    this.local = new LocalStorageLearningRepository(undefined, `studia:curso:v3:${studentId}`, studentId === 'sofia' ? KEY : undefined)
   }
 
   onStatus(cb: (s: SyncStatus, savedAt?: string) => void) {
@@ -87,7 +95,8 @@ export class ServerLearningRepository implements LearningRepository {
     const ctrl = new AbortController()
     const t = setTimeout(() => ctrl.abort(), 4000)
     try {
-      return await fetch(`${this.base}${path}`, { ...init, signal: ctrl.signal, headers: { 'Content-Type': 'application/json' } })
+      const separator = path.includes('?') ? '&' : '?'
+      return await fetch(`${this.base}${path}${separator}studentId=${encodeURIComponent(this.studentId)}`, { ...init, signal: ctrl.signal, headers: { 'Content-Type': 'application/json' } })
     } finally {
       clearTimeout(t)
     }
@@ -140,14 +149,14 @@ export class ServerLearningRepository implements LearningRepository {
 
   private pending(): Milestone[] {
     try {
-      return JSON.parse(localStorage.getItem(PENDING) ?? '[]')
+      return JSON.parse(localStorage.getItem(`${PENDING}:${this.studentId}`) ?? '[]')
     } catch {
       return []
     }
   }
   private setPending(xs: Milestone[]) {
     try {
-      localStorage.setItem(PENDING, JSON.stringify(xs))
+      localStorage.setItem(`${PENDING}:${this.studentId}`, JSON.stringify(xs))
     } catch {
       // sin storage: el hito igual queda reflejado en el estado completo
     }

@@ -33,8 +33,20 @@ const EVENTS = join(DATA_DIR, 'eventos.jsonl')
 const BACKUPS = join(DATA_DIR, 'backups')
 const MAX_BODY = 5 * 1024 * 1024
 
-async function ensureDirs() {
-  await mkdir(BACKUPS, { recursive: true })
+function pathsFor(studentId) {
+  if (!studentId) return { state: STATE, events: EVENTS, backups: BACKUPS }
+  if (!/^[a-z][a-z0-9_-]{0,30}$/.test(studentId)) return null
+  const dir = join(DATA_DIR, 'profiles', studentId)
+  return { state: join(dir, 'progreso.json'), events: join(dir, 'eventos.jsonl'), backups: join(dir, 'backups') }
+}
+
+function requestScope(req) {
+  const parsed = new URL(req.url ?? '/', 'http://localhost')
+  return { pathname: parsed.pathname, paths: pathsFor(parsed.searchParams.get('studentId')) }
+}
+
+async function ensureDirs(paths) {
+  await mkdir(paths.backups, { recursive: true })
 }
 
 function readBody(req) {
@@ -64,14 +76,14 @@ function send(res, status, body) {
 const today = () => new Date().toISOString().slice(0, 10)
 
 let tmpCounter = 0
-async function writeStateNow(json) {
-  await ensureDirs()
+async function writeStateNow(paths, json) {
+  await ensureDirs(paths)
   // Escritura atómica: si el proceso se corta a la mitad, no queda un JSON roto.
-  const tmp = `${STATE}.${process.pid}.${++tmpCounter}.tmp`
+  const tmp = `${paths.state}.${process.pid}.${++tmpCounter}.tmp`
   await writeFile(tmp, json)
-  await rename(tmp, STATE)
-  const backup = join(BACKUPS, `${today()}.json`)
-  if (!existsSync(backup)) await copyFile(STATE, backup)
+  await rename(tmp, paths.state)
+  const backup = join(paths.backups, `${today()}.json`)
+  if (!existsSync(backup)) await copyFile(paths.state, backup)
   else await writeFile(backup, json)
 }
 
@@ -83,10 +95,10 @@ function enqueue(job) {
   return next
 }
 
-async function readState() {
-  if (!existsSync(STATE)) return null
+async function readState(paths) {
+  if (!existsSync(paths.state)) return null
   try {
-    return JSON.parse(await readFile(STATE, 'utf8'))
+    return JSON.parse(await readFile(paths.state, 'utf8'))
   } catch {
     return null
   }
@@ -107,69 +119,69 @@ function mergeModules(incoming, current) {
   return out
 }
 
-function saveState(parsed) {
+function saveState(paths, parsed) {
   return enqueue(async () => {
-    const current = await readState()
+    const current = await readState(paths)
     const merged = current?.modules ? { ...parsed, modules: mergeModules(parsed.modules, current.modules) } : parsed
-    await writeStateNow(JSON.stringify(merged, null, 1))
+    await writeStateNow(paths, JSON.stringify(merged, null, 1))
   })
 }
 
-function setModuleComplete(id, done) {
+function setModuleComplete(paths, id, done) {
   return enqueue(async () => {
-    const st = (await readState()) ?? emptyState()
+    const st = (await readState(paths)) ?? emptyState()
     const at = new Date().toISOString()
     const rec = { ...(st.modules?.[id] ?? {}), updatedAt: at }
     if (done) rec.completedAt = at
     else delete rec.completedAt
     st.modules = { ...(st.modules ?? {}), [id]: rec }
-    await writeStateNow(JSON.stringify(st, null, 1))
+    await writeStateNow(paths, JSON.stringify(st, null, 1))
     return rec
   })
 }
 
 let eventQueue = Promise.resolve()
-function appendEvent(line) {
+function appendEvent(paths, line) {
   const next = eventQueue.then(async () => {
-    await ensureDirs()
-    await appendFile(EVENTS, line)
+    await ensureDirs(paths)
+    await appendFile(paths.events, line)
   })
   eventQueue = next.catch(() => {})
   return next
 }
 
 export async function progressApi(req, res, next) {
-  const url = (req.url ?? '').split('?')[0]
-  if (!url.startsWith('/api/')) return next?.()
+  const { pathname, paths } = requestScope(req)
+  if (!pathname.startsWith('/api/') || !paths) return next?.()
   try {
-    if (url === '/api/progreso' && req.method === 'GET') {
-      if (!existsSync(STATE)) return send(res, 204)
-      return send(res, 200, JSON.parse(await readFile(STATE, 'utf8')))
+    if (pathname === '/api/progreso' && req.method === 'GET') {
+      if (!existsSync(paths.state)) return send(res, 204)
+      return send(res, 200, JSON.parse(await readFile(paths.state, 'utf8')))
     }
-    if (url === '/api/progreso' && req.method === 'POST') {
+    if (pathname === '/api/progreso' && req.method === 'POST') {
       const raw = await readBody(req)
       const parsed = JSON.parse(raw)
       if (!parsed || typeof parsed !== 'object' || parsed.version !== 2) return send(res, 400, { error: 'Estado inválido' })
-      await saveState(parsed)
+      await saveState(paths, parsed)
       return send(res, 204)
     }
-    if (url === '/api/eventos' && req.method === 'POST') {
+    if (pathname === '/api/eventos' && req.method === 'POST') {
       const ev = JSON.parse(await readBody(req))
       if (!ev || typeof ev.type !== 'string') return send(res, 400, { error: 'Evento inválido' })
-      await appendEvent(JSON.stringify({ ...ev, recibido: new Date().toISOString() }) + '\n')
+      await appendEvent(paths, JSON.stringify({ ...ev, recibido: new Date().toISOString() }) + '\n')
       return send(res, 201, { ok: true })
     }
-    if (url === '/api/eventos' && req.method === 'GET') {
-      if (!existsSync(EVENTS)) return send(res, 200, [])
-      const lines = (await readFile(EVENTS, 'utf8')).trim().split('\n').filter(Boolean)
+    if (pathname === '/api/eventos' && req.method === 'GET') {
+      if (!existsSync(paths.events)) return send(res, 200, [])
+      const lines = (await readFile(paths.events, 'utf8')).trim().split('\n').filter(Boolean)
       return send(res, 200, lines.slice(-500).map((l) => JSON.parse(l)))
     }
-    const mod = url.match(/^\/api\/modulos\/([a-z0-9-]{1,40})\/completado$/)
+    const mod = pathname.match(/^\/api\/modulos\/([a-z0-9-]{1,40})\/completado$/)
     if (mod && (req.method === 'PUT' || req.method === 'POST' || req.method === 'DELETE')) {
       const done = req.method !== 'DELETE'
-      const rec = await setModuleComplete(mod[1], done)
+      const rec = await setModuleComplete(paths, mod[1], done)
       const at = new Date().toISOString()
-      await appendEvent(JSON.stringify({ type: done ? 'modulo-completado' : 'modulo-desmarcado', id: mod[1], at, recibido: at }) + '\n')
+      await appendEvent(paths, JSON.stringify({ type: done ? 'modulo-completado' : 'modulo-desmarcado', id: mod[1], at, recibido: at }) + '\n')
       return send(res, 200, { id: mod[1], ...rec })
     }
     return send(res, 404, { error: 'No existe ese endpoint' })

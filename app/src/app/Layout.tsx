@@ -1,6 +1,7 @@
 import { Suspense, useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useLearning } from '../learning/LearningContext'
+import { useProfileSession } from '../learning/profiles'
 import { useCourseProgress } from '../learning/useCourse'
 import { FocusTimer } from './FocusTimer'
 import { ModuleDots } from './ModuleDots'
@@ -32,6 +33,7 @@ export function Layout() {
   const [open, setOpen] = useState(false)
   const p = useCourseProgress()
   const { sync, ready } = useLearning()
+  const { profile, changeProfile } = useProfileSession()
   useModuleFinishSound(p.modules, ready)
 
   useEffect(() => {
@@ -77,6 +79,9 @@ export function Layout() {
         </nav>
 
         <div className={s.side}>
+          <button type="button" className={s.profileButton} onClick={changeProfile} title="Cambiar perfil">
+            <span>Perfil activo</span><b>{profile.displayName}</b>
+          </button>
           <div className={s.sideRow}>
             <span>Dominio demostrado</span>
             <b>{Math.round(p.demonstrated * 100)}%</b>

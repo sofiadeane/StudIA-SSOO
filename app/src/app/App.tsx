@@ -1,9 +1,11 @@
-import { lazy, useMemo } from 'react'
+import { lazy, useMemo, useState } from 'react'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import { LearningProvider, ServerLearningRepository } from '../learning/LearningContext'
 import { ButtonLink, EmptyState } from '../ui/primitives'
 import { HomePage } from '../features/course/HomePage'
 import { Layout } from './Layout'
+import { ProfileSelector } from '../features/profile/ProfileSelector'
+import { ProfileSessionContext, readActiveStudent, STUDENT_PROFILES, type StudentId } from '../learning/profiles'
 
 // Code splitting por ruta.
 const ModulePage = lazy(() => import('../features/course/ModulePage'))
@@ -29,12 +31,15 @@ function NotFound() {
 }
 
 export function App() {
-  // Progreso persistido en el servidor local (server/progressApi.mjs), con copia en el navegador.
-  const repo = useMemo(() => new ServerLearningRepository(), [])
+  const [studentId, setStudentId] = useState<StudentId | null>(() => readActiveStudent())
+  // Progreso persistido en el servidor local (server/progressApi.mjs), con copia namespaced por perfil.
+  const repo = useMemo(() => (studentId ? new ServerLearningRepository('./api', studentId) : null), [studentId])
+  if (!studentId || !repo) return <ProfileSelector onSelect={setStudentId} />
   return (
-    <LearningProvider repo={repo}>
-      <HashRouter>
-        <Routes>
+    <ProfileSessionContext.Provider value={{ studentId, profile: STUDENT_PROFILES[studentId], changeProfile: () => setStudentId(null) }}>
+      <LearningProvider key={studentId} repo={repo}>
+        <HashRouter>
+          <Routes>
           <Route element={<Layout />}>
             <Route index element={<HomePage />} />
             <Route path="modulo/:moduleId" element={<ModulePage />} />
@@ -52,8 +57,9 @@ export function App() {
             <Route path="tp/archivo" element={<FilePage />} />
             <Route path="*" element={<NotFound />} />
           </Route>
-        </Routes>
-      </HashRouter>
-    </LearningProvider>
+          </Routes>
+        </HashRouter>
+      </LearningProvider>
+    </ProfileSessionContext.Provider>
   )
 }
