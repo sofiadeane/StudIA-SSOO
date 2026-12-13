@@ -27,12 +27,15 @@ describe('piloto M03 planificación', () => {
   })
 
   it('presenta la teoría inicial como una explicación continua y ejemplificada', () => {
-    const theory = module.lessons[0].blocks.find((block) => block.type === 'text')
-    expect(theory?.type).toBe('text')
-    if (theory?.type !== 'text') return
-    expect(theory.paragraphs.length).toBeGreaterThanOrEqual(5)
-    expect(theory.paragraphs.join(' ')).toContain('A ocupa la CPU')
-    expect(theory.paragraphs.join(' ')).toContain('proceso interactivo')
-    expect(theory.source?.label).toContain('source_id')
+    const theory = module.lessons[0].blocks.filter((block) => block.type === 'text')
+    expect(theory.length).toBeGreaterThanOrEqual(4)
+    const paragraphs = theory.flatMap((block) => (block.type === 'text' ? block.paragraphs : []))
+    expect(paragraphs.length).toBeGreaterThanOrEqual(8)
+    expect(paragraphs.join(' ')).toContain('A ocupa')
+    expect(paragraphs.join(' ')).toContain('proceso interactivo')
+    expect(theory.every((block) => block.type === 'text' && block.source?.label.includes('source_id'))).toBe(true)
+    const gantts = module.lessons[0].blocks.filter((block) => block.type === 'gantt')
+    expect(gantts).toHaveLength(3)
+    expect(gantts.every((block) => block.type === 'gantt' && block.lanes.length > 0 && block.source?.label.includes('source_id'))).toBe(true)
   })
 })

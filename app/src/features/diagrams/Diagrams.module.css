@@ -185,6 +185,60 @@
   padding: 0 4px;
   border-radius: 4px;
 }
+
+/* ── Gantt ──────────────────────────────────────── */
+.gantt {
+  overflow-x: auto;
+  min-width: 480px;
+}
+.ganttAxis,
+.ganttLane {
+  display: grid;
+  min-width: 480px;
+}
+.ganttAxis {
+  color: var(--ink-mute);
+  font-size: var(--fs-xs);
+}
+.ganttAxis > span {
+  text-align: left;
+}
+.ganttLane {
+  align-items: center;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+.ganttLane > strong {
+  font-size: var(--fs-sm);
+}
+.ganttTrack {
+  position: relative;
+  height: 44px;
+  border-bottom: 1px solid var(--line);
+  background: repeating-linear-gradient(to right, transparent 0, transparent calc(100% / var(--gantt-end) - 1px), var(--line) calc(100% / var(--gantt-end) - 1px), var(--line) calc(100% / var(--gantt-end)));
+}
+.ganttInterval {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  padding: 0 var(--s-1);
+  overflow: hidden;
+  border: 1px solid var(--sem-c);
+  border-radius: var(--r-sm);
+  background: var(--sem-bg);
+  color: var(--sem-ink);
+  font-size: var(--fs-xs);
+  font-weight: 750;
+  white-space: nowrap;
+}
+.ganttSource {
+  margin-top: var(--s-3);
+  color: var(--ink-mute);
+  font-size: var(--fs-xs);
+}
 .msg[data-current='true'] .msgLabel {
   background: var(--activity-bg);
   color: var(--activity-ink);

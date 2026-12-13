@@ -147,6 +147,14 @@ export interface SequenceBlock extends BlockBase {
   messages: { from: string; to: string; label: string; note?: string; reply?: boolean }[]
 }
 
+/** Línea de tiempo de CPU/cola para resolver una traza paso a paso. */
+export interface GanttBlock extends BlockBase {
+  type: 'gantt'
+  end: number
+  lanes: { label: string; intervals: { label: string; start: number; end: number; semantic?: Semantic }[] }[]
+  source?: SourceRef
+}
+
 /**
  * Mapa conceptual. Los nodos se ubican en una grilla (col, row empiezan en 0)
  * para que el diagrama sea legible sin un motor de layout.
@@ -266,6 +274,7 @@ export type Block =
   | StepsBlock
   | FlowBlock
   | SequenceBlock
+  | GanttBlock
   | ConceptMapBlock
   | IllustrationBlock
   | CodeBlock

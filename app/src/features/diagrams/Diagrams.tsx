@@ -5,7 +5,7 @@
  * - Flow: cadena de componentes con simulación de un pedido
  */
 import { useMemo, useState, type CSSProperties } from 'react'
-import type { ConceptMapBlock, CycleBlock, FlowBlock, Semantic, SequenceBlock } from '../../course/model'
+import type { ConceptMapBlock, CycleBlock, FlowBlock, GanttBlock, Semantic, SequenceBlock } from '../../course/model'
 import { Button, semVars } from '../../ui/primitives'
 import { RichText } from '../../ui/RichText'
 import s from './Diagrams.module.css'
@@ -215,6 +215,40 @@ export function Sequence({ block }: { block: SequenceBlock }) {
           )}
         </ol>
       )}
+    </figure>
+  )
+}
+
+// ─── Gantt ─────────────────────────────────────────────────────────────
+
+export function Gantt({ block }: { block: GanttBlock }) {
+  return (
+    <figure className={s.figure}>
+      {block.title && <figcaption className={s.caption}>{block.title}</figcaption>}
+      <div className={s.gantt} style={{ '--gantt-end': block.end } as CSSProperties} role="img" aria-label={block.title ?? 'Traza temporal de planificación'}>
+        <div className={s.ganttAxis} style={{ gridTemplateColumns: `88px repeat(${block.end + 1}, 1fr)` }} aria-hidden>
+          <span />
+          {Array.from({ length: block.end + 1 }, (_, i) => <span key={i}>{i}</span>)}
+        </div>
+        {block.lanes.map((lane) => (
+          <div className={s.ganttLane} key={lane.label}>
+            <strong>{lane.label}</strong>
+            <div className={s.ganttTrack}>
+              {lane.intervals.map((interval, i) => (
+                <span
+                  className={s.ganttInterval}
+                  key={`${interval.start}-${interval.end}-${i}`}
+                  style={{ left: `${(interval.start / block.end) * 100}%`, width: `${((interval.end - interval.start) / block.end) * 100}%`, ...semVars(interval.semantic ?? 'activity') }}
+                  title={`${interval.label}: ${interval.start}–${interval.end}`}
+                >
+                  {interval.label}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      {block.source && <div className={s.ganttSource}>Fuente: {block.source.label} — {block.source.anchor}</div>}
     </figure>
   )
 }

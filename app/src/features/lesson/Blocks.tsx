@@ -9,7 +9,7 @@ import type { Block, CodeBlock as CodeData, Stage } from '../../course/model'
 import { CodeBlock } from '../../ui/CodeBlock'
 import { Callout, SemLabel, SourceLine, semVars, type SEM } from '../../ui/primitives'
 import { RichText } from '../../ui/RichText'
-import { ConceptMap, Cycle, Flow, Sequence } from '../diagrams/Diagrams'
+import { ConceptMap, Cycle, Flow, Gantt, Sequence } from '../diagrams/Diagrams'
 import { ConceptIllustration } from '../diagrams/Illustrations'
 import { Exercise } from '../practice/Exercise'
 import { TpCode } from '../tp/TpCode'
@@ -235,6 +235,8 @@ function BlockView({ block, exNum }: { block: Block; exNum: (id: string) => numb
       return <Flow block={block} />
     case 'sequence':
       return <Sequence block={block} />
+    case 'gantt':
+      return <Gantt block={block} />
     case 'map':
       return <ConceptMap block={block} />
     case 'illustration':
