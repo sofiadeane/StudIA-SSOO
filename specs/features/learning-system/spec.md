@@ -1,6 +1,6 @@
 # Especificación — Contrato pedagógico, tutor y evaluaciones (G4)
 
-Estado: propuesta — pendiente de aprobación explícita.
+Estado: implementada y verificada — pendiente de aceptación humana G4.
 Gate: G4. Este prompt solicita diseño; no autoriza cambios en `app/` ni generación de módulos.
 
 ## Problema y objetivo

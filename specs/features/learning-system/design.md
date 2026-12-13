@@ -1,6 +1,6 @@
 # Diseño — Contrato pedagógico, tutor y evaluaciones (G4)
 
-Estado: propuesta — pendiente de aprobación.
+Estado: implementado — pendiente de aceptación humana G4.
 
 ## Arquitectura lógica
 
@@ -84,4 +84,4 @@ El chequeo mecánico revisa longitud, cantidad de palabras, signos, posición de
 
 ## Gate
 
-Este diseño no modifica `app/` ni crea actividades. Requiere aprobación explícita antes de mapearlo a los tipos reales e implementar validadores o contenidos.
+La aprobación explícita de Sofía autorizó mapear el contrato a los tipos reales. Se implementaron funciones puras de contrato, tutoría, espaciado y anti-cue, además del registro compatible de niveles de ayuda; no se generaron módulos académicos.

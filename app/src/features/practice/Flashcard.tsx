@@ -47,7 +47,7 @@ export function Flashcard({
     const score = Math.max(0, SCORE[r] - (hint && r !== 'no' ? 0.2 : 0))
     dispatch({
       type: 'exercise/close',
-      outcome: { id: e.id, score, solved: r !== 'no', firstTry: r === 'si', hint, revealed: r === 'no', wrongAttempts: r === 'si' ? 0 : 1, attempts: 1 },
+      outcome: { id: e.id, score, solved: r !== 'no', firstTry: r === 'si', hint, revealed: r === 'no', wrongAttempts: r === 'si' ? 0 : 1, attempts: 1, helpLevel: r === 'no' ? 'original_solution' : hint ? 'conceptual_hint' : 'none' },
     })
     onClosed?.(score)
   }

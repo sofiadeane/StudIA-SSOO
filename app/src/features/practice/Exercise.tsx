@@ -94,7 +94,7 @@ function ExerciseInner({ exercise: e, index, onClosed, onRestart, compact }: Exe
     const score = scoreAuto({ solved: ok, revealed: rev, hint, wrongAttempts: wrongCount })
     dispatch({
       type: 'exercise/close',
-      outcome: { id: e.id, score, solved: ok, firstTry: ok && wrongCount === 0, hint, revealed: rev, wrongAttempts: wrongCount, attempts: attemptCount },
+      outcome: { id: e.id, score, solved: ok, firstTry: ok && wrongCount === 0, hint, revealed: rev, wrongAttempts: wrongCount, attempts: attemptCount, helpLevel: rev ? 'original_solution' : hint ? 'procedural_hint' : 'none' },
     })
     onClosed?.(score)
   }

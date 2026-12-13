@@ -46,7 +46,7 @@ export function WrittenExercise({
     dispatch({ type: 'written/draft', id: e.id, text, met })
     dispatch({
       type: 'exercise/close',
-      outcome: { id: e.id, score, solved: score >= 0.6, firstTry: score >= 0.6, hint, revealed: giveUp, wrongAttempts: 0, attempts: 1 },
+      outcome: { id: e.id, score, solved: score >= 0.6, firstTry: score >= 0.6, hint, revealed: giveUp, wrongAttempts: 0, attempts: 1, helpLevel: giveUp ? 'original_solution' : hint ? 'conceptual_hint' : 'none' },
     })
     setPhase('done')
     onClosed?.(score)

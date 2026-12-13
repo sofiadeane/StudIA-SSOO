@@ -12,6 +12,8 @@
  * Completar una pantalla nunca alcanza para "demostrado".
  */
 
+import type { TutorLevel } from './pedagogy'
+
 export interface ExerciseRecord {
   /** Intentos de respuesta (cada "Comprobar"). */
   attempts: number
@@ -21,6 +23,10 @@ export interface ExerciseRecord {
   lastFirstTry: boolean
   /** Pidió la pista en el último intento. */
   lastHint: boolean
+  /** Nivel máximo de ayuda utilizado en el último intento. */
+  lastHelpLevel?: TutorLevel
+  /** Historial corto de niveles de ayuda, de menor a mayor. */
+  helpHistory?: TutorLevel[]
   /** Pidió ver la solución sin resolverlo. */
   lastRevealed: boolean
   /** Puntaje 0..1 del último intento cerrado (base del dominio). */
@@ -111,6 +117,7 @@ export interface ExerciseOutcome {
   revealed: boolean
   wrongAttempts: number
   attempts: number
+  helpLevel?: TutorLevel
 }
 
 export type LearningAction =
@@ -167,6 +174,8 @@ export function learningReducer(state: LearningState, action: LearningAction): L
         solved: (prev?.solved ?? 0) + (o.solved ? 1 : 0),
         lastFirstTry: o.firstTry,
         lastHint: o.hint,
+        lastHelpLevel: o.helpLevel ?? (o.revealed ? 'original_solution' : o.hint ? 'procedural_hint' : 'none'),
+        helpHistory: [...(prev?.helpHistory ?? []), o.helpLevel ?? (o.revealed ? 'original_solution' : o.hint ? 'procedural_hint' : 'none')].slice(-5),
         lastRevealed: o.revealed,
         lastScore: o.score,
         history: [...(prev?.history ?? []), o.score].slice(-5),
