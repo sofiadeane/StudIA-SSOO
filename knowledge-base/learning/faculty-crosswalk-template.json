@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "blocked_missing_agus_sources",
+  "student_id": "agus",
+  "target_curriculum": "StudIA-Sistemas Operativos",
+  "source_root": "sources/personal/agus/",
+  "allowed_statuses": [
+    "equivalent",
+    "partially_equivalent",
+    "different_depth",
+    "terminology_mismatch",
+    "not_covered_in_source",
+    "conflicting",
+    "unknown"
+  ],
+  "dimensions": ["coverage", "depth", "terminology", "procedure", "exercise", "assessment", "conflict"],
+  "rows": [],
+  "missing_inputs": [
+    "programa o plan de estudios",
+    "apuntes/materiales",
+    "evaluaciones o prácticos",
+    "institución/cátedra si corresponde"
+  ]
+}
