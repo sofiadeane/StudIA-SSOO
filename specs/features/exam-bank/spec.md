@@ -1,6 +1,6 @@
 # Feature Specification — exam-bank
 
-- Estado: proposed / pendiente de aprobación
+- Estado: implemented / pendiente de aceptación G2
 - Owner: Sofía + Codex
 - Fecha/versión: 2026-12-13 / G2-v1
 - Related requirements: `prompts/claude/03-exam-bank-and-statistics.md`, `specs/MASTERPROMPT.md` §3, §5, §8, `specs/02-source-of-truth-and-provenance.md`, `specs/04-data-contracts.md`.

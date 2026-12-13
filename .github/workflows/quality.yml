@@ -45,6 +45,9 @@ jobs:
       - name: Transcript catalog unit tests
         run: npm run test:catalog
 
+      - name: Exam bank unit tests
+        run: npm run test:exams
+
       - name: Production build
         run: npm run build
 

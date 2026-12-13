@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "exam_count": 54,
+  "question_count": 368,
+  "exams_by_year": {
+    "2017": 5,
+    "2018": 5,
+    "2019": 7,
+    "2020": 1,
+    "2022": 5,
+    "2023": 10,
+    "2024": 6,
+    "2025": 10,
+    "2026": 4
+  },
+  "questions_by_section": {
+    "unknown": 368
+  },
+  "questions_by_topic": {
+    "deadlock": 61,
+    "procesos": 191,
+    "memoria": 99,
+    "filesystem": 46,
+    "planificacion": 47,
+    "arquitectura": 19,
+    "entrada_salida": 78,
+    "hilos": 45,
+    "concurrencia": 44
+  },
+  "exams_by_topic": {
+    "deadlock": 43,
+    "procesos": 51,
+    "memoria": 50,
+    "filesystem": 34,
+    "planificacion": 35,
+    "arquitectura": 15,
+    "entrada_salida": 45,
+    "hilos": 30,
+    "concurrencia": 32
+  },
+  "family_count": 0,
+  "notes": [
+    "Topics are preliminary keyword matches; no probability is inferred."
+  ]
+}

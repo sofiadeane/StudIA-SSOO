@@ -1,0 +1,124 @@
+# Auditoría de extracción del banco de finales
+
+- PDFs: 54
+- Preguntas: 368
+- Páginas con revisión visual: 111
+- Errores: 0
+
+## Revisión visual pendiente
+
+- `sources/shared/finales/Final 2017-02-07.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-02-07.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-02-07.pdf` página 3: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-02-07.pdf` página 4: empty_or_unextractable_page
+- `sources/shared/finales/Final 2017-02-14.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2017-05-26.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-05-26.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2017-07-25.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-07-25.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2017-12-05.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-12-05.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2017-19-12.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2017-19-12.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2018-02-06.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2018-02-20.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2018-02-20.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2018-06-07 .pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2018-06-07 .pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2018-12-11.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2018-12-11.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2018-12-18.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2018-12-18.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-02-12.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-02-12.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-02-19.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-05-23.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-05-23.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-07-16.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-07-16.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-07-16.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-12-03.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-12-03.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-12-10.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2019-12-10.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2019-12-17.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2020-02-11.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2020-02-11.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2020-02-11.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-05-26.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2022-05-26.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-08-02.pdf` página 1: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-08-02.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-09-07.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2022-09-07.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-12-06.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2022-12-06.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2022-12-21.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2022-12-21.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-02-14.pdf` página 1: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-02-14.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-02-28.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-02-28.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-02-28.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-03-07.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-04-25.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-04-25.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-04-25.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-05-23.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-05-23.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-07-25.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-07-25.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-08-01.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-08-01.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-08-01.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-09-27.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-09-27.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-12-12.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2023-12-19.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2023-12-19.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-02-20.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-02-20.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-02-27.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-02-27.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-02-27.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-03-05.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-03-05.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-03-05.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-05-10.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-05-10.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-05-10.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-07-23.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-07-23.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2024-07-30.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2024-07-30.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-02-11.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-02-11.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-02-18.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-02-25.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-05-20.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-05-20.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-07-15.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-07-15.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-07-29.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-07-29.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-09-25.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-09-25.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-12-02.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-12-02.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-12-09.pdf` página 2: empty_or_unextractable_page
+- `sources/shared/finales/Final 2025-12-16.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-12-16.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2025-12-16.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2026-02-10.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2026-02-10.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2026-02-24.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2026-02-24.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2026-05-19.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2026-05-19.pdf` página 2: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2026-05-19.pdf` página 3: empty_or_unextractable_page
+- `sources/shared/finales/Final 2026-07-14.pdf` página 1: visual_structure_or_table_possible
+- `sources/shared/finales/Final 2026-07-14.pdf` página 3: empty_or_unextractable_page
+
+## Errores
+
+- Ninguno
