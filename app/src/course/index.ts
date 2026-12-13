@@ -18,7 +18,7 @@ const pick = <T>(mods: Record<string, Mod>, is: (x: unknown) => x is T): T[] =>
     .flatMap((k) => Object.values(mods[k]))
     .filter(is)
 
-export const modules: Module[] = pick(import.meta.glob<Mod>('./modules/*.ts', { eager: true }), isModule).sort(
+export const modules: Module[] = pick(import.meta.glob<Mod>(['./modules/*.ts', '!./modules/*.test.ts'], { eager: true }), isModule).sort(
   (a, b) => a.order - b.order,
 )
 export const exams: MockExam[] = pick(import.meta.glob<Mod>('./exams/*.ts', { eager: true }), isExam)
