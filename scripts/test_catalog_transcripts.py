@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from catalog_transcripts import candidate_topics, parse_vtt
+from catalog_transcripts import candidate_topics, keyword_topics, parse_vtt
 
 
 class TranscriptCatalogTests(unittest.TestCase):
@@ -16,6 +16,10 @@ class TranscriptCatalogTests(unittest.TestCase):
 
     def test_title_candidates_are_explicitly_lexical(self):
         self.assertEqual(candidate_topics("Clase 4 - Hilos y Arquitectura de Kernels"), ["arquitectura", "hilos", "kernels"])
+
+    def test_keyword_topics_do_not_match_short_terms_inside_other_words(self):
+        self.assertEqual(keyword_topics("Introducción", "la situación fue compleja"), [])
+        self.assertIn("entrada_salida", keyword_topics("E/S", "vemos el driver del disco"))
 
 
 if __name__ == "__main__":

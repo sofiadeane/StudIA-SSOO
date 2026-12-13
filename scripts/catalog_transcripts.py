@@ -7,7 +7,7 @@ import csv
 import hashlib
 import json
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +25,31 @@ AUDIT_OUT = ROOT / "audits/transcript-conversion-report.md"
 ID_RE = re.compile(r"\[([^\[\]]+)\]\.es-orig\.vtt$")
 TS_RE = re.compile(r"^\s*(\d{2}:\d{2}:\d{2}[.,]\d{3})\s+-->\s+(\S+)")
 STOP = {"clase", "parte", "de", "del", "la", "el", "y", "a", "en", "los", "las", "un", "una", "para", "noche", "nivel", "general"}
+TOPIC_LEXICON = {
+    "procesos": ("proceso", "procesos", "pcb", "fork", "exec", "pid", "hijo"),
+    "hilos": ("hilo", "hilos", "thread", "threads", "pthread"),
+    "planificacion": ("planificación", "planificacion", "scheduler", "round robin", "prioridad", "quantum"),
+    "concurrencia": ("concurrencia", "concurrente", "semaforo", "semáforo", "mutex", "sincronización", "sincronizacion"),
+    "deadlock": ("deadlock", "interbloqueo", "banquero", "wait-for"),
+    "memoria": ("memoria", "paginación", "paginacion", "segmentación", "segmentacion", "tlb"),
+    "memoria_virtual": ("memoria virtual", "página", "pagina", "page fault", "swap", "reemplazo"),
+    "filesystem": ("filesystem", "file system", "sistema de archivos", "inodo", "inode", "directorio", "mount"),
+    "entrada_salida": ("entrada/salida", "entrada salida", "e/s", "io", "disco", "buffer", "driver"),
+    "arquitectura": ("arquitectura", "kernel", "kernels", "microkernel", "monolítico", "monolitico", "hardware"),
+    "tiempo_real": ("tiempo real", "real-time", "deadline", "rate monotonic"),
+}
+TOPIC_PATTERNS = {topic: re.compile(r"(?<!\w)(?:" + "|".join(re.escape(term) for term in terms) + r")(?!\w)") for topic, terms in TOPIC_LEXICON.items()}
+SIGNAL_LEXICON = {
+    "conceptual": ("definición", "definicion", "concepto", "significa", "qué es", "que es"),
+    "depth": ("formalmente", "en detalle", "supuesto", "demostración", "demostracion"),
+    "examples": ("ejemplo", "ejemplos", "por ejemplo"),
+    "exercises": ("ejercicio", "práctica", "practica", "parcial", "resolución", "resolucion"),
+    "clarifications": ("aclaración", "aclaracion", "ojo", "atención", "atencion"),
+    "errors": ("error", "incorrecto", "incorrecta", "mal", "cuidado"),
+    "variants": ("caso", "depende", "variante", "distinto", "diferente"),
+    "contradiction_signals": ("sin embargo", "no es", "falso", "en cambio"),
+}
+SIGNAL_PATTERNS = {signal: re.compile(r"(?<!\w)(?:" + "|".join(re.escape(term) for term in terms) + r")(?!\w)") for signal, terms in SIGNAL_LEXICON.items()}
 
 
 def digest(path: Path) -> str:
@@ -59,6 +84,15 @@ def candidate_topics(title: str) -> list[str]:
     return sorted({token for token in tokens if token not in STOP and not token.isdigit()})
 
 
+def keyword_topics(title: str, text: str) -> list[str]:
+    haystack = f"{title} {text}".lower()
+    found = []
+    for topic, pattern in TOPIC_PATTERNS.items():
+        if pattern.search(haystack):
+            found.append(topic)
+    return sorted(found)
+
+
 def load_pairs() -> dict[str, dict[str, str]]:
     with (ROOT / "audits/subtitle-pairs.csv").open(encoding="utf-8", newline="") as stream:
         return {row["video_id"]: row for row in csv.DictReader(stream)}
@@ -88,7 +122,10 @@ def run() -> dict[str, int]:
 
     normalized: list[dict] = []
     fragments: list[dict] = []
-    topic_map: dict[str, dict] = defaultdict(lambda: {"classification_status": "preliminary_title_candidate", "videos": []})
+    topic_map: dict[str, dict] = defaultdict(lambda: {"classification_status": "keyword_heuristic_pending_review", "videos": {}})
+    video_topic_counts: dict[str, Counter[str]] = defaultdict(Counter)
+    video_topic_signals: dict[str, dict[str, Counter[str]]] = defaultdict(lambda: defaultdict(Counter))
+    video_topic_evidence: dict[str, dict[str, list[dict[str, str | int]]]] = defaultdict(lambda: defaultdict(list))
     errors: list[str] = []
     total_cues = 0
     for path in paths:
@@ -116,14 +153,20 @@ def run() -> dict[str, int]:
             "original_source": pair["original_file"] if pair else path.name,
             "bundle_status": "prepared_external_bundle",
             "metadata_status": "explicit_or_unknown_from_filename",
-            "topic_status": "preliminary_title_candidates_only",
+            "topic_status": "keyword_heuristic_pending_review",
         })
-        for topic in topics:
-            if video_id not in topic_map[topic]["videos"]:
-                topic_map[topic]["videos"].append(video_id)
         bundle_name = video["bundle"]
         for cue_index, cue in enumerate(parse_vtt(path), 1):
             total_cues += 1
+            matched_topics = keyword_topics(title, cue["text"])
+            for topic in matched_topics:
+                video_topic_counts[video_id][topic] += 1
+                for signal, pattern in SIGNAL_PATTERNS.items():
+                    if pattern.search(cue["text"].lower()):
+                        video_topic_signals[video_id][topic][signal] += 1
+                if len(video_topic_evidence[video_id][topic]) < 3:
+                    video_topic_evidence[video_id][topic].append({"cue_index": cue_index, "start": cue["start"], "end": cue["end"], "text": cue["text"][:240]})
+                topic_map[topic]["videos"][video_id] = True
             fragments.append({
                 "fragment_id": f"{video_id}:{cue_index:06d}",
                 "video_id": video_id,
@@ -142,23 +185,30 @@ def run() -> dict[str, int]:
     cue_index_by_video: dict[str, list[list[str | int]]] = defaultdict(list)
     for fragment in fragments:
         cue_index_by_video[fragment["video_id"]].append([fragment["cue_index"], fragment["start"], fragment["end"]])
-    compact_videos = [{"video_id": video["youtube_id"], "source_id": video["source_id"], "bundle": video["bundle"], "topic_candidates": candidate_topics(video["title"]), "cues": cue_index_by_video[video["youtube_id"]]} for video in normalized]
+    compact_videos = [{"video_id": video["youtube_id"], "source_id": video["source_id"], "bundle": video["bundle"], "topic_candidates": candidate_topics(video["title"]), "keyword_topic_matches": dict(video_topic_counts[video["youtube_id"]]), "cues": cue_index_by_video[video["youtube_id"]]} for video in normalized]
     write_compact_json(TOPIC_INDEX_OUT, {"schema_version": 1, "classification_status": "pending_semantic_review", "content_location": "sources/shared/transcripciones/notebooklm/*.md", "fragment_count": len(fragments), "cue_tuple_schema": ["cue_index", "start", "end"], "videos": compact_videos})
-    write_json(TOPIC_MAP_OUT, {"schema_version": 1, "classification_status": "preliminary_title_candidate", "topics": [{"topic_candidate": key, **value} for key, value in sorted(topic_map.items())]})
-
-    lines = ["# Comparación de transcripciones por tema", "", "Estado: preliminar; los grupos siguientes se derivan únicamente de tokens de títulos y no constituyen clasificación semántica.", "", "No se declara que un video sea mejor que otro. La comparación de aportes (explicación, profundidad, ejemplos, ejercicios, aclaraciones, errores y contradicciones) queda pendiente de revisión por concepto con evidencia de timestamp.", "", f"Videos catalogados: {len(normalized)}", f"Cues indexados: {total_cues}", "", "## Candidatos de tema derivados del título", ""]
+    semantic_topics = []
     for topic, value in sorted(topic_map.items()):
-        titles = [catalog_by_id[vid]["title"] for vid in value["videos"]]
-        lines.append(f"### `{topic}` — {len(value['videos'])} videos")
-        for vid, title in zip(value["videos"], titles):
-            lines.append(f"- `{vid}` — {title}")
+        videos = []
+        for video_id in sorted(value["videos"]):
+            video = catalog_by_id[video_id]
+            videos.append({"video_id": video_id, "title": video["title"], "matched_cues": video_topic_counts[video_id][topic], "signal_counts": dict(video_topic_signals[video_id][topic]), "evidence": video_topic_evidence[video_id][topic]})
+        semantic_topics.append({"topic": topic, "classification_status": value["classification_status"], "video_count": len(videos), "matched_cue_count": sum(v["matched_cues"] for v in videos), "videos": videos})
+    write_json(TOPIC_MAP_OUT, {"schema_version": 2, "classification_status": "keyword_heuristic_pending_review", "lexicon": TOPIC_LEXICON, "topics": semantic_topics})
+
+    lines = ["# Comparación de transcripciones por tema", "", "Estado: primera pasada por coincidencia de términos explícitos; cada resultado está marcado `keyword_heuristic_pending_review`.", "", "No se declara que un video sea mejor que otro. Los conteos indican cues donde aparece un término del léxico; la comparación de explicación, profundidad, ejemplos, ejercicios, aclaraciones, errores y contradicciones requiere revisión semántica por concepto.", "", f"Videos catalogados: {len(normalized)}", f"Cues indexados: {total_cues}", "", "## Comparación preliminar por tema", ""]
+    for topic in semantic_topics:
+        lines.append(f"### `{topic['topic']}` — {topic['video_count']} videos, {topic['matched_cue_count']} cues coincidentes")
+        for video in topic["videos"]:
+            evidence = video["evidence"][0] if video["evidence"] else {}
+            lines.append(f"- `{video['video_id']}` — {video['title']} — {video['matched_cues']} cues; señales {video['signal_counts'] or '{}'}; evidencia `{evidence.get('start', 'n/a')}`")
         lines.append("")
-    lines += ["## Próxima revisión", "", "- Clasificar fragmentos por concepto con estado `verified` o `pending_review`.", "- Comparar aportes solo cuando existan fragmentos localizables.", "- Registrar contradicciones y no inferir turno/comisión fuera de la evidencia explícita.", ""]
+    lines += ["## Próxima revisión", "", "- Confirmar o corregir cada agrupación con lectura de fragmentos.", "- Comparar aportes solo cuando existan fragmentos localizables.", "- Registrar contradicciones y no inferir turno/comisión fuera de la evidencia explícita.", ""]
     REPORT_OUT.parent.mkdir(parents=True, exist_ok=True)
     REPORT_OUT.write_text("\n".join(lines), encoding="utf-8")
 
     bundle_files = sorted(BUNDLES.glob("transcript-bundle-*.md"))
-    audit = ["# Reporte de conversión y catálogo de transcripciones", "", f"- Generado: `{datetime.now(timezone.utc).isoformat()}`", f"- Pares verificados: {len(pairs)}", f"- Videos canónicos: {len(normalized)}", f"- Cues indexados: {total_cues}", f"- Bundles NotebookLM reutilizados: {len(bundle_files)}", "- Markdown por video: ya está cubierto dentro de los bundles preparados; no se duplican 188 archivos.", "", "## Validaciones", "", "- [OK] 188/188 pares `.es-orig.vtt`/`.es.vtt` idénticos.", "- [OK] 188 IDs únicos y cada video aparece una vez en catálogo y bundles.", "- [OK] Hashes de VTT canónicos coinciden con el catálogo preparado.", "- [OK] Timestamps y texto se indexan desde los VTT canónicos.", "- [PENDIENTE] Clasificación semántica de temas y comparación de aportes por concepto.", "", "## Errores", ""]
+    audit = ["# Reporte de conversión y catálogo de transcripciones", "", f"- Generado: `{datetime.now(timezone.utc).isoformat()}`", f"- Pares verificados: {len(pairs)}", f"- Videos canónicos: {len(normalized)}", f"- Cues indexados: {total_cues}", f"- Bundles NotebookLM reutilizados: {len(bundle_files)}", "- Markdown por video: ya está cubierto dentro de los bundles preparados; no se duplican 188 archivos.", "", "## Validaciones", "", "- [OK] 188/188 pares `.es-orig.vtt`/`.es.vtt` idénticos.", "- [OK] 188 IDs únicos y cada video aparece una vez en catálogo y bundles.", "- [OK] Hashes de VTT canónicos coinciden con el catálogo preparado.", "- [OK] Timestamps y texto se indexan desde los VTT canónicos.", "- [OK] Primera pasada de comparación por léxico explícito con evidencia de cue/timestamp.", "- [OK] Señales preliminares separadas para concepto, profundidad, ejemplos, ejercicios, aclaraciones, errores, variantes y contradicción.", "- [PENDIENTE] Confirmación semántica humana por concepto y auditoría de contradicciones.", "", "## Errores", ""]
     audit += [f"- {error}" for error in errors] or ["- Ninguno"]
     AUDIT_OUT.parent.mkdir(parents=True, exist_ok=True)
     AUDIT_OUT.write_text("\n".join(audit) + "\n", encoding="utf-8")

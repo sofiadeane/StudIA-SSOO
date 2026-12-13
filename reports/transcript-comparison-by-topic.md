@@ -1,475 +1,1256 @@
 # Comparación de transcripciones por tema
 
-Estado: preliminar; los grupos siguientes se derivan únicamente de tokens de títulos y no constituyen clasificación semántica.
+Estado: primera pasada por coincidencia de términos explícitos; cada resultado está marcado `keyword_heuristic_pending_review`.
 
-No se declara que un video sea mejor que otro. La comparación de aportes (explicación, profundidad, ejemplos, ejercicios, aclaraciones, errores y contradicciones) queda pendiente de revisión por concepto con evidencia de timestamp.
+No se declara que un video sea mejor que otro. Los conteos indican cues donde aparece un término del léxico; la comparación de explicación, profundidad, ejemplos, ejercicios, aclaraciones, errores y contradicciones requiere revisión semántica por concepto.
 
 Videos catalogados: 188
 Cues indexados: 726511
 
-## Candidatos de tema derivados del título
+## Comparación preliminar por tema
 
-### `1c2023` — 1 videos
-- `3AcyLlIHGNQ` — Clase Procesos 1C2023 
+### `arquitectura` — 148 videos, 52144 cues coincidentes
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 24 cues; señales {'variants': 6, 'examples': 1}; evidencia `00:00:18.800`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 58 cues; señales {'variants': 3}; evidencia `00:00:44.050`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 26 cues; señales {'variants': 3, 'contradiction_signals': 1}; evidencia `00:03:01.050`
+- `14lry8hCRVQ` — Clase Deadlock  — 3 cues; señales {}; evidencia `00:01:58.439`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 71 cues; señales {'conceptual': 2, 'contradiction_signals': 1, 'errors': 1}; evidencia `00:00:35.399`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 4321 cues; señales {'contradiction_signals': 26, 'examples': 67, 'conceptual': 91, 'clarifications': 3, 'variants': 47, 'errors': 28, 'exercises': 15, 'depth': 3}; evidencia `00:00:01.800`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 15 cues; señales {'errors': 1}; evidencia `00:01:16.880`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 34 cues; señales {}; evidencia `00:01:00.440`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 3 cues; señales {}; evidencia `01:49:58.840`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 63 cues; señales {'examples': 2}; evidencia `00:00:46.260`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 3 cues; señales {}; evidencia `01:01:25.720`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 6 cues; señales {}; evidencia `01:04:04.359`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 13 cues; señales {'examples': 1}; evidencia `00:03:32.360`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 15 cues; señales {}; evidencia `00:01:51.159`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 33 cues; señales {'examples': 1, 'exercises': 1, 'conceptual': 2}; evidencia `00:07:25.680`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 95 cues; señales {'conceptual': 1}; evidencia `00:04:42.520`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 12 cues; señales {}; evidencia `00:05:10.900`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 75 cues; señales {'conceptual': 2, 'variants': 1}; evidencia `00:07:07.800`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 32 cues; señales {}; evidencia `00:03:20.230`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 106 cues; señales {}; evidencia `00:04:06.600`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 24 cues; señales {'contradiction_signals': 3}; evidencia `00:01:47.760`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 9 cues; señales {}; evidencia `00:31:46.399`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 15 cues; señales {}; evidencia `00:02:25.080`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 64 cues; señales {'conceptual': 4}; evidencia `00:01:26.780`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 136 cues; señales {'errors': 3, 'contradiction_signals': 2, 'examples': 3}; evidencia `00:00:32.960`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 4 cues; señales {}; evidencia `00:00:25.380`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 3 cues; señales {}; evidencia `00:41:54.240`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 12 cues; señales {'exercises': 1}; evidencia `00:02:07.399`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 38 cues; señales {'conceptual': 3}; evidencia `00:20:17.320`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 220 cues; señales {'conceptual': 6, 'examples': 4, 'errors': 2}; evidencia `00:00:40.910`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 8 cues; señales {}; evidencia `00:13:50.579`
+- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4  — 65 cues; señales {'conceptual': 2, 'variants': 6, 'examples': 1, 'contradiction_signals': 2}; evidencia `00:04:09.319`
+- `FjrDG-uG8co` — Clase Hilos  — 33 cues; señales {'conceptual': 2}; evidencia `00:16:54.060`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 14 cues; señales {}; evidencia `00:01:16.460`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 66 cues; señales {}; evidencia `00:01:31.040`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 20 cues; señales {'errors': 1}; evidencia `00:00:19.810`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 3 cues; señales {}; evidencia `00:01:12.600`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 6 cues; señales {}; evidencia `00:27:25.600`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 3321 cues; señales {'conceptual': 63, 'examples': 23, 'errors': 17, 'variants': 42, 'contradiction_signals': 22, 'exercises': 14}; evidencia `00:00:00.030`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 11 cues; señales {'conceptual': 1}; evidencia `00:00:13.000`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 3873 cues; señales {'contradiction_signals': 28, 'conceptual': 135, 'examples': 78, 'variants': 45, 'errors': 25, 'clarifications': 10, 'exercises': 6, 'depth': 2}; evidencia `00:00:01.100`
+- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2  — 49 cues; señales {'errors': 3}; evidencia `00:00:38.480`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 3 cues; señales {}; evidencia `00:28:15.830`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 6391 cues; señales {'errors': 40, 'conceptual': 156, 'examples': 232, 'variants': 310, 'contradiction_signals': 50, 'clarifications': 11, 'exercises': 9}; evidencia `00:00:00.080`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 25 cues; señales {'examples': 1, 'contradiction_signals': 3}; evidencia `00:15:43.870`
+- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3  — 75 cues; señales {'examples': 2, 'conceptual': 3, 'contradiction_signals': 2}; evidencia `00:00:16.900`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 1975 cues; señales {'conceptual': 38, 'examples': 14, 'contradiction_signals': 26, 'variants': 36, 'depth': 2, 'exercises': 3, 'errors': 6}; evidencia `00:00:01.640`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 106 cues; señales {'conceptual': 2}; evidencia `00:01:57.960`
+- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2  — 3 cues; señales {}; evidencia `00:50:35.690`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 17 cues; señales {'contradiction_signals': 1}; evidencia `00:01:31.950`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 14 cues; señales {}; evidencia `00:04:00.560`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 5 cues; señales {}; evidencia `00:00:37.240`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 6 cues; señales {'examples': 1}; evidencia `00:26:46.880`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 9 cues; señales {}; evidencia `00:03:31.330`
+- `OIECdz6ANfE` — Clase 7 - Memoria 2⧸2  — 12 cues; señales {}; evidencia `00:08:02.370`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 3 cues; señales {}; evidencia `00:36:08.670`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 59 cues; señales {'conceptual': 3, 'variants': 1}; evidencia `00:38:26.880`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 52 cues; señales {'conceptual': 2}; evidencia `00:05:48.720`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 32 cues; señales {'variants': 1}; evidencia `00:01:43.680`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 113 cues; señales {'conceptual': 3, 'examples': 1, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:07:30.370`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 47 cues; señales {'variants': 1, 'exercises': 1}; evidencia `00:03:09.000`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 12 cues; señales {}; evidencia `00:35:29.029`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 110 cues; señales {'examples': 1, 'contradiction_signals': 1, 'errors': 1, 'variants': 1}; evidencia `00:03:17.760`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 6 cues; señales {'examples': 1}; evidencia `00:38:08.720`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 32 cues; señales {'conceptual': 2}; evidencia `00:01:00.100`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 32 cues; señales {'variants': 3}; evidencia `00:00:47.430`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 6 cues; señales {}; evidencia `00:01:58.240`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 27 cues; señales {}; evidencia `00:01:02.039`
+- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2  — 3 cues; señales {}; evidencia `00:01:15.520`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 6559 cues; señales {'errors': 32, 'conceptual': 146, 'examples': 230, 'variants': 289, 'contradiction_signals': 54, 'clarifications': 9, 'depth': 2, 'exercises': 6}; evidencia `00:00:00.000`
+- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4  — 24 cues; señales {'conceptual': 4}; evidencia `00:04:43.440`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 3 cues; señales {}; evidencia `01:29:56.280`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 33 cues; señales {'conceptual': 2}; evidencia `00:06:18.960`
+- `T605piYjd-4` — Clase 3 - Procesos 2⧸2  — 5 cues; señales {'variants': 1}; evidencia `00:06:02.080`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 6 cues; señales {}; evidencia `00:47:15.170`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 20 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:00:45.489`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 20 cues; señales {'conceptual': 2, 'examples': 6}; evidencia `00:00:15.240`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 22 cues; señales {}; evidencia `00:01:01.439`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 14 cues; señales {'conceptual': 4}; evidencia `00:17:44.210`
+- `Vn31xbbmE4o` — Clase Deadlock  — 3 cues; señales {'examples': 3}; evidencia `00:03:40.140`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 21 cues; señales {}; evidencia `00:36:58.230`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 114 cues; señales {'examples': 3, 'conceptual': 4, 'variants': 1}; evidencia `00:00:11.869`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 10 cues; señales {}; evidencia `01:59:48.719`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 51 cues; señales {'contradiction_signals': 1}; evidencia `00:00:52.760`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 2365 cues; señales {'examples': 23, 'conceptual': 41, 'variants': 54, 'contradiction_signals': 26, 'errors': 17, 'depth': 3, 'exercises': 12, 'clarifications': 3}; evidencia `00:00:03.520`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 2 cues; señales {}; evidencia `00:35:18.809`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 6062 cues; señales {'variants': 67, 'conceptual': 143, 'examples': 70, 'contradiction_signals': 38, 'errors': 61, 'exercises': 28, 'clarifications': 15}; evidencia `00:00:01.839`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 18 cues; señales {'contradiction_signals': 2}; evidencia `00:18:43.010`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 99 cues; señales {'conceptual': 5, 'variants': 3}; evidencia `00:01:13.159`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 161 cues; señales {'conceptual': 6, 'examples': 2, 'errors': 1}; evidencia `00:01:12.280`
+- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels  — 747 cues; señales {'examples': 9, 'contradiction_signals': 8, 'variants': 7, 'conceptual': 13, 'errors': 19}; evidencia `00:00:03.520`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 17 cues; señales {}; evidencia `00:00:43.670`
+- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2  — 60 cues; señales {'conceptual': 7, 'examples': 1}; evidencia `00:00:08.160`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 16 cues; señales {}; evidencia `00:00:12.570`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 17 cues; señales {'variants': 1, 'examples': 2}; evidencia `00:05:13.400`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 32 cues; señales {'examples': 1, 'variants': 1, 'contradiction_signals': 2}; evidencia `00:00:48.760`
+- `dWb1JP_9D0o` — Clase Planificacion  — 6 cues; señales {'examples': 1}; evidencia `00:36:41.820`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 6 cues; señales {}; evidencia `00:00:59.780`
+- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2  — 139 cues; señales {'conceptual': 7, 'errors': 1, 'examples': 2, 'contradiction_signals': 1}; evidencia `00:00:07.699`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 14 cues; señales {'conceptual': 1, 'variants': 3}; evidencia `00:28:12.630`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 10 cues; señales {'examples': 3}; evidencia `00:01:25.870`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 32 cues; señales {'conceptual': 3, 'variants': 1}; evidencia `00:01:09.270`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 4285 cues; señales {'conceptual': 93, 'examples': 140, 'variants': 65, 'exercises': 4, 'errors': 17, 'contradiction_signals': 40, 'depth': 3}; evidencia `00:00:00.000`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 3 cues; señales {}; evidencia `00:27:33.240`
+- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2  — 4 cues; señales {'variants': 1}; evidencia `00:00:40.140`
+- `gGltV0OhpyE` — Clase 8  - Filesystem 2⧸4  — 3 cues; señales {}; evidencia `00:39:33.080`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 14 cues; señales {'examples': 1}; evidencia `00:09:11.200`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 88 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:01:28.840`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 12 cues; señales {}; evidencia `00:32:01.719`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 6 cues; señales {}; evidencia `00:44:40.350`
+- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche)  — 6 cues; señales {'variants': 1}; evidencia `00:47:30.040`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 6 cues; señales {'examples': 3}; evidencia `00:01:45.439`
+- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria  — 3 cues; señales {}; evidencia `00:04:20.359`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 12 cues; señales {}; evidencia `01:15:05.440`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 6 cues; señales {'variants': 1}; evidencia `00:02:21.560`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 75 cues; señales {'conceptual': 3}; evidencia `00:00:26.840`
+- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3  — 9 cues; señales {}; evidencia `00:01:15.130`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 33 cues; señales {}; evidencia `00:00:04.150`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 131 cues; señales {'conceptual': 5, 'errors': 1}; evidencia `00:00:07.120`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 3 cues; señales {}; evidencia `00:01:09.890`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 3701 cues; señales {'examples': 54, 'conceptual': 96, 'errors': 24, 'variants': 68, 'contradiction_signals': 27, 'exercises': 7, 'clarifications': 4, 'depth': 6}; evidencia `00:00:02.800`
+- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche  — 3 cues; señales {}; evidencia `00:52:18.880`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 15 cues; señales {}; evidencia `00:02:57.870`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 32 cues; señales {'errors': 1}; evidencia `00:37:56.500`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 72 cues; señales {'contradiction_signals': 1, 'examples': 2, 'conceptual': 1, 'variants': 1}; evidencia `00:01:26.510`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 22 cues; señales {'examples': 1}; evidencia `00:00:56.850`
+- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2  — 83 cues; señales {'variants': 1, 'conceptual': 5, 'contradiction_signals': 2}; evidencia `00:05:49.570`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 25 cues; señales {'examples': 1}; evidencia `00:01:14.390`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 115 cues; señales {'conceptual': 2, 'variants': 1, 'examples': 1, 'contradiction_signals': 2}; evidencia `00:00:33.500`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 29 cues; señales {}; evidencia `00:11:37.240`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 57 cues; señales {}; evidencia `00:21:11.720`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 19 cues; señales {}; evidencia `01:30:39.910`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 15 cues; señales {}; evidencia `00:01:05.519`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 15 cues; señales {'conceptual': 1}; evidencia `00:05:45.670`
+- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche)  — 8 cues; señales {'conceptual': 2}; evidencia `00:05:15.720`
+- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips  — 18 cues; señales {'examples': 4}; evidencia `00:02:35.879`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 12 cues; señales {}; evidencia `00:02:08.520`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 9 cues; señales {'conceptual': 1}; evidencia `00:04:54.280`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 39 cues; señales {'conceptual': 2}; evidencia `00:07:54.360`
+- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche)  — 96 cues; señales {'errors': 1, 'variants': 1, 'conceptual': 2}; evidencia `00:02:54.492`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 45 cues; señales {'conceptual': 4, 'contradiction_signals': 2, 'exercises': 1}; evidencia `00:00:11.000`
+- `wQTPd31WrM0` — Clase 3 - Planificacion 3⧸3  — 28 cues; señales {}; evidencia `00:55:43.440`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 3 cues; señales {}; evidencia `01:07:54.280`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 3 cues; señales {}; evidencia `00:01:08.369`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 3805 cues; señales {'examples': 139, 'variants': 97, 'conceptual': 66, 'contradiction_signals': 30, 'clarifications': 3, 'errors': 33, 'exercises': 26}; evidencia `00:00:00.380`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 127 cues; señales {'conceptual': 5, 'examples': 2, 'contradiction_signals': 3, 'variants': 1}; evidencia `00:00:48.630`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 51 cues; señales {'examples': 1}; evidencia `00:06:13.040`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 113 cues; señales {'conceptual': 6, 'examples': 3, 'depth': 1, 'contradiction_signals': 3}; evidencia `00:00:09.389`
 
-### `1era` — 2 videos
-- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte) 
-- `SxHBRZh3MPA` — Clase File System (1era parte) 
+### `concurrencia` — 108 videos, 54854 cues coincidentes
+- `-aRKhRFDgTQ` — Clase de consulta 1⧸2  — 37 cues; señales {'variants': 2, 'conceptual': 1, 'examples': 1}; evidencia `00:03:13.129`
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 42 cues; señales {'conceptual': 1, 'variants': 1, 'examples': 1, 'contradiction_signals': 1}; evidencia `00:19:24.640`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 12 cues; señales {'exercises': 1, 'conceptual': 1, 'examples': 1}; evidencia `00:43:06.190`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 22 cues; señales {}; evidencia `00:15:44.390`
+- `14lry8hCRVQ` — Clase Deadlock  — 78 cues; señales {'exercises': 1, 'conceptual': 1, 'variants': 2}; evidencia `00:00:10.820`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 12 cues; señales {'contradiction_signals': 1}; evidencia `00:04:37.680`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 3 cues; señales {}; evidencia `01:28:42.560`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 5 cues; señales {}; evidencia `00:06:35.400`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 61 cues; señales {'exercises': 1}; evidencia `00:00:23.039`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 9 cues; señales {}; evidencia `00:23:43.919`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 31 cues; señales {'conceptual': 1, 'variants': 1, 'errors': 1}; evidencia `00:33:51.039`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 6 cues; señales {}; evidencia `00:05:52.440`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 2175 cues; señales {'exercises': 10, 'conceptual': 60, 'contradiction_signals': 8, 'examples': 74, 'variants': 43, 'depth': 6, 'errors': 3}; evidencia `00:00:01.040`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 1 cues; señales {}; evidencia `00:04:00.920`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 3 cues; señales {}; evidencia `00:45:10.140`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 8 cues; señales {'examples': 1}; evidencia `00:06:25.530`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 16 cues; señales {'conceptual': 3, 'variants': 1}; evidencia `00:30:14.009`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 12 cues; señales {}; evidencia `00:19:08.400`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 20 cues; señales {'conceptual': 2}; evidencia `00:28:26.440`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 13 cues; señales {'conceptual': 5, 'examples': 1}; evidencia `00:08:13.840`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 3 cues; señales {}; evidencia `00:00:55.930`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 60 cues; señales {'variants': 3, 'conceptual': 2, 'examples': 1, 'exercises': 1}; evidencia `00:00:08.160`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 113 cues; señales {'exercises': 5, 'conceptual': 3, 'clarifications': 1}; evidencia `00:00:20.760`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 3445 cues; señales {'conceptual': 100, 'variants': 60, 'examples': 88, 'contradiction_signals': 48, 'errors': 10, 'exercises': 21}; evidencia `00:00:00.540`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 11 cues; señales {'examples': 1}; evidencia `00:25:11.160`
+- `FjrDG-uG8co` — Clase Hilos  — 6 cues; señales {}; evidencia `00:31:57.659`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 37 cues; señales {}; evidencia `00:43:53.480`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 66 cues; señales {'examples': 1}; evidencia `00:00:30.679`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 70 cues; señales {'conceptual': 4, 'examples': 1, 'exercises': 1}; evidencia `00:04:46.520`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 6 cues; señales {}; evidencia `00:10:55.639`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 3 cues; señales {}; evidencia `01:31:51.350`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 3 cues; señales {}; evidencia `00:28:55.899`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 6 cues; señales {'clarifications': 3}; evidencia `00:12:13.639`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 4817 cues; señales {'conceptual': 125, 'examples': 120, 'errors': 27, 'variants': 63, 'contradiction_signals': 85, 'clarifications': 3, 'exercises': 23}; evidencia `00:00:01.590`
+- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3  — 2 cues; señales {}; evidencia `00:04:16.080`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 37 cues; señales {'conceptual': 3, 'errors': 1, 'examples': 1, 'variants': 1}; evidencia `00:16:01.650`
+- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2  — 49 cues; señales {'contradiction_signals': 3, 'variants': 1, 'examples': 1, 'errors': 1}; evidencia `00:43:59.829`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 3537 cues; señales {'contradiction_signals': 18, 'examples': 72, 'conceptual': 84, 'variants': 36, 'depth': 3, 'exercises': 11, 'errors': 16}; evidencia `00:00:02.880`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 148 cues; señales {'variants': 7, 'examples': 2}; evidencia `00:00:23.410`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 3 cues; señales {}; evidencia `00:29:11.320`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 9 cues; señales {'contradiction_signals': 2, 'conceptual': 1}; evidencia `00:09:33.640`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 94 cues; señales {'variants': 2, 'examples': 3, 'errors': 3, 'exercises': 2, 'contradiction_signals': 2}; evidencia `00:36:23.190`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 56 cues; señales {'conceptual': 5, 'examples': 3}; evidencia `00:05:46.680`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 3 cues; señales {}; evidencia `01:08:38.020`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 33 cues; señales {}; evidencia `02:30:29.160`
+- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8)  — 2145 cues; señales {'exercises': 32, 'examples': 12, 'conceptual': 8, 'variants': 8, 'contradiction_signals': 12, 'errors': 16}; evidencia `00:00:03.400`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 3165 cues; señales {'exercises': 3, 'conceptual': 58, 'variants': 116, 'examples': 96, 'contradiction_signals': 27, 'errors': 15, 'clarifications': 6}; evidencia `00:00:00.359`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 9 cues; señales {'conceptual': 3}; evidencia `01:07:22.635`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 4191 cues; señales {'variants': 150, 'examples': 90, 'contradiction_signals': 84, 'conceptual': 63, 'exercises': 7, 'errors': 13}; evidencia `00:00:02.530`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 3321 cues; señales {'examples': 59, 'variants': 50, 'conceptual': 89, 'errors': 22, 'exercises': 21, 'contradiction_signals': 10}; evidencia `00:00:03.360`
+- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2  — 2231 cues; señales {'exercises': 56, 'contradiction_signals': 22, 'examples': 25, 'clarifications': 2, 'conceptual': 26, 'variants': 30, 'errors': 18, 'depth': 3}; evidencia `00:00:02.360`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 3 cues; señales {'clarifications': 3}; evidencia `00:12:14.040`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 48 cues; señales {'contradiction_signals': 2, 'conceptual': 1, 'examples': 1}; evidencia `00:24:54.120`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 121 cues; señales {'examples': 4, 'exercises': 3, 'conceptual': 4}; evidencia `00:00:15.519`
+- `T605piYjd-4` — Clase 3 - Procesos 2⧸2  — 3 cues; señales {'variants': 1}; evidencia `00:05:55.420`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 6 cues; señales {'examples': 3, 'variants': 3}; evidencia `00:14:30.260`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 9 cues; señales {}; evidencia `00:36:58.360`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 17 cues; señales {}; evidencia `00:39:15.160`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 3 cues; señales {}; evidencia `00:55:44.070`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 3541 cues; señales {'variants': 93, 'conceptual': 63, 'examples': 93, 'contradiction_signals': 23, 'depth': 5, 'exercises': 32, 'errors': 12}; evidencia `00:00:00.080`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 4816 cues; señales {'exercises': 30, 'conceptual': 89, 'variants': 72, 'examples': 50, 'contradiction_signals': 58, 'clarifications': 3, 'errors': 19}; evidencia `00:00:00.680`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 3 cues; señales {}; evidencia `01:08:44.120`
+- `Vn31xbbmE4o` — Clase Deadlock  — 162 cues; señales {'examples': 10, 'variants': 7, 'conceptual': 2}; evidencia `00:00:27.720`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 15 cues; señales {}; evidencia `00:42:31.079`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 6 cues; señales {}; evidencia `01:11:05.409`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 21 cues; señales {'examples': 1}; evidencia `00:23:57.760`
+- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3  — 20 cues; señales {'conceptual': 1, 'examples': 3}; evidencia `00:00:19.560`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 6 cues; señales {}; evidencia `00:10:49.320`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 11 cues; señales {'examples': 1}; evidencia `00:14:58.880`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 3 cues; señales {}; evidencia `00:07:04.800`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 33 cues; señales {'conceptual': 6, 'depth': 1}; evidencia `00:03:33.590`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 3 cues; señales {}; evidencia `00:41:33.860`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 6 cues; señales {}; evidencia `00:10:01.760`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 6 cues; señales {'examples': 3}; evidencia `00:12:09.440`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 4251 cues; señales {'contradiction_signals': 76, 'examples': 69, 'variants': 79, 'conceptual': 58, 'errors': 8, 'exercises': 6, 'depth': 3}; evidencia `00:00:02.160`
+- `dWb1JP_9D0o` — Clase Planificacion  — 10 cues; señales {'conceptual': 1}; evidencia `01:46:36.480`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 49 cues; señales {'examples': 4, 'variants': 1}; evidencia `00:00:13.920`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 32 cues; señales {'exercises': 1, 'variants': 1}; evidencia `00:07:27.760`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 21 cues; señales {}; evidencia `00:04:19.019`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 9 cues; señales {'examples': 1}; evidencia `00:05:11.830`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 66 cues; señales {'examples': 1, 'exercises': 1, 'contradiction_signals': 1}; evidencia `00:12:35.080`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 37 cues; señales {'examples': 3, 'conceptual': 2, 'variants': 1}; evidencia `00:04:38.520`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 208 cues; señales {'exercises': 5, 'examples': 8, 'variants': 5, 'conceptual': 6}; evidencia `00:00:39.879`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 43 cues; señales {}; evidencia `00:00:32.840`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 45 cues; señales {'examples': 5, 'contradiction_signals': 2, 'conceptual': 1}; evidencia `00:11:31.800`
+- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2  — 2025 cues; señales {'exercises': 21, 'conceptual': 36, 'variants': 82, 'contradiction_signals': 12, 'examples': 6, 'errors': 1}; evidencia `00:00:00.000`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 59 cues; señales {'conceptual': 2, 'exercises': 1, 'variants': 4, 'examples': 6}; evidencia `00:00:16.139`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 5 cues; señales {}; evidencia `00:00:38.200`
+- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3  — 6 cues; señales {}; evidencia `00:26:29.190`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 15 cues; señales {'exercises': 1}; evidencia `00:01:04.600`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 33 cues; señales {'examples': 1, 'conceptual': 3, 'clarifications': 1}; evidencia `00:01:02.000`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 29 cues; señales {'conceptual': 2}; evidencia `00:09:13.800`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 19 cues; señales {'variants': 1}; evidencia `00:09:48.880`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 21 cues; señales {'conceptual': 1}; evidencia `00:04:43.300`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 6 cues; señales {'conceptual': 1}; evidencia `00:01:15.200`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 9 cues; señales {}; evidencia `00:09:58.120`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 3 cues; señales {'examples': 1}; evidencia `01:27:35.870`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 2 cues; señales {'contradiction_signals': 2}; evidencia `00:09:19.260`
+- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips  — 3 cues; señales {}; evidencia `00:17:46.039`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 24 cues; señales {'examples': 1}; evidencia `00:15:39.120`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 3885 cues; señales {'errors': 33, 'contradiction_signals': 22, 'examples': 108, 'conceptual': 96, 'variants': 35, 'exercises': 9, 'depth': 5}; evidencia `00:00:06.040`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 66 cues; señales {'contradiction_signals': 1, 'clarifications': 1, 'errors': 2, 'variants': 3}; evidencia `00:12:43.320`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 8 cues; señales {}; evidencia `00:08:18.399`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 4 cues; señales {}; evidencia `00:21:47.870`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 1665 cues; señales {'conceptual': 33, 'contradiction_signals': 18, 'examples': 15, 'variants': 24, 'errors': 18, 'depth': 2, 'exercises': 3}; evidencia `00:00:01.350`
+- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3  — 3083 cues; señales {'conceptual': 75, 'errors': 18, 'examples': 74, 'variants': 83, 'clarifications': 2, 'contradiction_signals': 29, 'exercises': 3, 'depth': 3}; evidencia `00:00:01.690`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 3 cues; señales {}; evidencia `00:13:04.390`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 3 cues; señales {}; evidencia `00:48:24.369`
 
-### `arquitectura` — 5 videos
-- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras 
-- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2) 
-- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2) 
-- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche) 
-- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche) 
+### `deadlock` — 33 videos, 84699 cues coincidentes
+- `-aRKhRFDgTQ` — Clase de consulta 1⧸2  — 8 cues; señales {}; evidencia `00:32:36.740`
+- `14lry8hCRVQ` — Clase Deadlock  — 4971 cues; señales {'errors': 32, 'examples': 126, 'conceptual': 95, 'exercises': 20, 'contradiction_signals': 54, 'variants': 77, 'clarifications': 6}; evidencia `00:00:02.300`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 5829 cues; señales {'variants': 151, 'exercises': 11, 'contradiction_signals': 36, 'examples': 100, 'conceptual': 96, 'errors': 60, 'depth': 2}; evidencia `00:00:01.880`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 2175 cues; señales {'exercises': 10, 'conceptual': 60, 'contradiction_signals': 8, 'examples': 74, 'variants': 43, 'depth': 6, 'errors': 3}; evidencia `00:00:01.040`
+- `CDfk40yh8tw` — Clase de consulta Parte 1⧸2  — 130 cues; señales {'variants': 6, 'examples': 4, 'conceptual': 1}; evidencia `00:00:11.320`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 4721 cues; señales {'errors': 32, 'conceptual': 91, 'variants': 52, 'examples': 64, 'contradiction_signals': 72, 'exercises': 15}; evidencia `00:00:00.600`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 3403 cues; señales {'examples': 86, 'variants': 81, 'conceptual': 55, 'contradiction_signals': 10, 'exercises': 44, 'errors': 13, 'clarifications': 3}; evidencia `00:00:00.440`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 3 cues; señales {'conceptual': 1}; evidencia `00:24:57.040`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 2607 cues; señales {'exercises': 35, 'contradiction_signals': 12, 'conceptual': 31, 'variants': 37, 'examples': 25, 'clarifications': 6, 'errors': 10, 'depth': 3}; evidencia `00:00:03.440`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 4847 cues; señales {'exercises': 32, 'examples': 92, 'variants': 97, 'contradiction_signals': 36, 'conceptual': 107, 'errors': 29, 'clarifications': 6, 'depth': 2}; evidencia `00:00:02.280`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 4 cues; señales {'errors': 1}; evidencia `00:10:23.110`
+- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2  — 4039 cues; señales {'exercises': 100, 'conceptual': 44, 'examples': 85, 'contradiction_signals': 26, 'variants': 111, 'errors': 32, 'depth': 3, 'clarifications': 6}; evidencia `00:00:01.920`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 3 cues; señales {}; evidencia `00:42:10.280`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 4509 cues; señales {'conceptual': 57, 'examples': 109, 'variants': 142, 'exercises': 36, 'contradiction_signals': 26, 'errors': 13, 'clarifications': 8}; evidencia `00:00:02.360`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 8 cues; señales {}; evidencia `00:24:19.559`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 78 cues; señales {'variants': 2, 'exercises': 1}; evidencia `00:59:08.119`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 11 cues; señales {'exercises': 3}; evidencia `01:08:51.536`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 66 cues; señales {'examples': 4, 'conceptual': 2, 'variants': 3}; evidencia `00:00:07.160`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 5333 cues; señales {'exercises': 27, 'conceptual': 186, 'examples': 245, 'variants': 99, 'contradiction_signals': 24, 'errors': 24, 'clarifications': 9, 'depth': 2}; evidencia `00:00:00.240`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 3541 cues; señales {'variants': 93, 'conceptual': 63, 'examples': 93, 'contradiction_signals': 23, 'depth': 5, 'exercises': 32, 'errors': 12}; evidencia `00:00:00.080`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 14 cues; señales {}; evidencia `00:15:56.079`
+- `Vn31xbbmE4o` — Clase Deadlock  — 6533 cues; señales {'conceptual': 102, 'examples': 197, 'exercises': 41, 'variants': 207, 'errors': 30, 'contradiction_signals': 42, 'clarifications': 6}; evidencia `00:00:05.420`
+- `_cZCKUnRwKE` — Práctica de Deadlock 2⧸2  — 2397 cues; señales {'exercises': 82, 'variants': 115, 'conceptual': 48, 'examples': 25, 'depth': 2, 'contradiction_signals': 32, 'errors': 17, 'clarifications': 3}; evidencia `00:00:02.270`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 4137 cues; señales {'examples': 87, 'exercises': 24, 'errors': 22, 'contradiction_signals': 30, 'conceptual': 103, 'variants': 69, 'depth': 2}; evidencia `00:00:00.000`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 4649 cues; señales {'contradiction_signals': 50, 'exercises': 28, 'examples': 100, 'conceptual': 124, 'variants': 99, 'errors': 9, 'depth': 6, 'clarifications': 3}; evidencia `00:00:01.310`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 100 cues; señales {'conceptual': 1, 'exercises': 3, 'contradiction_signals': 1, 'examples': 1, 'variants': 1}; evidencia `00:00:47.880`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 7283 cues; señales {'conceptual': 157, 'exercises': 43, 'contradiction_signals': 84, 'variants': 186, 'examples': 184, 'clarifications': 9, 'errors': 24, 'depth': 2}; evidencia `00:00:02.600`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 3399 cues; señales {'exercises': 9, 'conceptual': 64, 'examples': 54, 'variants': 55, 'errors': 16, 'contradiction_signals': 34, 'depth': 2}; evidencia `00:00:02.360`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 4906 cues; señales {'exercises': 19, 'conceptual': 121, 'variants': 98, 'errors': 37, 'examples': 86, 'contradiction_signals': 30, 'depth': 9, 'clarifications': 8}; evidencia `00:00:02.230`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 3543 cues; señales {'errors': 10, 'examples': 37, 'variants': 33, 'conceptual': 93, 'contradiction_signals': 29, 'depth': 3, 'exercises': 5, 'clarifications': 6}; evidencia `00:00:03.230`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 6 cues; señales {}; evidencia `00:42:40.040`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 5 cues; señales {}; evidencia `00:12:40.030`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 1441 cues; señales {'variants': 30, 'conceptual': 25, 'examples': 34, 'contradiction_signals': 13, 'exercises': 7, 'errors': 3}; evidencia `00:00:01.230`
 
-### `arquitecturas` — 2 videos
-- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels 
-- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels 
+### `entrada_salida` — 157 videos, 7886 cues coincidentes
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 298 cues; señales {'conceptual': 2, 'examples': 7, 'exercises': 2, 'variants': 1}; evidencia `00:00:38.239`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 114 cues; señales {'conceptual': 1, 'contradiction_signals': 1, 'examples': 1, 'errors': 1, 'variants': 4}; evidencia `00:25:11.190`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 30 cues; señales {'variants': 3, 'examples': 3}; evidencia `00:03:12.410`
+- `14lry8hCRVQ` — Clase Deadlock  — 1 cues; señales {}; evidencia `00:45:36.420`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 8 cues; señales {}; evidencia `00:13:13.880`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 10 cues; señales {}; evidencia `00:05:31.000`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 149 cues; señales {'examples': 6, 'conceptual': 4, 'variants': 3, 'exercises': 1}; evidencia `00:00:57.160`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 4 cues; señales {}; evidencia `00:06:43.150`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 3 cues; señales {}; evidencia `00:12:52.399`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 70 cues; señales {'conceptual': 4, 'examples': 4}; evidencia `00:05:07.860`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 280 cues; señales {'examples': 6, 'contradiction_signals': 3, 'conceptual': 12, 'variants': 7}; evidencia `00:01:13.159`
+- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual  — 12 cues; señales {}; evidencia `00:00:44.239`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 2 cues; señales {}; evidencia `00:04:25.430`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 31 cues; señales {'examples': 1}; evidencia `00:32:02.909`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 55 cues; señales {'variants': 1, 'examples': 1}; evidencia `00:18:48.200`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 127 cues; señales {'variants': 7, 'contradiction_signals': 9, 'conceptual': 3, 'examples': 1, 'exercises': 1}; evidencia `00:07:17.990`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 85 cues; señales {'conceptual': 2, 'variants': 3, 'exercises': 1}; evidencia `00:16:11.920`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 101 cues; señales {'conceptual': 6, 'variants': 1}; evidencia `00:00:48.520`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 53 cues; señales {'conceptual': 6}; evidencia `00:00:28.590`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 5 cues; señales {}; evidencia `00:07:57.990`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 20 cues; señales {}; evidencia `00:00:33.800`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 228 cues; señales {'conceptual': 7, 'examples': 5, 'variants': 9, 'contradiction_signals': 1}; evidencia `00:01:08.439`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 31 cues; señales {'examples': 1}; evidencia `00:04:15.070`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 18 cues; señales {}; evidencia `00:01:22.080`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 27 cues; señales {'examples': 1}; evidencia `00:13:24.520`
+- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche)  — 40 cues; señales {'examples': 9}; evidencia `00:03:02.239`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 25 cues; señales {'conceptual': 1}; evidencia `00:19:50.010`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 244 cues; señales {'contradiction_signals': 2, 'variants': 7, 'errors': 1, 'conceptual': 5}; evidencia `00:08:03.520`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 36 cues; señales {'conceptual': 2}; evidencia `00:13:01.750`
+- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4  — 9 cues; señales {'conceptual': 1}; evidencia `00:02:21.560`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 3 cues; señales {}; evidencia `00:23:20.040`
+- `FjrDG-uG8co` — Clase Hilos  — 16 cues; señales {}; evidencia `00:36:20.930`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 163 cues; señales {'conceptual': 3, 'examples': 2, 'contradiction_signals': 2}; evidencia `00:01:03.320`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 15 cues; señales {}; evidencia `00:25:56.269`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 22 cues; señales {'contradiction_signals': 2, 'conceptual': 2}; evidencia `00:01:00.030`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 131 cues; señales {'conceptual': 1, 'examples': 7}; evidencia `00:01:08.000`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 21 cues; señales {'variants': 1, 'conceptual': 2}; evidencia `00:07:30.440`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 28 cues; señales {'conceptual': 2}; evidencia `00:20:18.120`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 39 cues; señales {'conceptual': 4, 'contradiction_signals': 2}; evidencia `00:05:42.410`
+- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2  — 6 cues; señales {}; evidencia `00:07:13.370`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 3 cues; señales {}; evidencia `00:29:31.660`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 37 cues; señales {'examples': 4}; evidencia `00:09:55.680`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 2 cues; señales {}; evidencia `01:16:35.419`
+- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3  — 2 cues; señales {}; evidencia `01:14:19.870`
+- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3)  — 18 cues; señales {'examples': 1}; evidencia `00:30:34.300`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 4 cues; señales {}; evidencia `00:01:38.530`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 6 cues; señales {}; evidencia `00:00:30.310`
+- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2  — 18 cues; señales {}; evidencia `00:02:06.720`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 14 cues; señales {'errors': 3, 'variants': 3, 'examples': 1}; evidencia `00:01:35.190`
+- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5  — 36 cues; señales {'examples': 1}; evidencia `00:08:53.200`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 3 cues; señales {'conceptual': 2}; evidencia `00:33:55.860`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 24 cues; señales {}; evidencia `00:03:36.149`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 16 cues; señales {}; evidencia `00:08:14.450`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 39 cues; señales {'conceptual': 2}; evidencia `00:08:19.140`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 126 cues; señales {'examples': 2, 'exercises': 4, 'conceptual': 2}; evidencia `00:10:08.839`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 21 cues; señales {'variants': 1}; evidencia `00:06:50.309`
+- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche)  — 2 cues; señales {}; evidencia `00:18:48.549`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 115 cues; señales {'variants': 1, 'conceptual': 3, 'contradiction_signals': 4}; evidencia `00:08:10.639`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 126 cues; señales {'variants': 3, 'contradiction_signals': 2}; evidencia `00:24:12.129`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 63 cues; señales {'examples': 1}; evidencia `00:01:30.990`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 7 cues; señales {}; evidencia `00:40:09.360`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 12 cues; señales {}; evidencia `00:30:43.279`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 2 cues; señales {'variants': 1}; evidencia `00:18:43.820`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 20 cues; señales {'errors': 1, 'contradiction_signals': 2}; evidencia `00:08:10.497`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 269 cues; señales {'exercises': 1, 'variants': 3, 'examples': 5, 'contradiction_signals': 4, 'conceptual': 2}; evidencia `00:00:05.870`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 29 cues; señales {'examples': 4}; evidencia `00:09:57.660`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 372 cues; señales {'errors': 3, 'conceptual': 15, 'variants': 6, 'examples': 9, 'contradiction_signals': 2, 'depth': 1}; evidencia `00:01:06.240`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 12 cues; señales {'examples': 1}; evidencia `00:10:03.399`
+- `T605piYjd-4` — Clase 3 - Procesos 2⧸2  — 40 cues; señales {'variants': 3}; evidencia `00:04:11.780`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 16 cues; señales {'variants': 1}; evidencia `00:02:14.360`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 19 cues; señales {'examples': 1}; evidencia `00:19:17.370`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 10 cues; señales {}; evidencia `00:39:43.800`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 9 cues; señales {'exercises': 1, 'variants': 2}; evidencia `00:01:06.400`
+- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74)  — 16 cues; señales {}; evidencia `00:20:18.270`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 2 cues; señales {}; evidencia `01:09:19.869`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 48 cues; señales {'variants': 3, 'conceptual': 1}; evidencia `00:05:58.950`
+- `Vn31xbbmE4o` — Clase Deadlock  — 36 cues; señales {'examples': 1}; evidencia `00:05:46.860`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 18 cues; señales {'conceptual': 3}; evidencia `00:38:00.760`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 37 cues; señales {'examples': 6}; evidencia `00:01:42.920`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 113 cues; señales {'conceptual': 2, 'examples': 2, 'variants': 1}; evidencia `00:53:46.680`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 4 cues; señales {}; evidencia `00:06:18.029`
+- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3  — 88 cues; señales {'examples': 1, 'contradiction_signals': 1}; evidencia `00:12:54.110`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 192 cues; señales {'examples': 3, 'conceptual': 6, 'depth': 1, 'errors': 3}; evidencia `00:00:25.880`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 135 cues; señales {'conceptual': 5}; evidencia `00:04:26.620`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 21 cues; señales {}; evidencia `00:10:48.959`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 280 cues; señales {'conceptual': 8, 'examples': 12, 'variants': 1, 'contradiction_signals': 2}; evidencia `00:00:43.910`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 21 cues; señales {'conceptual': 4}; evidencia `00:11:19.839`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 14 cues; señales {}; evidencia `00:12:42.960`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 11 cues; señales {'variants': 1}; evidencia `00:15:29.390`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 14 cues; señales {}; evidencia `00:18:33.400`
+- `btat_AKxElc` — Clase 8 - Filesystem 4⧸4  — 27 cues; señales {'examples': 2, 'variants': 2}; evidencia `00:14:33.199`
+- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2  — 39 cues; señales {}; evidencia `00:01:06.590`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 25 cues; señales {}; evidencia `00:18:50.530`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 9 cues; señales {}; evidencia `00:04:11.680`
+- `dWb1JP_9D0o` — Clase Planificacion  — 153 cues; señales {'variants': 1, 'examples': 6, 'conceptual': 3}; evidencia `00:00:55.260`
+- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2  — 13 cues; señales {'contradiction_signals': 1}; evidencia `00:24:47.207`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 24 cues; señales {'examples': 1}; evidencia `00:02:18.150`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 52 cues; señales {'examples': 1}; evidencia `00:36:35.259`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 8 cues; señales {}; evidencia `00:07:50.460`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 194 cues; señales {'examples': 7, 'conceptual': 3, 'variants': 3, 'contradiction_signals': 2, 'errors': 1}; evidencia `00:00:47.120`
+- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2  — 25 cues; señales {'conceptual': 1}; evidencia `00:05:48.339`
+- `gGltV0OhpyE` — Clase 8  - Filesystem 2⧸4  — 116 cues; señales {'examples': 7, 'conceptual': 7, 'variants': 1}; evidencia `00:10:04.960`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 34 cues; señales {}; evidencia `00:09:28.360`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 9 cues; señales {}; evidencia `00:02:12.440`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 146 cues; señales {'examples': 2, 'exercises': 3, 'conceptual': 1}; evidencia `00:00:11.759`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 143 cues; señales {'conceptual': 2, 'variants': 1, 'contradiction_signals': 2}; evidencia `00:02:01.560`
+- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74)  — 150 cues; señales {'exercises': 5, 'contradiction_signals': 2, 'conceptual': 2}; evidencia `00:09:12.240`
+- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche)  — 60 cues; señales {'depth': 2, 'examples': 8, 'variants': 1, 'clarifications': 1}; evidencia `00:00:32.910`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 5 cues; señales {}; evidencia `01:18:58.910`
+- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3  — 4 cues; señales {}; evidencia `00:25:59.049`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 12 cues; señales {}; evidencia `00:02:12.920`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 206 cues; señales {'examples': 4, 'conceptual': 5, 'variants': 11, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:00:24.359`
+- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2  — 70 cues; señales {'variants': 3, 'conceptual': 2}; evidencia `00:38:44.520`
+- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5)  — 86 cues; señales {}; evidencia `00:00:25.430`
+- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2  — 1 cues; señales {}; evidencia `00:30:26.019`
+- `kfIphrBYIBg` — Clase 13 - Parte 2⧸2 - Práctica de FS  — 3 cues; señales {'exercises': 1}; evidencia `00:18:06.480`
+- `kmSN-dPhBqQ` — Clase 13 - Parte 1⧸2 - Práctica de FS  — 45 cues; señales {'clarifications': 1}; evidencia `00:06:08.110`
+- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3  — 59 cues; señales {'conceptual': 2, 'examples': 2}; evidencia `00:00:17.340`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 20 cues; señales {}; evidencia `00:06:03.120`
+- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3  — 24 cues; señales {'conceptual': 2, 'exercises': 3, 'examples': 1}; evidencia `00:06:48.910`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 11 cues; señales {'contradiction_signals': 2}; evidencia `00:11:49.590`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 16 cues; señales {}; evidencia `00:16:53.160`
+- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5)  — 31 cues; señales {}; evidencia `00:01:17.600`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 17 cues; señales {}; evidencia `00:01:02.440`
+- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche  — 5 cues; señales {'examples': 2}; evidencia `01:01:49.839`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 39 cues; señales {'variants': 2}; evidencia `00:08:30.850`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 8 cues; señales {'examples': 1}; evidencia `00:23:32.020`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 14 cues; señales {}; evidencia `00:23:36.830`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 22 cues; señales {}; evidencia `00:05:00.169`
+- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5  — 56 cues; señales {'conceptual': 1}; evidencia `00:10:48.240`
+- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2  — 2 cues; señales {}; evidencia `00:39:02.690`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 9 cues; señales {}; evidencia `00:20:04.100`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 19 cues; señales {}; evidencia `00:07:46.630`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 20 cues; señales {'examples': 3}; evidencia `00:54:02.040`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 8 cues; señales {'conceptual': 2}; evidencia `00:08:09.230`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 11 cues; señales {'conceptual': 2}; evidencia `00:04:42.810`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 5 cues; señales {}; evidencia `01:27:40.000`
+- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3  — 24 cues; señales {}; evidencia `00:00:32.170`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 124 cues; señales {'examples': 7, 'conceptual': 4, 'contradiction_signals': 2}; evidencia `00:00:07.140`
+- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche)  — 42 cues; señales {}; evidencia `00:01:43.149`
+- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3  — 86 cues; señales {'contradiction_signals': 1, 'examples': 9, 'variants': 3, 'conceptual': 3}; evidencia `00:00:50.930`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 170 cues; señales {'conceptual': 7, 'variants': 6, 'examples': 3}; evidencia `00:01:21.159`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 2 cues; señales {}; evidencia `00:15:49.270`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 8 cues; señales {'errors': 1}; evidencia `00:10:24.630`
+- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3  — 20 cues; señales {'variants': 2}; evidencia `00:18:39.870`
+- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche)  — 3 cues; señales {}; evidencia `00:08:07.797`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 31 cues; señales {'variants': 1}; evidencia `00:19:03.930`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 8 cues; señales {}; evidencia `00:12:33.109`
+- `wQTPd31WrM0` — Clase 3 - Planificacion 3⧸3  — 14 cues; señales {}; evidencia `00:08:42.390`
+- `wp-vhZC9p3c` — Clase 11 - Parte 3⧸3 - Filesystem (3⧸5)  — 60 cues; señales {'conceptual': 1}; evidencia `00:00:35.530`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 67 cues; señales {'conceptual': 1, 'contradiction_signals': 2, 'examples': 2}; evidencia `00:08:03.070`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 3 cues; señales {}; evidencia `00:26:57.380`
+- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3  — 8 cues; señales {}; evidencia `00:27:39.260`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 18 cues; señales {'examples': 2, 'conceptual': 2}; evidencia `00:16:10.800`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 20 cues; señales {}; evidencia `00:00:55.610`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 9 cues; señales {}; evidencia `00:37:46.950`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 12 cues; señales {'conceptual': 1, 'examples': 1}; evidencia `00:07:17.880`
 
-### `breve` — 2 videos
-- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche) 
-- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche) 
+### `filesystem` — 62 videos, 123975 cues coincidentes
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 6482 cues; señales {'conceptual': 153, 'variants': 106, 'examples': 138, 'errors': 18, 'contradiction_signals': 28, 'clarifications': 3, 'exercises': 9}; evidencia `00:00:02.720`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 11 cues; señales {'examples': 4}; evidencia `00:24:58.419`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 6673 cues; señales {'variants': 209, 'examples': 116, 'conceptual': 178, 'contradiction_signals': 56, 'errors': 52, 'exercises': 46, 'clarifications': 6, 'depth': 2}; evidencia `00:00:02.800`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 8 cues; señales {}; evidencia `02:09:46.560`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 8709 cues; señales {'conceptual': 295, 'contradiction_signals': 86, 'examples': 191, 'variants': 123, 'exercises': 15, 'errors': 27, 'depth': 7, 'clarifications': 3}; evidencia `00:00:01.079`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 2 cues; señales {}; evidencia `00:56:42.109`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 20 cues; señales {'conceptual': 4}; evidencia `00:46:11.599`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 6977 cues; señales {'conceptual': 165, 'examples': 91, 'variants': 69, 'contradiction_signals': 42, 'errors': 15, 'exercises': 8}; evidencia `00:00:00.000`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 5149 cues; señales {'conceptual': 115, 'examples': 67, 'errors': 21, 'contradiction_signals': 47, 'variants': 61, 'exercises': 9, 'depth': 6}; evidencia `00:00:02.179`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 14 cues; señales {'conceptual': 2}; evidencia `00:01:02.070`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 2 cues; señales {}; evidencia `00:09:51.100`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 5 cues; señales {}; evidencia `01:13:17.710`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 6703 cues; señales {'conceptual': 240, 'examples': 189, 'variants': 118, 'contradiction_signals': 48, 'clarifications': 6, 'errors': 29, 'exercises': 12, 'depth': 3}; evidencia `00:00:01.719`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 3 cues; señales {}; evidencia `01:01:41.880`
+- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4  — 4 cues; señales {}; evidencia `00:02:26.670`
+- `FjrDG-uG8co` — Clase Hilos  — 5 cues; señales {'examples': 3}; evidencia `00:03:23.940`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 5167 cues; señales {'examples': 73, 'errors': 15, 'conceptual': 143, 'variants': 49, 'contradiction_signals': 28, 'exercises': 5, 'depth': 2}; evidencia `00:00:00.000`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 4 cues; señales {}; evidencia `00:18:22.050`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 6703 cues; señales {'conceptual': 180, 'examples': 106, 'errors': 31, 'contradiction_signals': 32, 'variants': 50, 'exercises': 8}; evidencia `00:00:03.120`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 4 cues; señales {}; evidencia `00:23:38.070`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 11 cues; señales {}; evidencia `00:03:47.319`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 8 cues; señales {}; evidencia `01:39:43.220`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 2 cues; señales {}; evidencia `00:21:15.110`
+- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5  — 1041 cues; señales {'contradiction_signals': 10, 'examples': 16, 'variants': 3, 'errors': 13, 'conceptual': 6}; evidencia `00:00:03.000`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 5385 cues; señales {'exercises': 14, 'conceptual': 154, 'examples': 104, 'contradiction_signals': 40, 'variants': 74, 'errors': 13}; evidencia `00:00:02.760`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 4 cues; señales {}; evidencia `01:11:36.929`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 9 cues; señales {}; evidencia `00:03:48.000`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 7041 cues; señales {'conceptual': 199, 'contradiction_signals': 52, 'examples': 172, 'variants': 65, 'errors': 57, 'exercises': 15, 'depth': 8}; evidencia `00:00:01.920`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 2 cues; señales {}; evidencia `00:38:33.349`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 4 cues; señales {}; evidencia `00:43:03.190`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 6 cues; señales {}; evidencia `00:02:28.520`
+- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74)  — 86 cues; señales {'conceptual': 5, 'exercises': 1, 'examples': 1, 'variants': 1}; evidencia `00:00:24.199`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 4 cues; señales {}; evidencia `01:17:58.749`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 3463 cues; señales {'conceptual': 121, 'examples': 52, 'exercises': 6, 'variants': 41, 'contradiction_signals': 24, 'errors': 14, 'depth': 3}; evidencia `00:00:00.000`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 5733 cues; señales {'conceptual': 87, 'variants': 32, 'examples': 64, 'exercises': 3, 'clarifications': 6, 'contradiction_signals': 10, 'depth': 3, 'errors': 12}; evidencia `00:00:03.080`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 3521 cues; señales {'examples': 62, 'variants': 51, 'errors': 4, 'conceptual': 109, 'contradiction_signals': 16, 'exercises': 3}; evidencia `00:00:00.000`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 2 cues; señales {}; evidencia `00:13:53.629`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 3261 cues; señales {'conceptual': 91, 'variants': 52, 'examples': 77, 'contradiction_signals': 31, 'depth': 11, 'errors': 10}; evidencia `00:00:02.420`
+- `btat_AKxElc` — Clase 8 - Filesystem 4⧸4  — 2297 cues; señales {'examples': 61, 'variants': 27, 'errors': 8, 'conceptual': 57, 'contradiction_signals': 18, 'exercises': 19}; evidencia `00:00:04.000`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 4585 cues; señales {'examples': 92, 'conceptual': 117, 'contradiction_signals': 28, 'variants': 39, 'errors': 20, 'exercises': 3, 'depth': 2, 'clarifications': 3}; evidencia `00:00:03.520`
+- `gGltV0OhpyE` — Clase 8  - Filesystem 2⧸4  — 3263 cues; señales {'conceptual': 100, 'contradiction_signals': 16, 'exercises': 12, 'examples': 81, 'variants': 40, 'errors': 9, 'depth': 2}; evidencia `00:00:02.600`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 2 cues; señales {}; evidencia `00:43:43.030`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 4242 cues; señales {'examples': 42, 'contradiction_signals': 18, 'variants': 46, 'conceptual': 104, 'errors': 20, 'depth': 2}; evidencia `00:00:02.630`
+- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74)  — 12 cues; señales {'exercises': 2}; evidencia `00:00:07.710`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 7369 cues; señales {'conceptual': 205, 'variants': 149, 'exercises': 20, 'depth': 4, 'examples': 153, 'errors': 53, 'contradiction_signals': 41, 'clarifications': 6}; evidencia `00:00:00.080`
+- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5)  — 3485 cues; señales {'variants': 23, 'conceptual': 61, 'examples': 47, 'contradiction_signals': 23, 'errors': 26, 'exercises': 6}; evidencia `00:00:00.520`
+- `kfIphrBYIBg` — Clase 13 - Parte 2⧸2 - Práctica de FS  — 5 cues; señales {'exercises': 2}; evidencia `00:00:08.820`
+- `kmSN-dPhBqQ` — Clase 13 - Parte 1⧸2 - Práctica de FS  — 1 cues; señales {}; evidencia `00:03:52.260`
+- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3  — 1175 cues; señales {'conceptual': 44, 'examples': 39, 'variants': 14, 'contradiction_signals': 8, 'errors': 4, 'clarifications': 3}; evidencia `00:00:01.680`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 2 cues; señales {}; evidencia `00:02:06.709`
+- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5)  — 3201 cues; señales {'examples': 62, 'conceptual': 59, 'variants': 56, 'exercises': 18, 'depth': 5, 'contradiction_signals': 13, 'errors': 13, 'clarifications': 3}; evidencia `00:00:01.180`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 2 cues; señales {}; evidencia `00:24:55.230`
+- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5  — 2281 cues; señales {'variants': 31, 'conceptual': 47, 'examples': 27, 'contradiction_signals': 26, 'exercises': 9, 'errors': 9}; evidencia `00:00:00.000`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 2 cues; señales {}; evidencia `00:26:30.100`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 2 cues; señales {}; evidencia `00:28:15.529`
+- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3  — 2591 cues; señales {'examples': 75, 'conceptual': 77, 'contradiction_signals': 16, 'variants': 49, 'errors': 16, 'exercises': 9}; evidencia `00:00:00.000`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 5347 cues; señales {'examples': 76, 'exercises': 15, 'conceptual': 184, 'contradiction_signals': 22, 'variants': 58, 'errors': 18, 'clarifications': 4, 'depth': 2}; evidencia `00:00:01.680`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 3 cues; señales {}; evidencia `01:09:56.530`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 9 cues; señales {}; evidencia `00:05:15.239`
+- `wp-vhZC9p3c` — Clase 11 - Parte 3⧸3 - Filesystem (3⧸5)  — 1867 cues; señales {'conceptual': 56, 'examples': 36, 'variants': 11, 'contradiction_signals': 13, 'errors': 3}; evidencia `00:00:02.650`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 2 cues; señales {}; evidencia `00:01:22.110`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 2 cues; señales {}; evidencia `00:37:43.610`
 
-### `básica` — 3 videos
-- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 
-- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 
-- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 
+### `hilos` — 99 videos, 94088 cues coincidentes
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 6 cues; señales {'examples': 1, 'variants': 3}; evidencia `00:44:57.490`
+- `14lry8hCRVQ` — Clase Deadlock  — 65 cues; señales {'examples': 3, 'variants': 1, 'clarifications': 1, 'errors': 1, 'contradiction_signals': 3}; evidencia `00:01:41.520`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 8 cues; señales {'contradiction_signals': 2}; evidencia `01:11:02.920`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 4321 cues; señales {'contradiction_signals': 26, 'examples': 67, 'conceptual': 91, 'clarifications': 3, 'variants': 47, 'errors': 28, 'exercises': 15, 'depth': 3}; evidencia `00:00:01.800`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 2557 cues; señales {'examples': 75, 'conceptual': 61, 'exercises': 6, 'variants': 9, 'contradiction_signals': 8, 'depth': 3, 'errors': 3}; evidencia `00:00:00.000`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 3 cues; señales {}; evidencia `01:53:53.599`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 9 cues; señales {'conceptual': 2}; evidencia `00:42:34.140`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 2759 cues; señales {'examples': 54, 'variants': 28, 'conceptual': 57, 'contradiction_signals': 17, 'errors': 12, 'clarifications': 2, 'exercises': 7}; evidencia `00:00:01.810`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 6 cues; señales {}; evidencia `00:02:47.879`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 6 cues; señales {}; evidencia `00:06:35.130`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 3 cues; señales {}; evidencia `00:30:18.960`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 6 cues; señales {}; evidencia `00:35:24.240`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 18 cues; señales {'conceptual': 3, 'contradiction_signals': 2, 'variants': 3}; evidencia `00:26:46.360`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 29 cues; señales {}; evidencia `00:55:21.480`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 3 cues; señales {}; evidencia `00:40:17.280`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 3 cues; señales {}; evidencia `00:43:49.880`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 32 cues; señales {'examples': 5}; evidencia `00:01:19.720`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 3 cues; señales {}; evidencia `01:14:43.629`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 92 cues; señales {'variants': 1, 'conceptual': 3}; evidencia `00:01:36.759`
+- `FjrDG-uG8co` — Clase Hilos  — 3159 cues; señales {'conceptual': 75, 'examples': 81, 'variants': 96, 'exercises': 31, 'contradiction_signals': 38, 'errors': 24}; evidencia `00:00:01.740`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 6 cues; señales {}; evidencia `00:50:25.619`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 27 cues; señales {}; evidencia `00:01:43.840`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 3 cues; señales {'contradiction_signals': 2}; evidencia `01:22:51.920`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 3321 cues; señales {'conceptual': 63, 'examples': 23, 'errors': 17, 'variants': 42, 'contradiction_signals': 22, 'exercises': 14}; evidencia `00:00:00.030`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 6391 cues; señales {'errors': 40, 'conceptual': 156, 'examples': 232, 'variants': 310, 'contradiction_signals': 50, 'clarifications': 11, 'exercises': 9}; evidencia `00:00:00.080`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 146 cues; señales {'variants': 3, 'conceptual': 2, 'examples': 2, 'errors': 1}; evidencia `00:03:00.760`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 4 cues; señales {'examples': 3}; evidencia `00:00:50.670`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 1975 cues; señales {'conceptual': 38, 'examples': 14, 'contradiction_signals': 26, 'variants': 36, 'depth': 2, 'exercises': 3, 'errors': 6}; evidencia `00:00:01.640`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 6 cues; señales {'examples': 1}; evidencia `00:12:22.680`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 143 cues; señales {'variants': 4, 'conceptual': 5, 'examples': 1}; evidencia `00:03:34.720`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 12 cues; señales {}; evidencia `00:03:12.720`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 1 cues; señales {}; evidencia `00:45:44.460`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 50 cues; señales {'variants': 3, 'conceptual': 1}; evidencia `00:25:19.360`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 11 cues; señales {}; evidencia `01:38:32.360`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 10745 cues; señales {'conceptual': 238, 'variants': 324, 'examples': 180, 'exercises': 41, 'contradiction_signals': 66, 'errors': 37, 'clarifications': 36, 'depth': 11}; evidencia `00:00:00.160`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 3 cues; señales {}; evidencia `00:40:38.320`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 5 cues; señales {}; evidencia `00:41:32.839`
+- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8)  — 24 cues; señales {}; evidencia `00:06:24.280`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 118 cues; señales {'variants': 3, 'conceptual': 7, 'examples': 5, 'contradiction_signals': 2}; evidencia `00:02:20.120`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 6 cues; señales {}; evidencia `01:06:08.135`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 29 cues; señales {'examples': 3}; evidencia `00:59:29.880`
+- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2  — 6 cues; señales {}; evidencia `00:02:57.400`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 6559 cues; señales {'errors': 32, 'conceptual': 146, 'examples': 230, 'variants': 289, 'contradiction_signals': 54, 'clarifications': 9, 'depth': 2, 'exercises': 6}; evidencia `00:00:00.000`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 11 cues; señales {}; evidencia `00:25:30.020`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 92 cues; señales {'variants': 2, 'examples': 14, 'conceptual': 3}; evidencia `00:03:25.319`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 8 cues; señales {'conceptual': 2}; evidencia `00:52:53.650`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 6 cues; señales {}; evidencia `00:16:12.399`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 54 cues; señales {'variants': 1}; evidencia `00:00:35.879`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 3 cues; señales {}; evidencia `00:14:34.500`
+- `Vn31xbbmE4o` — Clase Deadlock  — 84 cues; señales {'examples': 3}; evidencia `00:00:30.720`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 6 cues; señales {}; evidencia `00:42:20.130`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 51 cues; señales {'conceptual': 2, 'contradiction_signals': 3}; evidencia `00:23:12.160`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 2365 cues; señales {'examples': 23, 'conceptual': 41, 'variants': 54, 'contradiction_signals': 26, 'errors': 17, 'depth': 3, 'exercises': 12, 'clarifications': 3}; evidencia `00:00:03.520`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 3 cues; señales {}; evidencia `00:40:40.360`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 6062 cues; señales {'variants': 67, 'conceptual': 143, 'examples': 70, 'contradiction_signals': 38, 'errors': 61, 'exercises': 28, 'clarifications': 15}; evidencia `00:00:01.839`
+- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels  — 9 cues; señales {'conceptual': 1}; evidencia `00:11:29.340`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 5035 cues; señales {'conceptual': 130, 'variants': 72, 'exercises': 10, 'examples': 97, 'depth': 12, 'contradiction_signals': 46, 'errors': 24, 'clarifications': 8}; evidencia `00:00:01.460`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 21 cues; señales {'variants': 4}; evidencia `01:11:29.390`
+- `dWb1JP_9D0o` — Clase Planificacion  — 3 cues; señales {}; evidencia `02:38:29.040`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 2 cues; señales {}; evidencia `00:24:55.190`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 3 cues; señales {}; evidencia `00:32:10.670`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 12 cues; señales {'examples': 1}; evidencia `00:01:32.500`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 3 cues; señales {}; evidencia `01:34:27.890`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 4285 cues; señales {'conceptual': 93, 'examples': 140, 'variants': 65, 'exercises': 4, 'errors': 17, 'contradiction_signals': 40, 'depth': 3}; evidencia `00:00:00.000`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 124 cues; señales {'examples': 5, 'conceptual': 2, 'variants': 1, 'contradiction_signals': 1}; evidencia `00:12:07.800`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 3 cues; señales {}; evidencia `00:12:18.320`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 3 cues; señales {}; evidencia `00:31:29.579`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 156 cues; señales {'conceptual': 7, 'examples': 4, 'variants': 2, 'contradiction_signals': 2}; evidencia `00:02:17.560`
+- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3  — 44 cues; señales {'exercises': 1}; evidencia `00:20:01.049`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 6 cues; señales {}; evidencia `00:01:57.479`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 3 cues; señales {}; evidencia `00:23:16.080`
+- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2  — 16 cues; señales {}; evidencia `00:11:58.220`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 12 cues; señales {'conceptual': 1}; evidencia `00:02:42.129`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 14 cues; señales {}; evidencia `00:00:35.040`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 2930 cues; señales {'examples': 35, 'conceptual': 52, 'variants': 39, 'contradiction_signals': 12, 'errors': 6, 'exercises': 14, 'clarifications': 5}; evidencia `00:00:01.480`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 5515 cues; señales {'conceptual': 141, 'examples': 59, 'variants': 53, 'errors': 33, 'contradiction_signals': 32, 'depth': 18, 'clarifications': 3, 'exercises': 15}; evidencia `00:00:04.359`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 3 cues; señales {}; evidencia `00:21:25.590`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 3701 cues; señales {'examples': 54, 'conceptual': 96, 'errors': 24, 'variants': 68, 'contradiction_signals': 27, 'exercises': 7, 'clarifications': 4, 'depth': 6}; evidencia `00:00:02.800`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 2033 cues; señales {'exercises': 24, 'examples': 37, 'conceptual': 38, 'variants': 29, 'contradiction_signals': 14, 'errors': 15, 'clarifications': 8}; evidencia `00:00:01.550`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 3047 cues; señales {'variants': 26, 'exercises': 6, 'depth': 9, 'contradiction_signals': 18, 'conceptual': 35, 'examples': 54, 'clarifications': 3, 'errors': 7}; evidencia `00:00:00.000`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 6 cues; señales {}; evidencia `00:12:50.100`
+- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5  — 3 cues; señales {}; evidencia `00:51:55.050`
+- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2  — 3 cues; señales {}; evidencia `00:54:46.450`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 17 cues; señales {}; evidencia `00:03:32.760`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 5887 cues; señales {'conceptual': 126, 'examples': 79, 'variants': 89, 'errors': 39, 'contradiction_signals': 40, 'clarifications': 9, 'exercises': 6}; evidencia `00:00:02.879`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 6 cues; señales {}; evidencia `00:16:17.910`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 6 cues; señales {}; evidencia `00:10:05.779`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 3 cues; señales {}; evidencia `00:29:19.679`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 332 cues; señales {'contradiction_signals': 8, 'examples': 9, 'variants': 1, 'conceptual': 7, 'depth': 1}; evidencia `00:01:34.520`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 17 cues; señales {'conceptual': 1}; evidencia `00:13:49.079`
+- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3  — 9 cues; señales {}; evidencia `00:39:25.600`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 5305 cues; señales {'conceptual': 135, 'examples': 79, 'depth': 2, 'errors': 11, 'variants': 62, 'contradiction_signals': 50, 'exercises': 15, 'clarifications': 3}; evidencia `00:00:02.319`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 6 cues; señales {}; evidencia `00:11:04.560`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 3 cues; señales {}; evidencia `00:28:59.480`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 48 cues; señales {'examples': 1}; evidencia `00:00:15.040`
+- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3  — 219 cues; señales {'examples': 5, 'conceptual': 4, 'variants': 10, 'depth': 1}; evidencia `00:02:18.720`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 3805 cues; señales {'examples': 139, 'variants': 97, 'conceptual': 66, 'contradiction_signals': 30, 'clarifications': 3, 'errors': 33, 'exercises': 26}; evidencia `00:00:00.380`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 3 cues; señales {'conceptual': 1}; evidencia `01:20:14.140`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 3 cues; señales {}; evidencia `00:10:05.800`
 
-### `computadoras` — 1 videos
-- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras 
+### `memoria` — 170 videos, 121782 cues coincidentes
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 153 cues; señales {'examples': 4, 'conceptual': 3}; evidencia `00:00:15.240`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 4160 cues; señales {'conceptual': 90, 'variants': 42, 'examples': 82, 'errors': 56, 'contradiction_signals': 36, 'depth': 6, 'exercises': 23}; evidencia `00:00:02.889`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 122 cues; señales {'variants': 2, 'examples': 1}; evidencia `00:02:16.879`
+- `14lry8hCRVQ` — Clase Deadlock  — 1 cues; señales {}; evidencia `00:45:49.020`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 5308 cues; señales {'conceptual': 110, 'contradiction_signals': 28, 'errors': 21, 'examples': 78, 'variants': 49, 'exercises': 15}; evidencia `00:00:02.159`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 30 cues; señales {}; evidencia `00:15:53.279`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 58 cues; señales {'exercises': 3, 'errors': 1, 'conceptual': 2, 'variants': 1}; evidencia `00:04:38.800`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 20 cues; señales {}; evidencia `00:16:50.790`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 11 cues; señales {}; evidencia `00:03:01.400`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 233 cues; señales {'conceptual': 5, 'examples': 5, 'contradiction_signals': 11, 'variants': 5}; evidencia `00:02:01.500`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 24 cues; señales {}; evidencia `00:10:53.160`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 104 cues; señales {'conceptual': 4, 'variants': 2}; evidencia `00:00:37.840`
+- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual  — 1673 cues; señales {'contradiction_signals': 11, 'conceptual': 16, 'examples': 44, 'variants': 50, 'errors': 6, 'exercises': 12}; evidencia `00:00:02.879`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 28 cues; señales {'contradiction_signals': 1}; evidencia `00:03:34.700`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 3 cues; señales {}; evidencia `00:22:27.000`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 56 cues; señales {'variants': 1, 'conceptual': 1}; evidencia `00:01:17.200`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 3447 cues; señales {'conceptual': 52, 'variants': 22, 'examples': 44, 'contradiction_signals': 33, 'depth': 5, 'errors': 23, 'clarifications': 1}; evidencia `00:00:02.440`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 64 cues; señales {'examples': 2, 'conceptual': 2, 'contradiction_signals': 1}; evidencia `00:01:46.920`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 4815 cues; señales {'conceptual': 104, 'examples': 42, 'variants': 69, 'contradiction_signals': 21, 'exercises': 6, 'depth': 3, 'errors': 10, 'clarifications': 3}; evidencia `00:00:00.480`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 47 cues; señales {'errors': 1, 'conceptual': 2}; evidencia `00:03:34.810`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 3851 cues; señales {'conceptual': 79, 'examples': 47, 'variants': 12, 'exercises': 3, 'contradiction_signals': 20, 'errors': 12}; evidencia `00:00:01.560`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 1913 cues; señales {'exercises': 41, 'examples': 41, 'conceptual': 27, 'contradiction_signals': 13, 'errors': 10, 'variants': 23, 'depth': 5, 'clarifications': 11}; evidencia `00:00:00.000`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 145 cues; señales {'errors': 1, 'conceptual': 2, 'variants': 1}; evidencia `00:02:29.960`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 44 cues; señales {'contradiction_signals': 2}; evidencia `00:05:00.520`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 108 cues; señales {'examples': 1, 'conceptual': 3}; evidencia `00:03:54.080`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 4671 cues; señales {'conceptual': 130, 'contradiction_signals': 30, 'examples': 67, 'errors': 27, 'variants': 74, 'clarifications': 7, 'depth': 9, 'exercises': 10}; evidencia `00:00:01.399`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 53 cues; señales {'contradiction_signals': 3, 'conceptual': 1}; evidencia `00:07:11.919`
+- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche)  — 20 cues; señales {'conceptual': 1}; evidencia `00:01:55.159`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 21 cues; señales {'contradiction_signals': 2}; evidencia `00:03:29.490`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 18 cues; señales {}; evidencia `00:00:38.640`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 12 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:00:57.680`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 8305 cues; señales {'conceptual': 210, 'examples': 196, 'depth': 2, 'variants': 181, 'contradiction_signals': 64, 'errors': 18, 'exercises': 38, 'clarifications': 6}; evidencia `00:00:05.879`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 35 cues; señales {'variants': 1}; evidencia `00:12:58.569`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 28 cues; señales {'variants': 1, 'contradiction_signals': 1, 'examples': 3}; evidencia `00:06:54.790`
+- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4  — 3629 cues; señales {'conceptual': 124, 'contradiction_signals': 42, 'exercises': 17, 'examples': 73, 'errors': 16, 'variants': 28, 'clarifications': 3}; evidencia `00:00:00.160`
+- `FjrDG-uG8co` — Clase Hilos  — 83 cues; señales {'examples': 3}; evidencia `00:11:42.720`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 62 cues; señales {'examples': 3, 'conceptual': 2}; evidencia `00:05:34.919`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 21 cues; señales {}; evidencia `00:06:16.840`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 88 cues; señales {'conceptual': 2, 'contradiction_signals': 2}; evidencia `00:00:23.840`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 11 cues; señales {'examples': 1}; evidencia `00:40:31.480`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 128 cues; señales {'examples': 2, 'errors': 3, 'variants': 3, 'conceptual': 2, 'contradiction_signals': 1}; evidencia `00:16:53.680`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 34 cues; señales {}; evidencia `00:04:32.720`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 2501 cues; señales {'conceptual': 56, 'contradiction_signals': 20, 'examples': 53, 'errors': 6, 'clarifications': 10, 'exercises': 12, 'variants': 59}; evidencia `00:00:03.120`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 98 cues; señales {'conceptual': 3, 'contradiction_signals': 3, 'examples': 1}; evidencia `00:01:50.830`
+- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2  — 2789 cues; señales {'conceptual': 55, 'contradiction_signals': 26, 'examples': 61, 'variants': 23, 'errors': 14, 'depth': 8, 'exercises': 7}; evidencia `00:00:02.650`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 6 cues; señales {}; evidencia `00:29:11.099`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 177 cues; señales {'variants': 5, 'errors': 2, 'examples': 8, 'conceptual': 2}; evidencia `00:06:46.199`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 67 cues; señales {'examples': 5, 'conceptual': 1, 'variants': 4, 'contradiction_signals': 3}; evidencia `00:02:15.879`
+- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3  — 36 cues; señales {'conceptual': 5}; evidencia `00:00:54.520`
+- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3)  — 25 cues; señales {'exercises': 1}; evidencia `00:03:01.110`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 9 cues; señales {'variants': 1}; evidencia `00:32:43.960`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 5363 cues; señales {'conceptual': 71, 'errors': 26, 'examples': 30, 'variants': 65, 'contradiction_signals': 54, 'clarifications': 3, 'exercises': 14, 'depth': 3}; evidencia `00:00:01.399`
+- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2  — 8 cues; señales {'examples': 1}; evidencia `00:22:56.090`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 19 cues; señales {'conceptual': 3, 'exercises': 1, 'examples': 3}; evidencia `00:01:31.950`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 23 cues; señales {'conceptual': 1}; evidencia `00:07:05.640`
+- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5  — 54 cues; señales {}; evidencia `00:00:21.800`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 6 cues; señales {}; evidencia `00:02:55.860`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 6 cues; señales {}; evidencia `00:30:02.519`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 1 cues; señales {}; evidencia `00:22:48.820`
+- `OIECdz6ANfE` — Clase 7 - Memoria 2⧸2  — 1237 cues; señales {'examples': 37, 'variants': 17, 'conceptual': 8, 'errors': 6, 'contradiction_signals': 4, 'exercises': 1}; evidencia `00:00:00.220`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 19 cues; señales {}; evidencia `00:02:29.250`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 39 cues; señales {'exercises': 1, 'examples': 1}; evidencia `00:01:29.040`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 18 cues; señales {'variants': 1}; evidencia `00:12:31.279`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 86 cues; señales {}; evidencia `00:02:03.119`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 3781 cues; señales {'variants': 70, 'conceptual': 75, 'examples': 58, 'contradiction_signals': 42, 'errors': 18, 'exercises': 6, 'clarifications': 1}; evidencia `00:00:02.020`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 38 cues; señales {'depth': 1}; evidencia `02:33:37.040`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 3 cues; señales {'contradiction_signals': 2}; evidencia `00:42:51.160`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 5121 cues; señales {'conceptual': 85, 'examples': 37, 'variants': 60, 'contradiction_signals': 34, 'errors': 26, 'exercises': 26, 'depth': 5, 'clarifications': 3}; evidencia `00:00:02.840`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 39 cues; señales {'examples': 1, 'variants': 2}; evidencia `00:13:24.730`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 52 cues; señales {'conceptual': 2, 'examples': 3}; evidencia `00:49:34.824`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 25 cues; señales {'variants': 2}; evidencia `00:32:18.700`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 3 cues; señales {}; evidencia `00:04:26.759`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 79 cues; señales {'conceptual': 4, 'variants': 1}; evidencia `00:10:10.180`
+- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2  — 3 cues; señales {}; evidencia `00:03:03.640`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 172 cues; señales {'examples': 8, 'variants': 7, 'conceptual': 2}; evidencia `00:06:53.180`
+- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4  — 1293 cues; señales {'variants': 27, 'conceptual': 36, 'examples': 38, 'exercises': 10, 'errors': 6, 'contradiction_signals': 12}; evidencia `00:00:02.720`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 123 cues; señales {'examples': 7, 'conceptual': 2}; evidencia `00:00:44.960`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 29 cues; señales {'conceptual': 2, 'examples': 3, 'variants': 1}; evidencia `00:10:06.760`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 16 cues; señales {}; evidencia `00:21:03.130`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 12 cues; señales {}; evidencia `00:18:09.169`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 15 cues; señales {}; evidencia `00:39:41.240`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 29 cues; señales {'exercises': 1, 'examples': 3, 'contradiction_signals': 2}; evidencia `00:49:31.620`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 12 cues; señales {}; evidencia `00:21:17.799`
+- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74)  — 16 cues; señales {'variants': 1, 'exercises': 1}; evidencia `00:20:31.360`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 14 cues; señales {}; evidencia `00:22:40.319`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 34 cues; señales {'examples': 3, 'variants': 1}; evidencia `00:03:57.880`
+- `Vn31xbbmE4o` — Clase Deadlock  — 12 cues; señales {'examples': 3, 'variants': 1}; evidencia `00:10:25.860`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 24 cues; señales {}; evidencia `00:37:41.170`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 118 cues; señales {'conceptual': 5, 'examples': 1, 'errors': 1}; evidencia `00:00:55.360`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 166 cues; señales {'examples': 7, 'variants': 1}; evidencia `00:04:30.310`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 21 cues; señales {'depth': 1}; evidencia `00:08:13.720`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 30 cues; señales {'variants': 1, 'errors': 1, 'conceptual': 1}; evidencia `00:12:19.000`
+- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3  — 118 cues; señales {}; evidencia `00:00:28.380`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 78 cues; señales {'conceptual': 6}; evidencia `00:00:25.880`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 6 cues; señales {}; evidencia `01:11:18.440`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 38 cues; señales {'examples': 3, 'conceptual': 1}; evidencia `00:20:50.960`
+- `_cZCKUnRwKE` — Práctica de Deadlock 2⧸2  — 3 cues; señales {'conceptual': 3}; evidencia `00:11:14.030`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 20 cues; señales {}; evidencia `00:17:48.049`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 6979 cues; señales {'conceptual': 172, 'exercises': 21, 'examples': 68, 'contradiction_signals': 62, 'variants': 44, 'errors': 27, 'clarifications': 9}; evidencia `00:00:01.800`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 8 cues; señales {'examples': 1}; evidencia `00:07:04.800`
+- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels  — 1 cues; señales {}; evidencia `00:06:57.060`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 54 cues; señales {'variants': 1}; evidencia `00:01:53.100`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 70 cues; señales {'examples': 1}; evidencia `00:00:12.910`
+- `btat_AKxElc` — Clase 8 - Filesystem 4⧸4  — 6 cues; señales {}; evidencia `00:13:49.360`
+- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2  — 160 cues; señales {'depth': 3, 'conceptual': 5, 'examples': 4}; evidencia `00:01:16.640`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 5359 cues; señales {'variants': 72, 'examples': 74, 'conceptual': 98, 'contradiction_signals': 53, 'clarifications': 6, 'exercises': 39, 'depth': 6, 'errors': 22}; evidencia `00:00:02.230`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 5657 cues; señales {'conceptual': 99, 'examples': 287, 'variants': 142, 'errors': 31, 'depth': 2, 'contradiction_signals': 32, 'exercises': 18, 'clarifications': 2}; evidencia `00:00:00.160`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 26 cues; señales {'examples': 1}; evidencia `00:16:48.050`
+- `dWb1JP_9D0o` — Clase Planificacion  — 75 cues; señales {'examples': 1, 'variants': 5, 'exercises': 3, 'errors': 1, 'conceptual': 1}; evidencia `00:01:06.960`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 17 cues; señales {'conceptual': 1}; evidencia `00:02:18.740`
+- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2  — 27 cues; señales {}; evidencia `00:06:46.995`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 1875 cues; señales {'conceptual': 38, 'examples': 35, 'variants': 27, 'depth': 3, 'contradiction_signals': 10, 'exercises': 6}; evidencia `00:00:00.290`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 3 cues; señales {}; evidencia `00:46:07.630`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 107 cues; señales {}; evidencia `00:05:16.500`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 40 cues; señales {'examples': 1}; evidencia `00:22:15.549`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 178 cues; señales {'conceptual': 3, 'contradiction_signals': 2, 'examples': 1}; evidencia `00:12:28.480`
+- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2  — 15 cues; señales {'conceptual': 1}; evidencia `00:03:59.100`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 12 cues; señales {}; evidencia `00:05:16.240`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 5383 cues; señales {'conceptual': 84, 'errors': 19, 'variants': 58, 'examples': 62, 'depth': 9, 'contradiction_signals': 30, 'exercises': 11}; evidencia `00:00:02.160`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 8 cues; señales {}; evidencia `00:01:21.649`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 112 cues; señales {'examples': 3, 'conceptual': 1}; evidencia `00:04:18.690`
+- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74)  — 20 cues; señales {'depth': 1}; evidencia `00:05:43.600`
+- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche)  — 3 cues; señales {}; evidencia `01:15:43.920`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 5 cues; señales {}; evidencia `01:47:01.360`
+- `i0Y5weUKznw` — Clase de consulta Parte 2⧸2 (2do parcial)  — 58 cues; señales {'exercises': 3}; evidencia `00:00:10.400`
+- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria  — 2157 cues; señales {'examples': 36, 'errors': 6, 'variants': 28, 'conceptual': 33, 'contradiction_signals': 6, 'exercises': 9}; evidencia `00:00:00.000`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 18 cues; señales {}; evidencia `00:02:26.800`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 132 cues; señales {'examples': 1, 'conceptual': 6}; evidencia `00:03:42.200`
+- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2  — 3101 cues; señales {'exercises': 61, 'conceptual': 45, 'variants': 109, 'examples': 30, 'depth': 2, 'contradiction_signals': 22, 'errors': 2}; evidencia `00:00:01.480`
+- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5)  — 112 cues; señales {'conceptual': 2}; evidencia `00:04:15.960`
+- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2  — 3 cues; señales {}; evidencia `00:47:11.720`
+- `kfIphrBYIBg` — Clase 13 - Parte 2⧸2 - Práctica de FS  — 17 cues; señales {'exercises': 1}; evidencia `00:12:44.449`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 7 cues; señales {}; evidencia `00:04:29.650`
+- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3  — 20 cues; señales {'conceptual': 1}; evidencia `00:07:45.050`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 6625 cues; señales {'exercises': 15, 'conceptual': 126, 'examples': 114, 'contradiction_signals': 48, 'errors': 29, 'variants': 120, 'depth': 2}; evidencia `00:00:00.160`
+- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3  — 12 cues; señales {'contradiction_signals': 1}; evidencia `00:07:02.610`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 24 cues; señales {'examples': 4}; evidencia `00:02:08.000`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 41 cues; señales {'errors': 1}; evidencia `00:09:08.720`
+- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5)  — 20 cues; señales {'contradiction_signals': 3}; evidencia `00:00:38.230`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 45 cues; señales {'errors': 5, 'variants': 2}; evidencia `00:03:43.159`
+- `owutx0LRIe0` — Práctica de Memoria 1⧸2  — 1199 cues; señales {'exercises': 20, 'variants': 39, 'examples': 17, 'conceptual': 24, 'contradiction_signals': 2, 'errors': 8, 'clarifications': 4}; evidencia `00:00:00.359`
+- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche  — 3 cues; señales {'exercises': 1}; evidencia `00:25:01.000`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 199 cues; señales {'examples': 5, 'conceptual': 10, 'variants': 4}; evidencia `00:02:51.620`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 9 cues; señales {}; evidencia `00:42:44.280`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 15 cues; señales {}; evidencia `00:41:03.859`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 99 cues; señales {'conceptual': 2, 'contradiction_signals': 1, 'variants': 2}; evidencia `00:00:58.440`
+- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5  — 23 cues; señales {'examples': 1}; evidencia `00:00:53.520`
+- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2  — 2393 cues; señales {'conceptual': 74, 'examples': 44, 'variants': 17, 'errors': 5, 'exercises': 3, 'contradiction_signals': 14}; evidencia `00:00:00.000`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 4055 cues; señales {'examples': 85, 'variants': 62, 'conceptual': 75, 'depth': 6, 'contradiction_signals': 34, 'errors': 13, 'exercises': 34}; evidencia `00:00:01.730`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 114 cues; señales {'conceptual': 7}; evidencia `00:03:42.620`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 109 cues; señales {'conceptual': 3, 'examples': 1}; evidencia `00:01:49.920`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 51 cues; señales {'variants': 1, 'conceptual': 1}; evidencia `00:05:25.199`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 22 cues; señales {'conceptual': 2}; evidencia `00:12:00.930`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 29 cues; señales {'examples': 3}; evidencia `00:12:04.200`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 61 cues; señales {'conceptual': 1, 'examples': 3, 'variants': 1}; evidencia `00:07:45.120`
+- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche)  — 10 cues; señales {}; evidencia `00:03:55.879`
+- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3  — 12 cues; señales {'exercises': 1}; evidencia `00:16:29.310`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 104 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:04:43.000`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 83 cues; señales {'examples': 3, 'conceptual': 2}; evidencia `00:01:55.080`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 15 cues; señales {}; evidencia `00:00:54.800`
+- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche)  — 4033 cues; señales {'conceptual': 62, 'examples': 43, 'contradiction_signals': 18, 'errors': 11, 'variants': 48, 'clarifications': 3, 'exercises': 4}; evidencia `00:00:01.200`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 34 cues; señales {'conceptual': 3}; evidencia `00:17:32.200`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 55 cues; señales {'conceptual': 2}; evidencia `00:00:38.159`
+- `wp-vhZC9p3c` — Clase 11 - Parte 3⧸3 - Filesystem (3⧸5)  — 19 cues; señales {}; evidencia `00:05:13.840`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 60 cues; señales {'conceptual': 4, 'contradiction_signals': 1, 'exercises': 1}; evidencia `00:11:31.880`
+- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3  — 68 cues; señales {}; evidencia `00:04:01.500`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 15 cues; señales {}; evidencia `00:05:20.409`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 37 cues; señales {'errors': 3, 'conceptual': 5}; evidencia `00:00:51.420`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 2458 cues; señales {'variants': 38, 'examples': 31, 'conceptual': 34, 'errors': 6, 'contradiction_signals': 16, 'exercises': 17, 'clarifications': 3, 'depth': 3}; evidencia `00:00:00.000`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 39 cues; señales {'depth': 1, 'conceptual': 1, 'examples': 1}; evidencia `00:06:31.990`
 
-### `conceptos` — 1 videos
-- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW 
+### `memoria_virtual` — 99 videos, 40857 cues coincidentes
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 42 cues; señales {'examples': 1, 'conceptual': 3}; evidencia `01:21:38.629`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 4160 cues; señales {'conceptual': 90, 'variants': 42, 'examples': 82, 'errors': 56, 'contradiction_signals': 36, 'depth': 6, 'exercises': 23}; evidencia `00:00:02.889`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 45 cues; señales {'examples': 1, 'contradiction_signals': 2}; evidencia `00:00:15.509`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 3 cues; señales {}; evidencia `01:36:12.719`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 3 cues; señales {}; evidencia `00:14:45.520`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 2 cues; señales {}; evidencia `02:27:10.849`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 3 cues; señales {}; evidencia `00:58:35.839`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 23 cues; señales {'conceptual': 3, 'contradiction_signals': 2, 'examples': 1}; evidencia `02:36:50.399`
+- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual  — 1673 cues; señales {'contradiction_signals': 11, 'conceptual': 16, 'examples': 44, 'variants': 50, 'errors': 6, 'exercises': 12}; evidencia `00:00:02.879`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 3 cues; señales {'conceptual': 1}; evidencia `00:25:14.070`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 3447 cues; señales {'conceptual': 52, 'variants': 22, 'examples': 44, 'contradiction_signals': 33, 'depth': 5, 'errors': 23, 'clarifications': 1}; evidencia `00:00:02.440`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 8 cues; señales {}; evidencia `01:04:03.920`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 4815 cues; señales {'conceptual': 104, 'examples': 42, 'variants': 69, 'contradiction_signals': 21, 'exercises': 6, 'depth': 3, 'errors': 10, 'clarifications': 3}; evidencia `00:00:00.480`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 8 cues; señales {'conceptual': 1}; evidencia `01:17:54.409`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 48 cues; señales {'conceptual': 2, 'contradiction_signals': 1, 'examples': 2}; evidencia `00:01:40.590`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 1913 cues; señales {'exercises': 41, 'examples': 41, 'conceptual': 27, 'contradiction_signals': 13, 'errors': 10, 'variants': 23, 'depth': 5, 'clarifications': 11}; evidencia `00:00:00.000`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 3 cues; señales {}; evidencia `01:26:03.159`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 2 cues; señales {}; evidencia `00:27:25.390`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 88 cues; señales {'conceptual': 4, 'depth': 1, 'variants': 5, 'examples': 1}; evidencia `00:08:19.510`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 3 cues; señales {}; evidencia `01:25:57.000`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 8305 cues; señales {'conceptual': 210, 'examples': 196, 'depth': 2, 'variants': 181, 'contradiction_signals': 64, 'errors': 18, 'exercises': 38, 'clarifications': 6}; evidencia `00:00:05.879`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 11 cues; señales {}; evidencia `00:19:34.220`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 6 cues; señales {'examples': 1}; evidencia `00:50:00.890`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 9 cues; señales {}; evidencia `00:27:54.299`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 3 cues; señales {'examples': 1}; evidencia `00:21:53.200`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 25 cues; señales {'errors': 1, 'variants': 3, 'contradiction_signals': 2}; evidencia `00:04:32.790`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 7 cues; señales {}; evidencia `00:56:44.870`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 58 cues; señales {'errors': 1, 'conceptual': 2}; evidencia `02:11:30.480`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 3 cues; señales {}; evidencia `01:22:37.800`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 2501 cues; señales {'conceptual': 56, 'contradiction_signals': 20, 'examples': 53, 'errors': 6, 'clarifications': 10, 'exercises': 12, 'variants': 59}; evidencia `00:00:03.120`
+- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2  — 6 cues; señales {}; evidencia `00:00:27.589`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 6 cues; señales {'conceptual': 2}; evidencia `00:02:04.050`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 2 cues; señales {}; evidencia `02:18:55.150`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 3 cues; señales {}; evidencia `00:01:31.110`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 119 cues; señales {'variants': 2, 'contradiction_signals': 2, 'examples': 3}; evidencia `00:22:41.039`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 3 cues; señales {}; evidencia `00:11:44.840`
+- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5  — 25 cues; señales {}; evidencia `00:17:10.090`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 3 cues; señales {}; evidencia `00:36:22.760`
+- `OIECdz6ANfE` — Clase 7 - Memoria 2⧸2  — 57 cues; señales {'examples': 1}; evidencia `00:16:31.620`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 3 cues; señales {'conceptual': 1}; evidencia `01:50:44.639`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 4 cues; señales {'conceptual': 1}; evidencia `00:26:05.360`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 3781 cues; señales {'variants': 70, 'conceptual': 75, 'examples': 58, 'contradiction_signals': 42, 'errors': 18, 'exercises': 6, 'clarifications': 1}; evidencia `00:00:02.020`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 87 cues; señales {'conceptual': 4}; evidencia `01:39:42.760`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 32 cues; señales {'conceptual': 3}; evidencia `00:25:02.007`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 12 cues; señales {}; evidencia `00:53:51.269`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 70 cues; señales {'conceptual': 1}; evidencia `00:46:34.099`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 2 cues; señales {}; evidencia `02:18:55.009`
+- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4  — 64 cues; señales {'conceptual': 1, 'examples': 5}; evidencia `00:10:44.190`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 13 cues; señales {'conceptual': 1}; evidencia `02:33:27.260`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 5 cues; señales {'conceptual': 1}; evidencia `00:07:25.400`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 4 cues; señales {}; evidencia `01:23:18.460`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 11 cues; señales {}; evidencia `00:14:42.870`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 10 cues; señales {}; evidencia `00:34:36.740`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 87 cues; señales {'conceptual': 1, 'examples': 3, 'variants': 3}; evidencia `00:58:43.250`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 12 cues; señales {'variants': 1}; evidencia `00:26:05.399`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 13 cues; señales {}; evidencia `00:15:03.429`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 4 cues; señales {}; evidencia `00:05:41.950`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 7 cues; señales {'examples': 2}; evidencia `01:19:59.650`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 12 cues; señales {}; evidencia `01:42:02.160`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 76 cues; señales {'examples': 1}; evidencia `00:13:36.320`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 17 cues; señales {'examples': 2, 'errors': 1}; evidencia `00:34:12.450`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 2 cues; señales {}; evidencia `00:39:07.829`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 5359 cues; señales {'variants': 72, 'examples': 74, 'conceptual': 98, 'contradiction_signals': 53, 'clarifications': 6, 'exercises': 39, 'depth': 6, 'errors': 22}; evidencia `00:00:02.230`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 270 cues; señales {'examples': 7, 'conceptual': 2, 'variants': 4, 'errors': 1, 'exercises': 1}; evidencia `01:30:10.960`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 9 cues; señales {}; evidencia `00:47:07.550`
+- `dWb1JP_9D0o` — Clase Planificacion  — 12 cues; señales {}; evidencia `00:11:09.839`
+- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2  — 3 cues; señales {}; evidencia `00:46:21.321`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 1875 cues; señales {'conceptual': 38, 'examples': 35, 'variants': 27, 'depth': 3, 'contradiction_signals': 10, 'exercises': 6}; evidencia `00:00:00.290`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 8 cues; señales {}; evidencia `01:04:31.310`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 22 cues; señales {}; evidencia `00:12:23.240`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 8 cues; señales {'examples': 3}; evidencia `00:14:17.040`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 77 cues; señales {'conceptual': 2, 'examples': 2}; evidencia `00:00:53.870`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 3 cues; señales {}; evidencia `00:35:48.250`
+- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74)  — 2 cues; señales {}; evidencia `00:06:46.390`
+- `i0Y5weUKznw` — Clase de consulta Parte 2⧸2 (2do parcial)  — 149 cues; señales {'examples': 2, 'clarifications': 1, 'variants': 1, 'conceptual': 1, 'exercises': 1, 'contradiction_signals': 1}; evidencia `00:00:24.600`
+- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria  — 15 cues; señales {'examples': 2}; evidencia `00:00:24.600`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 51 cues; señales {'conceptual': 4, 'exercises': 1, 'variants': 3}; evidencia `01:12:55.830`
+- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2  — 412 cues; señales {'examples': 6, 'variants': 11, 'contradiction_signals': 7, 'conceptual': 2}; evidencia `00:00:52.719`
+- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5)  — 6 cues; señales {}; evidencia `01:15:47.109`
+- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3  — 4 cues; señales {}; evidencia `00:23:32.450`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 191 cues; señales {'variants': 5, 'examples': 3, 'conceptual': 1}; evidencia `00:01:23.590`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 9 cues; señales {'conceptual': 1}; evidencia `00:18:04.840`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 4 cues; señales {}; evidencia `01:50:52.229`
+- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5)  — 6 cues; señales {}; evidencia `00:16:56.240`
+- `owutx0LRIe0` — Práctica de Memoria 1⧸2  — 87 cues; señales {'conceptual': 2, 'variants': 5, 'examples': 1}; evidencia `00:01:27.830`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 6 cues; señales {}; evidencia `00:08:21.010`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 3 cues; señales {'examples': 3}; evidencia `00:19:12.150`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 176 cues; señales {'contradiction_signals': 2, 'variants': 5, 'examples': 5, 'exercises': 1, 'conceptual': 4, 'clarifications': 1, 'errors': 1}; evidencia `00:05:13.450`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 113 cues; señales {'examples': 6, 'contradiction_signals': 2, 'conceptual': 1, 'variants': 1, 'exercises': 1}; evidencia `01:17:35.759`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 3 cues; señales {}; evidencia `00:14:26.360`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 3 cues; señales {}; evidencia `00:49:30.400`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 29 cues; señales {'variants': 1, 'conceptual': 2, 'contradiction_signals': 1}; evidencia `00:38:07.790`
+- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3  — 3 cues; señales {}; evidencia `00:00:12.480`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 21 cues; señales {}; evidencia `00:51:00.640`
+- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche)  — 33 cues; señales {'examples': 3, 'variants': 1}; evidencia `00:00:59.390`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 3 cues; señales {'contradiction_signals': 1}; evidencia `01:40:24.210`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 4 cues; señales {'conceptual': 2}; evidencia `00:12:54.310`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 3 cues; señales {}; evidencia `00:26:44.110`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 103 cues; señales {'examples': 4, 'conceptual': 2}; evidencia `00:00:15.019`
 
-### `concurrencia` — 14 videos
-- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2 
-- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2 
-- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3 
-- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2 
-- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2 
-- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3 
-- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3 
-- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3) 
-- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3) 
-- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3) 
-- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche) 
-- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2 
-- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2 
-- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8) 
+### `planificacion` — 125 videos, 84913 cues coincidentes
+- `-aRKhRFDgTQ` — Clase de consulta 1⧸2  — 6 cues; señales {}; evidencia `00:28:12.110`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 3 cues; señales {}; evidencia `01:03:13.840`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 12 cues; señales {'examples': 1}; evidencia `00:38:56.260`
+- `14lry8hCRVQ` — Clase Deadlock  — 20 cues; señales {'examples': 2, 'variants': 8}; evidencia `00:35:31.200`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 70 cues; señales {'contradiction_signals': 3, 'examples': 1, 'exercises': 4}; evidencia `00:00:58.120`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 22 cues; señales {'examples': 3}; evidencia `00:26:26.640`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 6 cues; señales {}; evidencia `01:47:43.880`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 24 cues; señales {'conceptual': 3, 'contradiction_signals': 1}; evidencia `00:27:14.220`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 123 cues; señales {'conceptual': 4, 'exercises': 3, 'variants': 3}; evidencia `00:00:06.510`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 5 cues; señales {}; evidencia `00:05:58.039`
+- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual  — 3 cues; señales {}; evidencia `00:14:57.629`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 22 cues; señales {'conceptual': 3}; evidencia `00:42:27.840`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 3 cues; señales {}; evidencia `00:33:58.760`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 3 cues; señales {}; evidencia `00:06:39.880`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 6 cues; señales {}; evidencia `00:22:10.060`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 3 cues; señales {}; evidencia `00:36:18.560`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 7 cues; señales {'exercises': 3}; evidencia `00:11:24.960`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 25 cues; señales {}; evidencia `00:18:02.440`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 12 cues; señales {}; evidencia `00:42:14.160`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 3 cues; señales {}; evidencia `00:05:39.960`
+- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche)  — 1855 cues; señales {'examples': 59, 'contradiction_signals': 21, 'conceptual': 40, 'errors': 9, 'variants': 8}; evidencia `00:00:02.120`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 35 cues; señales {'errors': 1, 'variants': 1}; evidencia `00:00:21.449`
+- `CDfk40yh8tw` — Clase de consulta Parte 1⧸2  — 5 cues; señales {}; evidencia `00:40:43.520`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 3 cues; señales {'examples': 1}; evidencia `01:08:44.000`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 15 cues; señales {'conceptual': 1}; evidencia `00:45:49.200`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 9 cues; señales {}; evidencia `00:04:49.399`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 3 cues; señales {}; evidencia `00:10:05.440`
+- `FjrDG-uG8co` — Clase Hilos  — 56 cues; señales {'conceptual': 1, 'variants': 2, 'exercises': 6, 'errors': 4}; evidencia `00:00:31.679`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 4263 cues; señales {'conceptual': 68, 'depth': 8, 'variants': 92, 'contradiction_signals': 12, 'examples': 83, 'clarifications': 6, 'exercises': 16, 'errors': 6}; evidencia `00:00:02.440`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 6 cues; señales {}; evidencia `01:19:29.480`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 16 cues; señales {}; evidencia `00:36:34.839`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 3 cues; señales {}; evidencia `01:11:04.139`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 3 cues; señales {}; evidencia `00:28:48.519`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 36 cues; señales {'examples': 5, 'conceptual': 1}; evidencia `00:00:15.519`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 12 cues; señales {'variants': 1}; evidencia `00:22:16.179`
+- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3)  — 2605 cues; señales {'conceptual': 69, 'examples': 59, 'errors': 4, 'contradiction_signals': 26, 'exercises': 27, 'variants': 28}; evidencia `00:00:00.000`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 8 cues; señales {}; evidencia `00:01:53.030`
+- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2  — 9 cues; señales {'examples': 1}; evidencia `00:35:44.000`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 18 cues; señales {'examples': 1}; evidencia `00:02:52.890`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 5 cues; señales {}; evidencia `00:00:03.830`
+- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2  — 57 cues; señales {'variants': 8, 'conceptual': 2, 'examples': 3}; evidencia `00:00:05.340`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 2773 cues; señales {'conceptual': 72, 'variants': 26, 'examples': 72, 'errors': 19, 'exercises': 9, 'contradiction_signals': 26}; evidencia `00:00:02.199`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 58 cues; señales {'conceptual': 1}; evidencia `00:00:25.800`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 3033 cues; señales {'examples': 63, 'errors': 18, 'conceptual': 64, 'variants': 74, 'contradiction_signals': 20, 'depth': 3, 'exercises': 26}; evidencia `00:00:02.280`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 3050 cues; señales {'examples': 72, 'depth': 5, 'variants': 26, 'conceptual': 79, 'contradiction_signals': 20, 'errors': 9, 'exercises': 6, 'clarifications': 2}; evidencia `00:00:01.880`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 8589 cues; señales {'conceptual': 146, 'examples': 193, 'variants': 190, 'exercises': 81, 'contradiction_signals': 44, 'errors': 30, 'clarifications': 13}; evidencia `00:00:06.040`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 153 cues; señales {'contradiction_signals': 2, 'examples': 6, 'variants': 5, 'conceptual': 3}; evidencia `00:16:03.040`
+- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche)  — 2791 cues; señales {'exercises': 24, 'variants': 70, 'conceptual': 29, 'contradiction_signals': 20, 'examples': 62, 'errors': 19, 'depth': 3}; evidencia `00:00:01.719`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 15 cues; señales {'examples': 1, 'exercises': 3}; evidencia `00:20:22.510`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 10745 cues; señales {'conceptual': 238, 'variants': 324, 'examples': 180, 'exercises': 41, 'contradiction_signals': 66, 'errors': 37, 'clarifications': 36, 'depth': 11}; evidencia `00:00:00.160`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 2033 cues; señales {'contradiction_signals': 18, 'conceptual': 41, 'examples': 54, 'exercises': 23, 'variants': 45, 'errors': 1, 'clarifications': 9, 'depth': 3}; evidencia `00:00:00.000`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 3 cues; señales {}; evidencia `00:06:52.800`
+- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8)  — 3 cues; señales {}; evidencia `00:37:43.120`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 13 cues; señales {'variants': 4}; evidencia `00:14:36.769`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 14 cues; señales {'exercises': 3}; evidencia `00:57:16.629`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 3 cues; señales {}; evidencia `00:29:59.489`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 6 cues; señales {'examples': 3}; evidencia `01:02:56.079`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 20 cues; señales {'conceptual': 1}; evidencia `00:30:04.060`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 38 cues; señales {'examples': 4, 'conceptual': 1}; evidencia `00:00:15.780`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 26 cues; señales {'examples': 4}; evidencia `00:09:54.680`
+- `T605piYjd-4` — Clase 3 - Procesos 2⧸2  — 140 cues; señales {'examples': 2, 'variants': 6, 'contradiction_signals': 3}; evidencia `00:00:06.790`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 3573 cues; señales {'conceptual': 51, 'variants': 88, 'examples': 100, 'contradiction_signals': 14, 'errors': 19, 'exercises': 43, 'depth': 2, 'clarifications': 6}; evidencia `00:00:08.350`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 6 cues; señales {}; evidencia `00:36:16.640`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 3 cues; señales {}; evidencia `00:38:34.800`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 7 cues; señales {}; evidencia `00:53:52.529`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 15 cues; señales {'examples': 2}; evidencia `00:10:34.519`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 6 cues; señales {}; evidencia `00:12:09.440`
+- `Vn31xbbmE4o` — Clase Deadlock  — 14 cues; señales {}; evidencia `01:48:24.739`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 12 cues; señales {'exercises': 1, 'conceptual': 1}; evidencia `00:13:48.120`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 4 cues; señales {}; evidencia `01:05:32.820`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 38 cues; señales {'conceptual': 1, 'variants': 1}; evidencia `00:03:32.700`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 47 cues; señales {'variants': 4, 'conceptual': 2, 'contradiction_signals': 3}; evidencia `00:14:29.190`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 21 cues; señales {'errors': 1, 'exercises': 3}; evidencia `00:16:23.319`
+- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3  — 52 cues; señales {'conceptual': 2, 'variants': 4}; evidencia `00:03:49.610`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 131 cues; señales {'conceptual': 9, 'variants': 1}; evidencia `00:00:50.840`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 5 cues; señales {}; evidencia `00:09:40.000`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 3 cues; señales {}; evidencia `00:07:03.480`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 7 cues; señales {}; evidencia `00:01:43.030`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 3 cues; señales {}; evidencia `00:36:09.200`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 8 cues; señales {'examples': 2}; evidencia `00:44:05.260`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 1 cues; señales {'examples': 1}; evidencia `00:04:01.239`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 3 cues; señales {}; evidencia `01:17:51.810`
+- `dWb1JP_9D0o` — Clase Planificacion  — 6923 cues; señales {'conceptual': 130, 'examples': 181, 'variants': 279, 'exercises': 44, 'contradiction_signals': 38, 'errors': 24, 'clarifications': 9}; evidencia `00:00:03.860`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 9 cues; señales {}; evidencia `00:16:56.440`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 7 cues; señales {'conceptual': 1}; evidencia `00:00:30.160`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 41 cues; señales {}; evidencia `00:00:45.000`
+- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2  — 1933 cues; señales {'depth': 3, 'variants': 12, 'conceptual': 33, 'examples': 38, 'contradiction_signals': 12, 'clarifications': 5}; evidencia `00:00:03.000`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 292 cues; señales {'conceptual': 10, 'errors': 1, 'examples': 1, 'exercises': 1}; evidencia `00:23:39.520`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 3 cues; señales {}; evidencia `00:07:53.200`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 11 cues; señales {'exercises': 3}; evidencia `00:14:59.010`
+- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche)  — 5267 cues; señales {'conceptual': 117, 'depth': 6, 'examples': 238, 'variants': 232, 'exercises': 33, 'contradiction_signals': 48, 'errors': 21, 'clarifications': 13}; evidencia `00:00:04.440`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 30 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:02:38.560`
+- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3  — 1631 cues; señales {'conceptual': 39, 'variants': 53, 'exercises': 25, 'contradiction_signals': 4, 'examples': 10, 'errors': 7}; evidencia `00:00:00.070`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 5 cues; señales {}; evidencia `00:26:09.710`
+- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2  — 6 cues; señales {}; evidencia `00:00:36.840`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 9 cues; señales {}; evidencia `00:19:31.630`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 9 cues; señales {'exercises': 1}; evidencia `00:00:36.520`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 20 cues; señales {}; evidencia `00:54:27.599`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 84 cues; señales {'conceptual': 4, 'depth': 3, 'exercises': 2}; evidencia `00:00:09.160`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 3 cues; señales {}; evidencia `00:10:36.440`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 68 cues; señales {'examples': 2, 'depth': 1, 'errors': 3}; evidencia `00:00:41.440`
+- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche  — 3263 cues; señales {'examples': 79, 'exercises': 29, 'conceptual': 59, 'variants': 106, 'contradiction_signals': 18, 'errors': 10}; evidencia `00:00:01.960`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 13 cues; señales {}; evidencia `00:05:41.690`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 32 cues; señales {'conceptual': 2, 'variants': 1, 'clarifications': 1, 'exercises': 1}; evidencia `00:00:10.000`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 46 cues; señales {'exercises': 1}; evidencia `00:01:49.909`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 5 cues; señales {}; evidencia `00:03:47.760`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 1 cues; señales {}; evidencia `00:59:22.339`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 24 cues; señales {}; evidencia `00:10:57.399`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 207 cues; señales {'contradiction_signals': 2, 'examples': 3, 'exercises': 1, 'conceptual': 4, 'errors': 1}; evidencia `00:39:32.359`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 3 cues; señales {}; evidencia `01:38:27.620`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 232 cues; señales {'exercises': 1, 'variants': 3, 'contradiction_signals': 3, 'conceptual': 3}; evidencia `00:00:06.190`
+- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3  — 1461 cues; señales {'exercises': 22, 'examples': 12, 'conceptual': 21, 'variants': 66, 'contradiction_signals': 10, 'clarifications': 6, 'errors': 2, 'depth': 2}; evidencia `00:00:00.000`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 1 cues; señales {}; evidencia `00:40:42.109`
+- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche)  — 3461 cues; señales {'conceptual': 85, 'examples': 32, 'depth': 8, 'exercises': 28, 'variants': 73, 'contradiction_signals': 36, 'clarifications': 3, 'errors': 14}; evidencia `00:00:00.920`
+- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips  — 12 cues; señales {'examples': 1, 'conceptual': 1}; evidencia `00:01:41.640`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 3 cues; señales {}; evidencia `00:04:33.600`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 25 cues; señales {}; evidencia `00:19:04.159`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 18 cues; señales {'errors': 2}; evidencia `00:06:26.560`
+- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3  — 2903 cues; señales {'exercises': 19, 'variants': 83, 'conceptual': 52, 'contradiction_signals': 14, 'errors': 21, 'clarifications': 4}; evidencia `00:00:00.000`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 1 cues; señales {}; evidencia `01:06:17.850`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 50 cues; señales {'variants': 1}; evidencia `00:01:19.040`
+- `wQTPd31WrM0` — Clase 3 - Planificacion 3⧸3  — 5349 cues; señales {'examples': 82, 'variants': 90, 'conceptual': 152, 'contradiction_signals': 26, 'errors': 29, 'exercises': 29, 'depth': 3}; evidencia `00:00:03.000`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 4547 cues; señales {'examples': 95, 'conceptual': 134, 'variants': 79, 'exercises': 39, 'contradiction_signals': 31, 'errors': 21, 'clarifications': 2, 'depth': 3}; evidencia `00:00:00.000`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 2 cues; señales {}; evidencia `00:05:28.580`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 38 cues; señales {'examples': 1, 'contradiction_signals': 2}; evidencia `00:03:49.890`
 
-### `consejos` — 1 videos
-- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips 
+### `procesos` — 183 videos, 122758 cues coincidentes
+- `-aRKhRFDgTQ` — Clase de consulta 1⧸2  — 176 cues; señales {'conceptual': 1, 'examples': 7, 'errors': 1, 'variants': 7}; evidencia `00:00:45.909`
+- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes)  — 188 cues; señales {'variants': 5, 'conceptual': 2, 'examples': 3}; evidencia `00:00:27.359`
+- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4  — 427 cues; señales {'examples': 10, 'conceptual': 4, 'variants': 3, 'contradiction_signals': 1}; evidencia `00:01:39.140`
+- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3  — 4355 cues; señales {'conceptual': 95, 'errors': 12, 'variants': 92, 'examples': 118, 'contradiction_signals': 20, 'exercises': 4}; evidencia `00:00:00.000`
+- `14lry8hCRVQ` — Clase Deadlock  — 497 cues; señales {'conceptual': 3, 'variants': 10, 'examples': 8, 'contradiction_signals': 2, 'errors': 3}; evidencia `00:00:21.779`
+- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche)  — 289 cues; señales {'contradiction_signals': 1, 'errors': 1, 'examples': 10, 'variants': 1, 'conceptual': 1}; evidencia `00:00:43.120`
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 454 cues; señales {'examples': 10, 'conceptual': 5, 'variants': 1, 'contradiction_signals': 4, 'errors': 2}; evidencia `00:00:39.879`
+- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche)  — 12 cues; señales {}; evidencia `00:04:04.319`
+- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2)  — 258 cues; señales {'conceptual': 2, 'examples': 3}; evidencia `00:00:19.120`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 414 cues; señales {'variants': 15, 'examples': 5, 'contradiction_signals': 2, 'conceptual': 5}; evidencia `00:00:26.119`
+- `3AcyLlIHGNQ` — Clase Procesos 1C2023  — 8055 cues; señales {'conceptual': 235, 'examples': 135, 'clarifications': 9, 'variants': 126, 'contradiction_signals': 79, 'errors': 37, 'depth': 10, 'exercises': 3}; evidencia `00:00:02.060`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 103 cues; señales {'conceptual': 5, 'variants': 4}; evidencia `00:03:32.920`
+- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche)  — 167 cues; señales {'conceptual': 3, 'errors': 1}; evidencia `00:07:27.160`
+- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual  — 89 cues; señales {'conceptual': 1, 'variants': 1}; evidencia `00:00:34.660`
+- `5b09raDZDJ8` — Clase 4 - Hilos  — 315 cues; señales {'examples': 7, 'contradiction_signals': 2, 'variants': 1, 'errors': 2, 'conceptual': 7}; evidencia `00:00:30.090`
+- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2  — 165 cues; señales {'variants': 2, 'errors': 3, 'examples': 9, 'conceptual': 1}; evidencia `00:01:23.159`
+- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche)  — 4516 cues; señales {'examples': 63, 'conceptual': 112, 'variants': 58, 'contradiction_signals': 40, 'errors': 50, 'exercises': 27, 'depth': 2, 'clarifications': 3}; evidencia `00:00:01.880`
+- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2  — 377 cues; señales {'examples': 2, 'conceptual': 5, 'variants': 6, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:00:38.850`
+- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1)  — 227 cues; señales {'examples': 4, 'conceptual': 12, 'variants': 6, 'errors': 1}; evidencia `00:01:46.920`
+- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual  — 426 cues; señales {'variants': 6, 'errors': 3, 'contradiction_signals': 1, 'conceptual': 6}; evidencia `00:00:14.870`
+- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5  — 134 cues; señales {'contradiction_signals': 1, 'conceptual': 2, 'variants': 3}; evidencia `00:00:36.340`
+- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria  — 201 cues; señales {'conceptual': 3}; evidencia `00:00:44.680`
+- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2  — 130 cues; señales {'examples': 1, 'exercises': 2}; evidencia `00:00:30.090`
+- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte)  — 6701 cues; señales {'conceptual': 146, 'errors': 34, 'contradiction_signals': 46, 'examples': 111, 'variants': 76, 'depth': 3, 'clarifications': 1, 'exercises': 3}; evidencia `00:00:00.000`
+- `9kAuaPow_LY` — Clase filesystem (parte 1)  — 232 cues; señales {'examples': 5, 'variants': 9, 'conceptual': 7, 'contradiction_signals': 4}; evidencia `00:29:03.960`
+- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3  — 4013 cues; señales {'conceptual': 102, 'variants': 29, 'examples': 91, 'contradiction_signals': 28, 'exercises': 9, 'errors': 8, 'depth': 5}; evidencia `00:00:02.840`
+- `ACjVM3iZ88Y` — Clase Memoria Fisica  — 446 cues; señales {'conceptual': 9, 'examples': 8, 'variants': 5, 'clarifications': 1, 'contradiction_signals': 2}; evidencia `00:01:34.500`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 36 cues; señales {'examples': 3}; evidencia `00:12:33.400`
+- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche)  — 315 cues; señales {'conceptual': 7, 'contradiction_signals': 1, 'examples': 10, 'variants': 3}; evidencia `00:00:27.439`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 3481 cues; señales {'conceptual': 117, 'examples': 71, 'errors': 23, 'contradiction_signals': 37, 'variants': 64, 'exercises': 27, 'depth': 6, 'clarifications': 9}; evidencia `00:00:03.879`
+- `CDfk40yh8tw` — Clase de consulta Parte 1⧸2  — 145 cues; señales {'variants': 4, 'errors': 1}; evidencia `00:02:09.800`
+- `CFeuQm91Gho` — Clase Deadlock (jueves noche)  — 440 cues; señales {'examples': 4, 'conceptual': 3, 'variants': 3, 'contradiction_signals': 6, 'errors': 4}; evidencia `00:00:11.680`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 384 cues; señales {'examples': 6, 'variants': 15, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:01:16.119`
+- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche)  — 862 cues; señales {'examples': 20, 'conceptual': 15, 'variants': 11, 'contradiction_signals': 3}; evidencia `00:02:02.350`
+- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3  — 51 cues; señales {'examples': 5}; evidencia `00:27:13.150`
+- `EOPSoI2dU8s` — Clase 7 - Parte 1⧸2 - Concurrencia (2⧸3)  — 172 cues; señales {'variants': 10, 'examples': 3, 'contradiction_signals': 2, 'conceptual': 1}; evidencia `00:01:27.939`
+- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4  — 237 cues; señales {'conceptual': 6, 'exercises': 2, 'examples': 3, 'variants': 1}; evidencia `00:00:48.000`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 119 cues; señales {'conceptual': 4, 'variants': 3, 'examples': 3, 'exercises': 3}; evidencia `00:04:15.360`
+- `FjrDG-uG8co` — Clase Hilos  — 459 cues; señales {'conceptual': 8, 'exercises': 1, 'contradiction_signals': 8, 'examples': 8, 'variants': 16}; evidencia `00:00:47.879`
+- `FtmOI96wPs8` — Clase Filesystem 1⧸2  — 110 cues; señales {'contradiction_signals': 2}; evidencia `00:14:52.740`
+- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche)  — 4263 cues; señales {'conceptual': 68, 'depth': 8, 'variants': 92, 'contradiction_signals': 12, 'examples': 83, 'clarifications': 6, 'exercises': 16, 'errors': 6}; evidencia `00:00:02.440`
+- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial)  — 16 cues; señales {}; evidencia `00:00:58.140`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 425 cues; señales {'examples': 5, 'conceptual': 14, 'variants': 8, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:00:48.079`
+- `HZToO1F865w` — Clase filesystem - Parte 1 (martes)  — 197 cues; señales {'conceptual': 4, 'exercises': 1, 'examples': 1, 'errors': 3}; evidencia `00:04:19.959`
+- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche)  — 473 cues; señales {'conceptual': 10, 'variants': 7, 'contradiction_signals': 2, 'errors': 3}; evidencia `00:00:40.719`
+- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4  — 178 cues; señales {'conceptual': 7, 'examples': 3, 'variants': 1}; evidencia `00:00:25.160`
+- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras  — 6 cues; señales {'contradiction_signals': 2}; evidencia `00:38:09.950`
+- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2  — 200 cues; señales {'examples': 10, 'conceptual': 4, 'errors': 3, 'variants': 1}; evidencia `00:00:58.680`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 18 cues; señales {}; evidencia `00:19:56.530`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 986 cues; señales {'examples': 22, 'variants': 53, 'contradiction_signals': 5, 'clarifications': 1, 'conceptual': 21}; evidencia `00:01:40.079`
+- `JxDKC9NGsIo` — Clase 6 - Parte 2⧸2 - Concurrencia (1⧸3)  — 283 cues; señales {'conceptual': 9, 'examples': 12, 'variants': 3, 'contradiction_signals': 1}; evidencia `00:01:38.640`
+- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3  — 84 cues; señales {'conceptual': 1}; evidencia `00:00:16.900`
+- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3)  — 333 cues; señales {'examples': 10, 'exercises': 2, 'conceptual': 5, 'contradiction_signals': 1, 'variants': 5}; evidencia `00:01:05.659`
+- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial  — 43 cues; señales {'exercises': 1, 'errors': 1}; evidencia `00:08:51.649`
+- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2  — 462 cues; señales {'examples': 12, 'variants': 15, 'contradiction_signals': 4, 'conceptual': 1}; evidencia `00:00:51.760`
+- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2)  — 223 cues; señales {'conceptual': 4, 'variants': 3, 'contradiction_signals': 2, 'depth': 2}; evidencia `00:02:24.000`
+- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche)  — 473 cues; señales {'conceptual': 5, 'variants': 5, 'errors': 3, 'examples': 2}; evidencia `00:00:32.239`
+- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2  — 406 cues; señales {'variants': 15, 'contradiction_signals': 4, 'conceptual': 6, 'examples': 8, 'clarifications': 1, 'exercises': 2}; evidencia `00:00:16.620`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 332 cues; señales {'conceptual': 11, 'variants': 1, 'exercises': 1, 'examples': 6, 'errors': 2, 'contradiction_signals': 6}; evidencia `00:00:39.210`
+- `MV_JQyfJ--o` — Clase 7 - Parte 2⧸2 - Concurrencia (3⧸3)  — 145 cues; señales {'variants': 1, 'examples': 3}; evidencia `00:01:25.720`
+- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5  — 7 cues; señales {}; evidencia `00:22:38.330`
+- `N4QFKdjRKkk` — Clase 6 - Deadlock  — 677 cues; señales {'examples': 14, 'variants': 35, 'errors': 4, 'clarifications': 1, 'conceptual': 2, 'contradiction_signals': 3, 'exercises': 1}; evidencia `00:01:59.900`
+- `NeRuj9vhzqs` — Clase de consulta 2⧸2  — 88 cues; señales {'examples': 1, 'conceptual': 2}; evidencia `00:00:08.920`
+- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3  — 370 cues; señales {'examples': 9, 'contradiction_signals': 2, 'conceptual': 7, 'variants': 19}; evidencia `00:00:46.200`
+- `OIECdz6ANfE` — Clase 7 - Memoria 2⧸2  — 123 cues; señales {'examples': 3, 'variants': 1, 'conceptual': 1, 'errors': 3}; evidencia `00:00:25.720`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 399 cues; señales {'examples': 9, 'variants': 4, 'contradiction_signals': 4, 'conceptual': 6}; evidencia `00:00:53.260`
+- `OOlMirpEvEc` — Clase Planificación (jueves noche)  — 1374 cues; señales {'conceptual': 15, 'variants': 25, 'contradiction_signals': 6, 'examples': 29, 'exercises': 6, 'clarifications': 2}; evidencia `00:00:28.800`
+- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche)  — 921 cues; señales {'depth': 1, 'variants': 33, 'examples': 11, 'contradiction_signals': 18, 'clarifications': 3, 'conceptual': 10, 'exercises': 2, 'errors': 3}; evidencia `00:02:49.480`
+- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche)  — 259 cues; señales {'conceptual': 3, 'variants': 4, 'contradiction_signals': 2, 'examples': 3}; evidencia `00:00:23.000`
+- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4  — 126 cues; señales {'conceptual': 1, 'examples': 1, 'contradiction_signals': 1, 'variants': 3, 'errors': 1}; evidencia `00:02:11.400`
+- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3  — 370 cues; señales {'conceptual': 11, 'examples': 9, 'variants': 3, 'contradiction_signals': 7}; evidencia `00:01:10.400`
+- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche)  — 1480 cues; señales {'variants': 42, 'examples': 26, 'errors': 5, 'conceptual': 20, 'clarifications': 1, 'contradiction_signals': 5, 'depth': 3}; evidencia `00:01:54.719`
+- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3)  — 235 cues; señales {'examples': 5, 'conceptual': 5}; evidencia `00:01:21.200`
+- `QPGcfhPOdiE` — Clase memoria fisica (martes noche)  — 509 cues; señales {'examples': 8, 'variants': 10, 'conceptual': 4, 'errors': 3}; evidencia `00:00:27.199`
+- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8)  — 21 cues; señales {}; evidencia `00:12:14.080`
+- `QrRLuqh-VnE` — Clase 5 - Concurrencia 1⧸2  — 302 cues; señales {'examples': 14, 'variants': 12, 'conceptual': 5, 'errors': 1, 'contradiction_signals': 2}; evidencia `00:01:39.659`
+- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia  — 48 cues; señales {}; evidencia `01:03:27.033`
+- `SFIZSngJjFE` — Clase 5 - Concurrencia 2⧸3  — 515 cues; señales {'variants': 20, 'examples': 4, 'contradiction_signals': 10, 'conceptual': 4}; evidencia `00:00:43.960`
+- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche)  — 386 cues; señales {'conceptual': 11, 'examples': 5, 'variants': 6}; evidencia `00:00:55.399`
+- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica  — 78 cues; señales {'contradiction_signals': 2}; evidencia `00:14:41.540`
+- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2  — 102 cues; señales {'exercises': 1, 'variants': 1, 'conceptual': 1}; evidencia `00:02:29.040`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 951 cues; señales {'examples': 17, 'variants': 52, 'contradiction_signals': 7, 'clarifications': 1, 'conceptual': 14}; evidencia `00:01:40.500`
+- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4  — 106 cues; señales {'examples': 3, 'conceptual': 2}; evidencia `00:00:34.630`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 232 cues; señales {'examples': 4, 'contradiction_signals': 1, 'conceptual': 7, 'variants': 2, 'errors': 3}; evidencia `00:00:59.340`
+- `SzLDl-bTcFo` — Clase Deadlock (martes noche)  — 603 cues; señales {'examples': 38, 'conceptual': 26, 'variants': 10, 'clarifications': 1, 'contradiction_signals': 1, 'errors': 1}; evidencia `00:00:57.120`
+- `T605piYjd-4` — Clase 3 - Procesos 2⧸2  — 2195 cues; señales {'conceptual': 50, 'examples': 77, 'variants': 84, 'contradiction_signals': 24, 'errors': 1, 'clarifications': 12, 'exercises': 5, 'depth': 2}; evidencia `00:00:00.510`
+- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2  — 498 cues; señales {'variants': 9, 'examples': 26, 'errors': 4, 'conceptual': 4}; evidencia `00:00:41.930`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 15 cues; señales {'conceptual': 1}; evidencia `00:18:09.169`
+- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia  — 38 cues; señales {'conceptual': 4, 'variants': 3, 'examples': 1}; evidencia `00:23:05.639`
+- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial  — 170 cues; señales {'variants': 4, 'errors': 1, 'conceptual': 4, 'examples': 5}; evidencia `00:04:13.490`
+- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2  — 440 cues; señales {'variants': 23, 'examples': 12, 'contradiction_signals': 4, 'conceptual': 7, 'exercises': 1, 'errors': 2}; evidencia `00:03:19.599`
+- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74)  — 3 cues; señales {'examples': 3, 'variants': 1}; evidencia `00:29:33.519`
+- `VhYdz3kywnc` — Clase 5 - Concurrencia 2⧸2  — 207 cues; señales {'variants': 8, 'conceptual': 5, 'contradiction_signals': 2, 'clarifications': 1, 'examples': 1}; evidencia `00:00:35.879`
+- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5)  — 71 cues; señales {'conceptual': 3, 'examples': 3}; evidencia `00:04:30.620`
+- `Vn31xbbmE4o` — Clase Deadlock  — 720 cues; señales {'examples': 15, 'variants': 24, 'conceptual': 6, 'errors': 2, 'contradiction_signals': 4, 'exercises': 1}; evidencia `00:02:28.739`
+- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia  — 31 cues; señales {'conceptual': 6, 'examples': 1}; evidencia `00:40:06.980`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 26 cues; señales {'conceptual': 2}; evidencia `00:09:24.000`
+- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3  — 5647 cues; señales {'conceptual': 124, 'variants': 135, 'examples': 134, 'depth': 2, 'contradiction_signals': 34, 'exercises': 6, 'errors': 20, 'clarifications': 4}; evidencia `00:00:02.830`
+- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial  — 217 cues; señales {'conceptual': 5, 'contradiction_signals': 1, 'examples': 4, 'depth': 1}; evidencia `00:00:38.310`
+- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche)  — 250 cues; señales {'variants': 1, 'conceptual': 5, 'errors': 1, 'contradiction_signals': 1, 'examples': 1, 'depth': 3}; evidencia `00:00:06.439`
+- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3  — 2467 cues; señales {'conceptual': 31, 'variants': 30, 'examples': 85, 'contradiction_signals': 12, 'exercises': 1, 'clarifications': 5, 'errors': 3}; evidencia `00:00:00.000`
+- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5  — 59 cues; señales {'conceptual': 1}; evidencia `00:10:16.400`
+- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5)  — 66 cues; señales {'conceptual': 2}; evidencia `00:01:59.530`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 499 cues; señales {'conceptual': 13, 'errors': 7, 'examples': 7, 'clarifications': 2, 'variants': 2}; evidencia `00:00:41.670`
+- `_cZCKUnRwKE` — Práctica de Deadlock 2⧸2  — 154 cues; señales {'conceptual': 5, 'exercises': 3}; evidencia `00:01:33.810`
+- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5  — 23 cues; señales {'contradiction_signals': 4}; evidencia `00:14:58.890`
+- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche)  — 649 cues; señales {'conceptual': 4, 'contradiction_signals': 5, 'errors': 2, 'variants': 6, 'exercises': 3, 'examples': 3}; evidencia `00:00:40.680`
+- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos  — 22 cues; señales {'examples': 4}; evidencia `00:07:03.480`
+- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels  — 62 cues; señales {'conceptual': 2}; evidencia `00:02:06.250`
+- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2  — 573 cues; señales {'errors': 3, 'variants': 3, 'contradiction_signals': 5, 'examples': 4, 'conceptual': 14, 'depth': 1}; evidencia `00:00:53.060`
+- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3  — 1887 cues; señales {'examples': 32, 'depth': 6, 'contradiction_signals': 8, 'conceptual': 42, 'variants': 9, 'errors': 16}; evidencia `00:00:03.820`
+- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2  — 9 cues; señales {}; evidencia `00:04:56.840`
+- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3  — 337 cues; señales {'examples': 8, 'conceptual': 1, 'clarifications': 1, 'contradiction_signals': 2, 'depth': 1, 'exercises': 1}; evidencia `00:02:13.960`
+- `dQP8QdZWzlo` — Clase Memoria fisica  — 909 cues; señales {'examples': 45, 'variants': 19, 'conceptual': 11, 'contradiction_signals': 9, 'exercises': 1, 'errors': 1}; evidencia `00:00:57.280`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 482 cues; señales {'variants': 7, 'conceptual': 7, 'contradiction_signals': 12, 'examples': 8, 'errors': 2}; evidencia `00:00:31.920`
+- `dWb1JP_9D0o` — Clase Planificacion  — 1076 cues; señales {'conceptual': 21, 'examples': 32, 'variants': 38, 'contradiction_signals': 9, 'errors': 2, 'exercises': 1}; evidencia `00:00:23.510`
+- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2)  — 387 cues; señales {'errors': 3, 'conceptual': 10, 'examples': 9, 'variants': 7, 'contradiction_signals': 4}; evidencia `00:00:25.480`
+- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3  — 171 cues; señales {'conceptual': 2, 'examples': 1}; evidencia `00:04:08.019`
+- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1)  — 479 cues; señales {'conceptual': 18, 'errors': 2, 'variants': 16, 'examples': 9, 'contradiction_signals': 1}; evidencia `00:00:53.250`
+- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte)  — 6153 cues; señales {'conceptual': 169, 'examples': 96, 'errors': 42, 'variants': 68, 'contradiction_signals': 40, 'clarifications': 3, 'exercises': 4}; evidencia `00:00:01.850`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 572 cues; señales {'conceptual': 14, 'examples': 12, 'variants': 4, 'contradiction_signals': 4, 'depth': 1}; evidencia `00:00:23.759`
+- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4  — 94 cues; señales {'conceptual': 5, 'examples': 1}; evidencia `00:30:00.960`
+- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2  — 264 cues; señales {'conceptual': 12, 'examples': 4, 'variants': 2, 'contradiction_signals': 4}; evidencia `00:00:32.590`
+- `gGltV0OhpyE` — Clase 8  - Filesystem 2⧸4  — 31 cues; señales {}; evidencia `00:06:27.160`
+- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2  — 297 cues; señales {'exercises': 1, 'examples': 3, 'conceptual': 3, 'variants': 4}; evidencia `00:02:11.840`
+- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica  — 454 cues; señales {'depth': 2, 'examples': 7, 'contradiction_signals': 5, 'variants': 6, 'conceptual': 1}; evidencia `00:00:12.960`
+- `go8uFiUu0k4` — Clase 9 - E⧸S 2⧸2  — 20 cues; señales {'errors': 3, 'variants': 1}; evidencia `00:10:54.120`
+- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3  — 195 cues; señales {'conceptual': 2, 'examples': 2, 'variants': 3, 'errors': 2}; evidencia `00:00:29.400`
+- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche)  — 839 cues; señales {'examples': 35, 'contradiction_signals': 4, 'variants': 24, 'conceptual': 6, 'exercises': 1, 'errors': 2, 'clarifications': 1}; evidencia `00:02:01.799`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 733 cues; señales {'variants': 20, 'conceptual': 10, 'examples': 15, 'contradiction_signals': 13}; evidencia `00:01:11.000`
+- `i0Y5weUKznw` — Clase de consulta Parte 2⧸2 (2do parcial)  — 104 cues; señales {'examples': 3, 'variants': 3, 'conceptual': 3, 'contradiction_signals': 1}; evidencia `00:00:30.440`
+- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3  — 216 cues; señales {'variants': 5, 'conceptual': 2, 'exercises': 4, 'examples': 3}; evidencia `00:00:50.680`
+- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria  — 244 cues; señales {'conceptual': 1, 'examples': 7, 'variants': 5}; evidencia `00:01:55.880`
+- `jGc3Lg2seis` — Clase Deadlock (Jueves noche)  — 285 cues; señales {'variants': 7, 'conceptual': 2, 'contradiction_signals': 2, 'errors': 1}; evidencia `00:00:22.320`
+- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves)  — 344 cues; señales {'examples': 8, 'contradiction_signals': 4, 'conceptual': 4, 'variants': 7, 'errors': 4, 'exercises': 3}; evidencia `00:11:35.920`
+- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2  — 72 cues; señales {'examples': 2, 'exercises': 1, 'conceptual': 1}; evidencia `00:01:11.600`
+- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5)  — 58 cues; señales {'examples': 1}; evidencia `00:15:19.210`
+- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2  — 150 cues; señales {'exercises': 1, 'variants': 13, 'conceptual': 3, 'contradiction_signals': 1}; evidencia `00:00:19.699`
+- `kmwsLJWDzcQ` — Clase 8 - Deadlock  — 546 cues; señales {'examples': 11, 'conceptual': 18, 'contradiction_signals': 4, 'depth': 1, 'variants': 13, 'errors': 1}; evidencia `00:01:21.930`
+- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3  — 24 cues; señales {}; evidencia `00:07:50.550`
+- `mP6ZFlTmPN4` — Clase memoria real (martes noche)  — 711 cues; señales {'examples': 12, 'conceptual': 8, 'contradiction_signals': 8, 'variants': 14, 'errors': 4}; evidencia `00:00:35.040`
+- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3  — 1321 cues; señales {'conceptual': 57, 'examples': 52, 'variants': 22, 'exercises': 10, 'contradiction_signals': 10, 'errors': 22}; evidencia `00:00:02.440`
+- `nOHYKmPnCcY` — Clase Hilos - Martes noche  — 401 cues; señales {'conceptual': 3, 'clarifications': 1, 'variants': 8}; evidencia `00:00:41.960`
+- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche)  — 658 cues; señales {'conceptual': 22, 'contradiction_signals': 7, 'depth': 5, 'variants': 4, 'examples': 7}; evidencia `00:00:37.320`
+- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2  — 411 cues; señales {'variants': 4, 'conceptual': 10, 'examples': 2, 'contradiction_signals': 2, 'exercises': 1, 'clarifications': 3}; evidencia `00:01:35.420`
+- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5)  — 2 cues; señales {}; evidencia `00:28:22.910`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 396 cues; señales {'conceptual': 6, 'variants': 12, 'errors': 2, 'depth': 3, 'examples': 1}; evidencia `00:01:23.280`
+- `owutx0LRIe0` — Práctica de Memoria 1⧸2  — 36 cues; señales {}; evidencia `00:13:01.199`
+- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche  — 352 cues; señales {'conceptual': 15, 'variants': 13, 'examples': 12}; evidencia `00:00:07.800`
+- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3  — 4021 cues; señales {'examples': 84, 'variants': 73, 'conceptual': 112, 'contradiction_signals': 40, 'depth': 4, 'errors': 18}; evidencia `00:00:02.879`
+- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2  — 190 cues; señales {'conceptual': 8, 'variants': 5, 'examples': 1}; evidencia `00:00:47.140`
+- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2  — 312 cues; señales {'variants': 2, 'contradiction_signals': 2, 'conceptual': 3, 'examples': 1}; evidencia `00:01:16.190`
+- `qGh2twzkqTE` — Clase de consulta (2do parcial)  — 77 cues; señales {'examples': 7, 'variants': 3, 'errors': 1}; evidencia `00:03:13.600`
+- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5  — 9 cues; señales {}; evidencia `00:06:45.220`
+- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2  — 204 cues; señales {'conceptual': 8, 'examples': 6, 'variants': 1, 'contradiction_signals': 1}; evidencia `00:00:24.020`
+- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2  — 455 cues; señales {'variants': 4, 'examples': 7, 'contradiction_signals': 1, 'errors': 1, 'conceptual': 4, 'exercises': 1}; evidencia `00:00:09.290`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 3 cues; señales {}; evidencia `00:05:25.939`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 5355 cues; señales {'contradiction_signals': 32, 'variants': 42, 'conceptual': 136, 'examples': 73, 'errors': 27, 'exercises': 3, 'depth': 2}; evidencia `00:00:00.560`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 596 cues; señales {'variants': 4, 'conceptual': 16, 'examples': 1, 'errors': 2, 'contradiction_signals': 1, 'clarifications': 2}; evidencia `00:00:39.440`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 4437 cues; señales {'variants': 62, 'examples': 55, 'conceptual': 127, 'exercises': 18, 'contradiction_signals': 45, 'errors': 55, 'clarifications': 9}; evidencia `00:00:02.639`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 212 cues; señales {'variants': 8, 'conceptual': 2, 'contradiction_signals': 1}; evidencia `00:03:17.680`
+- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3  — 160 cues; señales {'exercises': 1, 'variants': 5, 'clarifications': 3, 'contradiction_signals': 1, 'examples': 2}; evidencia `00:00:25.900`
+- `tv-obNlDocs` — Clase 9 - E⧸S 1⧸2  — 39 cues; señales {'examples': 3, 'contradiction_signals': 1}; evidencia `00:10:05.779`
+- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche)  — 500 cues; señales {'examples': 9, 'contradiction_signals': 5, 'variants': 10, 'errors': 3, 'conceptual': 6, 'depth': 1}; evidencia `00:00:45.480`
+- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips  — 3 cues; señales {}; evidencia `00:36:37.480`
+- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3  — 12 cues; señales {'conceptual': 1}; evidencia `00:01:31.750`
+- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche)  — 137 cues; señales {'conceptual': 4, 'variants': 7, 'contradiction_signals': 1}; evidencia `00:14:38.759`
+- `ue86t2QhuPA` — Clase 5 - Concurrencia 1⧸2  — 142 cues; señales {'conceptual': 3, 'examples': 1, 'contradiction_signals': 1}; evidencia `00:01:52.560`
+- `v4MSSl6qFEQ` — Resolución 1er Parcial  — 138 cues; señales {'variants': 1, 'conceptual': 4, 'errors': 1}; evidencia `00:01:14.960`
+- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3  — 269 cues; señales {'variants': 7, 'conceptual': 3, 'contradiction_signals': 2, 'errors': 1}; evidencia `00:00:18.440`
+- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche)  — 316 cues; señales {'conceptual': 4, 'examples': 12, 'variants': 7, 'errors': 3}; evidencia `00:01:16.500`
+- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3  — 5281 cues; señales {'conceptual': 131, 'variants': 122, 'examples': 75, 'exercises': 17, 'contradiction_signals': 50, 'errors': 39, 'clarifications': 4, 'depth': 2}; evidencia `00:00:00.439`
+- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2  — 665 cues; señales {'conceptual': 11, 'examples': 6, 'variants': 8, 'contradiction_signals': 9, 'errors': 1}; evidencia `00:00:40.079`
+- `wQTPd31WrM0` — Clase 3 - Planificacion 3⧸3  — 487 cues; señales {'examples': 10, 'variants': 8, 'conceptual': 16, 'contradiction_signals': 3}; evidencia `00:00:51.560`
+- `wp-vhZC9p3c` — Clase 11 - Parte 3⧸3 - Filesystem (3⧸5)  — 60 cues; señales {'conceptual': 4, 'examples': 3}; evidencia `00:14:37.620`
+- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3)  — 576 cues; señales {'examples': 15, 'conceptual': 11, 'variants': 11, 'exercises': 4, 'contradiction_signals': 4}; evidencia `00:01:45.000`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 156 cues; señales {'variants': 9, 'examples': 14, 'conceptual': 3}; evidencia `00:02:03.829`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 72 cues; señales {'variants': 1, 'conceptual': 1}; evidencia `00:00:21.240`
+- `y44C7kjJLv0` — Clase 5 - Concurrencia 1⧸3  — 338 cues; señales {'examples': 6, 'variants': 11, 'contradiction_signals': 5, 'conceptual': 2}; evidencia `00:00:24.869`
+- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2)  — 425 cues; señales {'conceptual': 8, 'examples': 16, 'clarifications': 1, 'variants': 7, 'errors': 1}; evidencia `00:01:11.950`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 43 cues; señales {}; evidencia `00:00:07.649`
+- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria  — 195 cues; señales {'variants': 6, 'examples': 1, 'contradiction_signals': 1}; evidencia `00:00:44.420`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 45 cues; señales {'examples': 7, 'errors': 1}; evidencia `00:08:57.480`
 
-### `consulta` — 7 videos
-- `qGh2twzkqTE` — Clase de consulta (2do parcial) 
-- `-aRKhRFDgTQ` — Clase de consulta 1⧸2 
-- `NeRuj9vhzqs` — Clase de consulta 2⧸2 
-- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial) 
-- `CDfk40yh8tw` — Clase de consulta Parte 1⧸2 
-- `i0Y5weUKznw` — Clase de consulta Parte 2⧸2 (2do parcial) 
-- `gS2mx_53wrc` — Clase de consulta Parte 2⧸2 
-
-### `cursos` — 1 videos
-- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves. 
-
-### `deadlock` — 20 videos
-- `fA5hQwXLiQE` — Clase 5 - Deadlock (1⧸1) 
-- `o3CNjBgefrc` — Clase 6 - Deadlock 1⧸2 
-- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2 
-- `N4QFKdjRKkk` — Clase 6 - Deadlock 
-- `kmwsLJWDzcQ` — Clase 8 - Deadlock 
-- `dZzqyfmiyOM` — Clase 9 - Parte 2⧸3 - Deadlock (1⧸2) 
-- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2) 
-- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2 
-- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2 
-- `jGc3Lg2seis` — Clase Deadlock (Jueves noche) 
-- `2r1wgt_GyxU` — Clase Deadlock (jueves noche) 
-- `CFeuQm91Gho` — Clase Deadlock (jueves noche) 
-- `CezUH8tH9dg` — Clase Deadlock (jueves noche) 
-- `H7WuCKoUPvw` — Clase Deadlock (martes noche) 
-- `SzLDl-bTcFo` — Clase Deadlock (martes noche) 
-- `hafMttF0650` — Clase Deadlock (martes noche) 
-- `14lry8hCRVQ` — Clase Deadlock 
-- `Vn31xbbmE4o` — Clase Deadlock 
-- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2 
-- `_cZCKUnRwKE` — Práctica de Deadlock 2⧸2 
-
-### `ejercicio` — 2 videos
-- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial 
-- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8) 
-
-### `file` — 1 videos
-- `SxHBRZh3MPA` — Clase File System (1era parte) 
-
-### `filesystem` — 26 videos
-- `uMpdf6yKhQg` — Clase 10 - Filesystem 3⧸3 
-- `Vij-GvwJutA` — Clase 11 - Parte 1⧸3 - Filesystem (1⧸5) 
-- `ZrzVGbnxyd4` — Clase 11 - Parte 2⧸3 - Filesystem (2⧸5) 
-- `wp-vhZC9p3c` — Clase 11 - Parte 3⧸3 - Filesystem (3⧸5) 
-- `kEst0hJaZlM` — Clase 12 - Parte 1⧸2 - Filesystem (4⧸5) 
-- `o40tDjSm_OU` — Clase 12 - Parte 2⧸2 - Filesystem (5⧸5) 
-- `7B_bX5LIq2s` — Clase 7 - Filesystem (1⧸1) 
-- `83w7LFh2ilk` — Clase 7 - Filesystem 1⧸5 
-- `aKtGID2t7OM` — Clase 7 - Filesystem 2⧸5 
-- `ZR809wLmXDQ` — Clase 7 - Filesystem 3⧸5 
-- `Ms6pzuwFqvk` — Clase 7 - Filesystem 4⧸5 
-- `qjA0FAJXkSg` — Clase 7 - Filesystem 5⧸5 
-- `PNej6KoN2U0` — Clase 8  - Filesystem 1⧸4 
-- `gGltV0OhpyE` — Clase 8  - Filesystem 2⧸4 
-- `fwSsNsINLmU` — Clase 8 - Filesystem 3⧸4 
-- `btat_AKxElc` — Clase 8 - Filesystem 4⧸4 
-- `gxJY0TtAufw` — Clase 9 - Filesystem 1⧸3 
-- `krVgcksPCsM` — Clase 9 - Filesystem 2⧸3 
-- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche) 
-- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche) 
-- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves) 
-- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes) 
-- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche) 
-- `FtmOI96wPs8` — Clase Filesystem 1⧸2 
-- `9kAuaPow_LY` — Clase filesystem (parte 1) 
-- `HZToO1F865w` — Clase filesystem - Parte 1 (martes) 
-
-### `fisica` — 4 videos
-- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica 
-- `ACjVM3iZ88Y` — Clase Memoria Fisica 
-- `dQP8QdZWzlo` — Clase Memoria fisica 
-- `QPGcfhPOdiE` — Clase memoria fisica (martes noche) 
-
-### `flesystem` — 2 videos
-- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) 
-- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) 
-
-### `física` — 2 videos
-- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4 
-- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4 
-
-### `hilos` — 21 videos
-- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche) 
-- `5b09raDZDJ8` — Clase 4 - Hilos 
-- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2) 
-- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2) 
-- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2 
-- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2 
-- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2 
-- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2 
-- `2-T_fBwq_3w` — Clase 4 - Parte 3⧸3 - Hilos (1⧸2) 
-- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2) 
-- `nOHYKmPnCcY` — Clase Hilos - Martes noche 
-- `FjrDG-uG8co` — Clase Hilos 
-- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche) 
-- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche) 
-- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels 
-- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) 
-- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche) 
-- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche) 
-- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche) 
-- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche) 
-- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche) 
-
-### `intro` — 8 videos
-- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2 
-- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3 
-- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2 
-- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3 
-- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3 
-- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2 
-- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 
-- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos 
-
-### `introducción` — 5 videos
-- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia 
-- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia 
-- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia 
-- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia 
-- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia 
-
-### `jueves` — 22 videos
-- `SSi_x4ke-i0` — Clase Concurrencia (Parte 2) (Jueves noche) 
-- `jGc3Lg2seis` — Clase Deadlock (Jueves noche) 
-- `2r1wgt_GyxU` — Clase Deadlock (jueves noche) 
-- `CFeuQm91Gho` — Clase Deadlock (jueves noche) 
-- `CezUH8tH9dg` — Clase Deadlock (jueves noche) 
-- `uc2yWyxIRfw` — Clase Filesystem - Parte 1 (Jueves noche) 
-- `jR4PcYWSy_Y` — Clase Filesystem - Parte 1 (Jueves) 
-- `1twtNJpnX44` — Clase Filesystem - Parte 2 (jueves noche) 
-- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche) 
-- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) 
-- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche) 
-- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche) 
-- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche) 
-- `OOlMirpEvEc` — Clase Planificación (jueves noche) 
-- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche) 
-- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche) 
-- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche) 
-- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche) 
-- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves. 
-- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche) 
-- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche) 
-- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche) 
-
-### `k3052` — 5 videos
-- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 
-- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 
-- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 
-- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2 
-- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2 
-
-### `k3572` — 2 videos
-- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) 
-- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) 
-
-### `kerneles` — 1 videos
-- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche) 
-
-### `kernels` — 11 videos
-- `b60eLXf6Mpw` — Clase 4 - Arquitecturas de Kernels 
-- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2) 
-- `LnMaG1YKXm0` — Clase 4 - Hilos y Arquitectura de Kernels (2⧸2) 
-- `yrAXK1Q9cUE` — Clase 6 - Parte 1⧸2 - Hilos y Arq. de kernels (2⧸2) 
-- `HqFfb2H80_o` — Clase Hilos y Arquitectura de Kernels (Jueves noche) 
-- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche) 
-- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels 
-- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) 
-- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche) 
-- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche) 
-- `YXw2lgxFMAs` — Hilos y Arq. de kernels (jueves noche) 
-
-### `martes` — 22 videos
-- `nYomQBKYYhI` — Clase - Hilos y Arq. Kerneles (Martes noche) 
-- `H7WuCKoUPvw` — Clase Deadlock (martes noche) 
-- `SzLDl-bTcFo` — Clase Deadlock (martes noche) 
-- `hafMttF0650` — Clase Deadlock (martes noche) 
-- `4Nht2nMiaHI` — Clase Filesystem (Parte 1) (Martes noche) 
-- `-mW463_YCNo` — Clase Filesystem - Parte 1 (martes) 
-- `nOHYKmPnCcY` — Clase Hilos - Martes noche 
-- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche) 
-- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche) 
-- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche) 
-- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche) 
-- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche) 
-- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche 
-- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche) 
-- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche) 
-- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche) 
-- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves. 
-- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche) 
-- `HZToO1F865w` — Clase filesystem - Parte 1 (martes) 
-- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche) 
-- `QPGcfhPOdiE` — Clase memoria fisica (martes noche) 
-- `mP6ZFlTmPN4` — Clase memoria real (martes noche) 
-
-### `materia` — 5 videos
-- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia 
-- `R2CaDVi8Gts` — Clase 1 - Introducción a la materia 
-- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia 
-- `X1y6ULoIJYU` — Clase 1 - Introducción a la materia 
-- `UYZlJTH1E4o` — Clase 1 - Parte 1⧸3 - Introducción a la materia 
-
-### `memoria` — 30 videos
-- `8MtvrP0nH8I` — Clase 10 - Parte 1⧸3 - Memoria 
-- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria 
-- `zGBftl4UxDw` — Clase 10 - Parte 3⧸3 - Memoria 
-- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual 
-- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual 
-- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2 
-- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2 
-- `gfZ7L56aW6I` — Clase 6 - Memoria Fisica 
-- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3 
-- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3 
-- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3 
-- `JQvvizgRDs0` — Clase 7 - Memoria 1⧸2 
-- `OIECdz6ANfE` — Clase 7 - Memoria 2⧸2 
-- `EUEE3r4T4p4` — Clase 7 - Memoria física 1⧸4 
-- `Sp2vYBI5668` — Clase 7 - Memoria física 2⧸4 
-- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4 
-- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4 
-- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2 
-- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2 
-- `azkHr9yWgJA` — Clase Memoria (parte 1) (Martes noche) 
-- `ACjVM3iZ88Y` — Clase Memoria Fisica 
-- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche) 
-- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche) 
-- `dQP8QdZWzlo` — Clase Memoria fisica 
-- `vGDBzO1LyYA` — Clase memoria - Parte 1 (martes noche) 
-- `1StgZmnVvEc` — Clase memoria - parte 1 (jueves noche) 
-- `QPGcfhPOdiE` — Clase memoria fisica (martes noche) 
-- `mP6ZFlTmPN4` — Clase memoria real (martes noche) 
-- `owutx0LRIe0` — Práctica de Memoria 1⧸2 
-- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2 
-
-### `microkernels` — 4 videos
-- `b6JUs4-wUK0` — Clase 4 - Hilos y Microkernels 1⧸2 
-- `pci85gNOM24` — Clase 4 - Hilos y Microkernels 2⧸2 
-- `wLyyjrCXJ7A` — Clase 4 - Hilos ⧸ Microkernels 1⧸2 
-- `p6xtVpGlktg` — Clase 4 - Hilos ⧸ Microkernels 2⧸2 
-
-### `operativos` — 9 videos
-- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2 
-- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3 
-- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2 
-- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3 
-- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3 
-- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2 
-- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 
-- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos 
-- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos 
-
-### `organizar` — 1 videos
-- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips 
-
-### `otros` — 1 videos
-- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips 
-
-### `parcial` — 7 videos
-- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial 
-- `qGh2twzkqTE` — Clase de consulta (2do parcial) 
-- `GyVXhSFYtlU` — Clase de consulta Parte 1⧸2 (2do parcial) 
-- `i0Y5weUKznw` — Clase de consulta Parte 2⧸2 (2do parcial) 
-- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial 
-- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial 
-- `v4MSSl6qFEQ` — Resolución 1er Parcial 
-
-### `planificacio` — 1 videos
-- `M-QV6IyXnww` — Clase 3 - Planificación 2⧸2 
-
-### `planificacion` — 6 videos
-- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3 
-- `NwaSSS-eF-U` — Clase 3 - Planificacion 2⧸3 
-- `wQTPd31WrM0` — Clase 3 - Planificacion 3⧸3 
-- `hRg-xF8k0Wc` — Clase Planificacion (Parte 2) (Martes noche) 
-- `dWb1JP_9D0o` — Clase Planificacion 
-- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche) 
-
-### `planificación` — 15 videos
-- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3) 
-- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2 
-- `g9XbDQe4IQY` — Clase 3 - Planificación 1⧸2 
-- `U-huaK6PI28` — Clase 3 - Planificación 2⧸2 
-- `x-uqTevOP6A` — Clase 4 - Parte 1⧸3 - Planificación (2⧸3) 
-- `PywyH6wVVug` — Clase 4 - Parte 2⧸3 - Planificación (3⧸3) 
-- `p05Syklmz8U` — Clase Planificación (2da parte) - Martes noche 
-- `Ar_-n8oTyiQ` — Clase Planificación (Parte 1 de 2) (Jueves noche) 
-- `tvqsVtpblKw` — Clase Planificación (Parte 2 de 2) (Jueves noche) 
-- `OOlMirpEvEc` — Clase Planificación (jueves noche) 
-- `PkA6ImCcs3Q` — Clase Planificación (parte 2) y Hilos (martes noche) 
-- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche) 
-- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 
-- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 
-- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 
-
-### `procesos` — 17 videos
-- `nECCu1Am9kY` — Clase 2 -  Procesos 3⧸3 
-- `96fc8sB6hjk` — Clase 2 - Parte 2⧸2 - Procesos (1era parte) 
-- `0WXVB4KYoWM` — Clase 2 - Procesos 1⧸3 
-- `A9SxUuBUYUA` — Clase 2 - Procesos 1⧸3 
-- `p5zCF7rI6As` — Clase 2 - Procesos 1⧸3 
-- `XpuoDw9a1iY` — Clase 2 - Procesos 2⧸3 
-- `Z2eQVyTEqJY` — Clase 2 - Procesos 2⧸3 
-- `bitpZCpeo1s` — Clase 2 - Procesos 2⧸3 
-- `std131t2jLs` — Clase 2 - Procesos 3⧸3 
-- `vyBzibyYTvo` — Clase 2 - Procesos 3⧸3 
-- `fTQRrK5HDrA` — Clase 3 - Parte 2⧸2 - Procesos (2da parte) 
-- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2 
-- `T605piYjd-4` — Clase 3 - Procesos 2⧸2 
-- `6ekhmVgRvI4` — Clase Procesos (Parte 2) (Jueves noche) 
-- `3AcyLlIHGNQ` — Clase Procesos 1C2023 
-- `Fy1DyGRtMJQ` — Clase Procesos y Planificacion (Jueves Noche) 
-- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves. 
-
-### `proyecto` — 1 videos
-- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips 
-
-### `práctica` — 19 videos
-- `kmSN-dPhBqQ` — Clase 13 - Parte 1⧸2 - Práctica de FS 
-- `kfIphrBYIBg` — Clase 13 - Parte 2⧸2 - Práctica de FS 
-- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica 
-- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2) 
-- `QlmxLmbn4Dg` — Clase Práctica - Concurrencia (ejercicio 8) 
-- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche) 
-- `Lb6SBLTwh0s` — Práctica de Deadlock 1⧸2 
-- `_cZCKUnRwKE` — Práctica de Deadlock 2⧸2 
-- `owutx0LRIe0` — Práctica de Memoria 1⧸2 
-- `jW2RSHE-qS8` — Práctica de Memoria 2⧸2 
-- `hFiS7l7bhNw` — Práctica： Flesystem 1⧸2 (K3572⧸73⧸74) 
-- `Vcbo1XygNs4` — Práctica： Flesystem 2⧸2  (K3572⧸73⧸74) 
-- `tdmVFWWOLqU` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 1⧸3 
-- `v9ObN0_eATI` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 2⧸3 
-- `ie3MR18Vqhk` — Práctica： Planificación Básica (K3052⧸53⧸54) - Parte 3⧸3 
-- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2 
-- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2 
-- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial 
-- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial 
-
-### `real` — 8 videos
-- `r3IYh1wJahs` — Clase 6 -  Memoria real 1⧸2 
-- `rpAGAq8cw4g` — Clase 6 -  Memoria real 2⧸2 
-- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) 
-- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche) 
-- `LsXQXfYPngA` — Clase Memoria Real (Jueves noche) 
-- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche) 
-- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche) 
-- `mP6ZFlTmPN4` — Clase memoria real (martes noche) 
-
-### `repaso` — 5 videos
-- `Ii21d202G0U` — Clase 1 - Repaso Arquitectura de Computadoras 
-- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos 
-- `6Fe5qszUMI8` — Clase Concurrencia (Repaso y Deadlock) - Parte 1⧸2 
-- `VHwbzwmSDCU` — Clase Concurrencia (Repaso y Deadlock) - Parte 2⧸2 
-- `OZu3mYhFW1c` — Clase de repaso práctica (Martes noche) 
-
-### `resolución` — 4 videos
-- `YEOUaZJESt4` — Clase 9 - Parte 1⧸3 - Resolución ejercicio de parcial 
-- `KtY1OI4Jrvw` — Resolución (a nivel general) de la práctica del 1er Parcial 
-- `VF3Kqz1lKjA` — Resolución (a nivel general) de la práctica del 2do Parcial 
-- `v4MSSl6qFEQ` — Resolución 1er Parcial 
-
-### `sincronización` — 2 videos
-- `Skfq0-NWfAE` — Práctica： Sincronización K3052⧸53 Parte 1⧸2 
-- `kRqmoszcFqk` — Práctica： Sincronización K3052⧸53 Parte 2⧸2 
-
-### `sistemas` — 11 videos
-- `c-VeQK0xj_M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸2 
-- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3 
-- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2 
-- `E95lEhXoQLI` — Clase 1 - Intro HW & Sistemas Operativos 2⧸3 
-- `K7MlJ5GkY1s` — Clase 1 - Intro HW & Sistemas Operativos 3⧸3 
-- `eFqvxXOtbIk` — Clase 1 - Intro a Sistemas Operativos - Parte 1⧸2 
-- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2 
-- `b1LHsAYZWAE` — Clase 1 - Parte 3⧸3 - Intro a Sistemas Operativos 
-- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos 
-- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche) 
-- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche) 
-
-### `system` — 1 videos
-- `SxHBRZh3MPA` — Clase File System (1era parte) 
-
-### `teoria` — 1 videos
-- `SVxZ0e1pY3w` — Clase 14 - E⧸S - Teoria⧸Práctica 
-
-### `tiempo` — 4 videos
-- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche) 
-- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche) 
-- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche) 
-- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche) 
-
-### `tips` — 1 videos
-- `uHBHoimpiWk` — Consejos para organizar el proyecto para el TP y otros tips 
-
-### `virtual` — 10 videos
-- `7pO34vzSdU8` — Clase 11 - Parte 1⧸2 - Memoria virtual 
-- `4eH-eQxyejA` — Clase 11 - Parte 2⧸2 - Memoria virtual 
-- `Pdos6sZ30DU` — Clase 6 - Memoria virtual 1⧸3 
-- `ebt1z5yA4rk` — Clase 6 - Memoria virtual 2⧸3 
-- `cwYQMbEtDeE` — Clase 6 - Memoria virtual 3⧸3 
-- `0HAV_zLAzM4` — Clase 7 - Memoria virtual 3⧸4 
-- `HvaHWIudgps` — Clase 7 - Memoria virtual 4⧸4 
-- `6jpLTD2-_no` — Clase 8 - Memoria virtual 1⧸2 
-- `8VrS-URvBP8` — Clase 8 - Memoria virtual 2⧸2 
-- `Cs0no2N1lCY` — Clase Memoria Virtual (Martes noche) 
+### `tiempo_real` — 34 videos, 19413 cues coincidentes
+- `1eAMiRUOk4o` — Clase de Hilos y Arq. De Kernels (jueves noche)  — 6 cues; señales {}; evidencia `00:01:05.109`
+- `2r1wgt_GyxU` — Clase Deadlock (jueves noche)  — 10 cues; señales {}; evidencia `01:03:57.430`
+- `3ReAv3zKv7s` — Clase breve de Sistemas de Tiempo Real (jueves noche)  — 3019 cues; señales {'conceptual': 48, 'examples': 24, 'variants': 18, 'contradiction_signals': 36, 'errors': 33, 'depth': 9, 'clarifications': 6, 'exercises': 6}; evidencia `00:00:02.440`
+- `AMHmKqSCowk` — Clase 1 - Intro a Sistemas Operativos - Parte 2⧸2  — 2 cues; señales {}; evidencia `00:35:19.710`
+- `BhbloHNIRLc` — Clase 3 - Procesos 1⧸2  — 4 cues; señales {}; evidencia `00:11:31.930`
+- `CezUH8tH9dg` — Clase Deadlock (jueves noche)  — 2 cues; señales {}; evidencia `01:12:49.629`
+- `EsYfHuYGHjo` — Clase 9 - Parte 3⧸3 - Práctica： Deadlock (2⧸2)  — 4 cues; señales {}; evidencia `00:02:48.390`
+- `H7WuCKoUPvw` — Clase Deadlock (martes noche)  — 6 cues; señales {'contradiction_signals': 2}; evidencia `00:49:47.670`
+- `Jk8WPz7YYCE` — Clase 1 - Introducción a la materia  — 4 cues; señales {}; evidencia `00:04:57.110`
+- `JoDsp702Cyg` — Clase Hilos y Arquitectura de Kernels (Martes noche)  — 4 cues; señales {}; evidencia `02:23:36.630`
+- `KG_tmmWesY4` — Clase 3 - Parte 1⧸2 - Planificación (1⧸3)  — 2 cues; señales {}; evidencia `00:16:35.460`
+- `M99_7csIq0I` — Clase 3 - Planificacion 1⧸3  — 2 cues; señales {}; evidencia `00:17:36.990`
+- `OL7Sc5eBysQ` — Clase 3 - Planificación 1⧸2  — 4 cues; señales {'variants': 1}; evidencia `00:13:22.780`
+- `PLCbd2B7vdM` — Planificación - 2da parte (jueves noche)  — 4 cues; señales {}; evidencia `00:04:36.629`
+- `Sl1_oIqrd6M` — Clase Hilos y Arquitecturas de Kernels  — 2 cues; señales {}; evidencia `02:24:17.809`
+- `SxHBRZh3MPA` — Clase File System (1era parte)  — 2 cues; señales {}; evidencia `00:07:48.170`
+- `U8lP3gdEWa8` — Clase 1 - Introducción a la materia  — 4 cues; señales {}; evidencia `00:05:38.269`
+- `Vn31xbbmE4o` — Clase Deadlock  — 2 cues; señales {}; evidencia `00:52:23.630`
+- `XbDK7dpOR8M` — Clase 1 - Intro HW & Sistemas Operativos 1⧸3  — 4 cues; señales {}; evidencia `00:21:08.320`
+- `_32ygFJ23ZM` — Clase Hilos ⧸ Arq. Kernels ⧸ Tiempo Real (jueves noche)  — 6062 cues; señales {'variants': 67, 'conceptual': 143, 'examples': 70, 'contradiction_signals': 38, 'errors': 61, 'exercises': 28, 'clarifications': 15}; evidencia `00:00:01.839`
+- `dSdDYhMp2YI` — Clase 5 - Concurrencia 2⧸2  — 2 cues; señales {}; evidencia `01:22:08.160`
+- `fdWKpL721sk` — Clase 4 - Hilos y Arquitectura de Kernels (1⧸2)  — 2 cues; señales {}; evidencia `01:18:14.010`
+- `hafMttF0650` — Clase Deadlock (martes noche)  — 8 cues; señales {}; evidencia `00:53:41.829`
+- `iiEyJ3Z4YSk` — Clase 10 - Parte 2⧸3 - Memoria  — 2 cues; señales {}; evidencia `00:25:35.190`
+- `oJ-JtVNHSL4` — Clase de Hilos y Arq. de Kernels (martes noche)  — 2 cues; señales {}; evidencia `01:13:29.350`
+- `sGY9ywIJf0k` — Clase 1 - Parte 2⧸3 - Conceptos de HW  — 2 cues; señales {}; evidencia `01:24:55.140`
+- `skfdb-k2BZg` — Clase de Procesos (parte 2) - Cursos martes⧸jueves.  — 2 cues; señales {}; evidencia `01:24:29.470`
+- `sqRCcuaD1kM` — Clase Hilos ⧸ Tiempo Real (martes noche)  — 5887 cues; señales {'conceptual': 126, 'examples': 79, 'variants': 89, 'errors': 39, 'contradiction_signals': 40, 'clarifications': 9, 'exercises': 6}; evidencia `00:00:02.879`
+- `std131t2jLs` — Clase 2 - Procesos 3⧸3  — 2 cues; señales {}; evidencia `00:07:14.510`
+- `tYMHiStls5o` — Clase breve de Sistemas de Tiempo Real (martes noche)  — 4343 cues; señales {'conceptual': 95, 'examples': 52, 'errors': 24, 'variants': 51, 'clarifications': 6, 'contradiction_signals': 34, 'exercises': 15, 'depth': 3}; evidencia `00:00:02.120`
+- `xlzxhi-2r9A` — Clase 6 - Deadlock 2⧸2  — 2 cues; señales {}; evidencia `00:32:32.430`
+- `xwZcWcDuDuc` — Clase 5 - Concurrencia 3⧸3  — 2 cues; señales {}; evidencia `00:25:55.789`
+- `zAPskv-brcA` — Clase 2 - Parte 1⧸2 - Repaso HW ⧸ Repaso de Sistemas Operativos  — 6 cues; señales {}; evidencia `00:24:18.860`
+- `zPnXBbmPzY8` — Clase 1 - Intro HW & Sistemas Operativos 2⧸2  — 2 cues; señales {}; evidencia `00:55:42.240`
 
 ## Próxima revisión
 
-- Clasificar fragmentos por concepto con estado `verified` o `pending_review`.
+- Confirmar o corregir cada agrupación con lectura de fragmentos.
 - Comparar aportes solo cuando existan fragmentos localizables.
 - Registrar contradicciones y no inferir turno/comisión fuera de la evidencia explícita.
