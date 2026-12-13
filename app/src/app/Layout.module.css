@@ -358,11 +358,12 @@
   border-color: var(--night-mute);
 }
 .toast {
-  position: fixed;
-  right: var(--s-5);
+  position: absolute;
+  left: var(--s-4);
+  right: var(--s-4);
   bottom: var(--s-5);
   z-index: 50;
-  width: min(360px, calc(100vw - 32px));
+  width: auto;
   display: grid;
   gap: var(--s-2);
   padding: var(--s-4);
@@ -395,8 +396,11 @@
 }
 @media (max-width: 860px) {
   .toast {
+    position: fixed;
+    left: 16px;
     right: 16px;
     bottom: 16px;
+    width: min(360px, calc(100vw - 32px));
   }
 }
 

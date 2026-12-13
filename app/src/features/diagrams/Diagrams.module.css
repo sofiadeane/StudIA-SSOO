@@ -238,6 +238,8 @@
   margin-top: var(--s-3);
   color: var(--ink-mute);
   font-size: var(--fs-xs);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .msg[data-current='true'] .msgLabel {
   background: var(--activity-bg);
