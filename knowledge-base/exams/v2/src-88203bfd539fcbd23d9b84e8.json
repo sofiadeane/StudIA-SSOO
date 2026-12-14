@@ -1,0 +1,134 @@
+{
+  "exam_id": "src-88203bfd539fcbd23d9b84e8",
+  "source_file": "Final 2019-12-03.pdf",
+  "date": "2019-12-03",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "Contexto: En un Sistema Operativo que corre sobre una PC con un procesador de un core, se realizan diferentes tipos de pruebas. Para esto, se utiliza un proceso de Benchmark con 3 KLTs (A, B y C), que corren variando algunos parámetros, como por ejemplo el algoritmo de planificación de procesos, la cantidad de frames asignados, etc. La PC en cuestión, utiliza un disco de estado sólido ultra rápido para swap (que permite realizar entrada-salida en paralelo), y un disco rígido tradicional con dos particiones, una para el FileSystem Unix donde se aloja el Sistema Operativo y otra FAT32, para archivos y programas.\n\nAl ejecutar el Benchmark, con un determinado algoritmo, se produce la ejecución que se muestra en el siguiente gantt: [ver figura en T/E]\n\nCada KLT utiliza una y sólo una determinada página durante el tiempo indicado posteriormente entre paréntesis. Cuando la página necesaria no se encuentre en memoria principal, ocurrirá un fallo de página, el cual siempre tomará 5 ut en ser realizado, siendo estas las únicas entrada-salidas realizadas. Los tiempos de cada KLT son:\n- KLTA -> P1 (5 ut) -> P2 (2ut)\n- KLTB -> P5 (1 ut) -> P8 (3ut) -> P5 (2ut)\n- KLTC -> P3 (4 ut) -> P1 (1ut)\n\nSe utiliza además una TLB de 3 entradas.\n\nTabla de frames (Nota: Se resaltan los fallos de página)\n\n| | T=0 | T=9 | T=14 | T=17 |\n|---|---|---|---|---|\n| Frame 1 | P1 | P1 | P2 | P2 |\n| Frame 2 | P5 | P5 | P5 | P5 |\n| Frame 3 | P3 | P3 | P3 | P1 |\n| Frame 4 | - | P8 | P8 | P8 |\n\nGantt (celdas negras = ejecución en CPU; E/S = entrada-salida por fallo de página; vacío = sin ejecutar/en espera):\n\n| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| A | CPU | CPU | CPU | | | | | CPU | CPU | E/S | E/S | E/S | E/S | E/S | | CPU | CPU | | |\n| B | | | | CPU | E/S | E/S | E/S | E/S | E/S | CPU | CPU | | CPU | CPU | CPU | | | | |\n| C | | | | | CPU | CPU | CPU | | | | | CPU | E/S | E/S | E/S | E/S | E/S | CPU | |",
+  "questions": [
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Al ejecutar por consola \"./benchmark\", desde el directorio raíz del FS Unix, se corre correctamente el Benchmark. Esto no sería posible si el programa estuviese en la partición FAT32.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El proceso \"Benchmark\" podría generar el mismo gantt si los hilos fuesen ULTs, utilizando una biblioteca de hilos que tenga algún algoritmo apropiado.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Con una TLB de 4 entradas se generarían menos fallos de página",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Dado que esta PC tiene un único procesador, no es recomendable que los semáforos del Sistema Operativo realicen espera activa",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Cada operación de E/S asociada a un fallo de página se realiza utilizando una entrada-salida bloqueante",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Sabiendo que los KLTs no utilizan prioridades entre sí, y que llegan a la cola de listos en el orden A, B, C",
+      "parts": [
+        {"label": "-", "statement": "Indique qué algoritmo/s de planificación podrían haber sido utilizado/s. Justifique indicando al menos 2 instantes donde se aplica/n. No justifique realizando nuevamente el gantt."},
+        {"label": "-", "statement": "Indique todos los cambios de modo provocados por interrupciones de hardware."}
+      ],
+      "data": {
+        "orden_llegada_cola_listos": ["A", "B", "C"],
+        "gantt_cpu": {
+          "A": [1,2,3,8,9,16,17],
+          "B": [4,10,11,13,14,15],
+          "C": [5,6,7,12,18]
+        },
+        "gantt_es_fallo_pagina": {
+          "A": [10,11,12,13,14],
+          "B": [5,6,7,8,9],
+          "C": [13,14,15,16,17]
+        },
+        "klt_paginas": {
+          "A": [["P1",5],["P2",2]],
+          "B": [["P5",1],["P8",3],["P5",2]],
+          "C": [["P3",4],["P1",1]]
+        },
+        "fallo_pagina_ut": 5,
+        "tlb_entradas": 3
+      },
+      "has_figure": true,
+      "figure_note": "Gantt de 3 filas (A, B, C) y 20 marcas de tiempo (0-19); celdas negras = ejecución, grises = E/S. En la imagen el rótulo '0' queda sobre la columna de etiquetas, por lo que las celdas visibles corresponden a t=1..19 alineadas con sus rótulos. Transcripción hecha por lectura de la imagen ampliada.",
+      "confidence": "medium",
+      "notes": "El gantt se reconstruyó visualmente; el instante t=0 no tiene celda propia en la imagen (rótulo 0 sobre la columna de etiquetas). Consistencia verificada con la suma de ráfagas (A 7 ut CPU, B 6 ut, C 5 ut) y las E/S de 5 ut."
+    },
+    {
+      "qid": "src-88203bfd539fcbd23d9b84e8:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "El proceso Benchmark utiliza 4 marcos, con asignación fija y reemplazo local. Además, el Sistema Operativo utiliza la técnica de buffering de páginas, y esto permite que en este sistema se corra el algoritmo de reemplazo una vez finalizada la E/S del fallo de página:",
+      "parts": [
+        {"label": "-", "statement": "Indique el/los algoritmo/s de reemplazo que podrían haber sido utilizado/s. Justifique explicando que es lo que ocurre para que esto sea así"},
+        {"label": "-", "statement": "Indique cual es la menor cantidad de fallos de página que podría causar esta ejecución."}
+      ],
+      "data": {"marcos": 4, "asignacion": "fija", "reemplazo": "local", "buffering_de_paginas": true},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

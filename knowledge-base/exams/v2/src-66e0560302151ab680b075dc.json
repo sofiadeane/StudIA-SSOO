@@ -1,0 +1,138 @@
+{
+  "exam_id": "src-66e0560302151ab680b075dc",
+  "source_file": "Final 2019-02-12.pdf",
+  "date": "2018-02-12",
+  "date_status": "confirmed_in_document",
+  "date_note": "El PDF imprime 12/02/2018 pero el nombre del archivo dice 2019-02-12; probablemente error de tipeo en el encabezado (el final es de febrero de 2019). Se transcribe la fecha impresa.",
+  "duration_minutes": null,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas.",
+  "questions": [
+    {
+      "qid": "src-66e0560302151ab680b075dc:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La sincronización mediante semáforos puede implicar que los procesos modifiquen las estructuras asociadas al semáforo directamente por cuestiones de performance o particularidad del caso de uso.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El sistema FAT es más óptimo que EXT2 para administrar el espacio libre sin importar el tamaño de bloque lógico.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El uso de funciones wrapper frente al uso de la syscall directa sólo es preferible en casos que se quiera aplicar jacketing.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En el caso de un sistema en el que no se cumple el principio de localidad temporal probablemente no sirva mucho utilizar una TLB.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Cuando un proceso es suspendido, todas las partes que componen su imagen son enviadas al SWAP.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema utiliza un esquema de segmentación y UFS para administrar sus archivos. La configuración del inodo utilizado es de 10 ptrs directos, 1 indirecto simple, 2 dobles y uno triple con bloques de 1KiB.\nEn un momento el sistema tiene 15MiB libres de RAM y se carga una instancia del proceso PA cuya tabla de segmentos es la siguiente:\n\n| Seg | BASE | TAMAÑO |\n|---|---|---|\n| 0 | A00h | ?? |\n| 1 | B10000h | ?? |\n| 2 | B2000h | 512 bytes |\n| 3 | 11B0000h | 512 bytes |\n| 4 | 2000000h | 2MiB |\n\nNota: la dirección es de 64bits // Se sabe que el Seg 4 es el mayor de PA y que no podría haber un segmento más grande en el sistema.",
+      "parts": [
+        {"label": "a", "statement": "Considere la DL 11000Bh de PA. En caso de que sea una dirección válida, ¿Cuál sería su DF? En caso de que sea inválida, indique dos razones por las cuáles el acceso podría ser denegado."},
+        {"label": "b", "statement": "El PA crea un archivo y escribe en el mismo todo el contenido del seg 4. Indique cuántos bloques de punteros se escribieron y qué estructuras administrativas se modificaron"},
+        {"label": "c", "statement": "Luego se intenta cargar otra instancia de PA pero esto no es posible. Indique qué problema podría estar ocurriendo y qué cambio de configuración del sistema podría realizar para permitirlo."}
+      ],
+      "data": {
+        "inodo": {"directos": 10, "indirecto_simple": 1, "indirecto_doble": 2, "indirecto_triple": 1},
+        "block_size": "1KiB",
+        "RAM_libre": "15MiB",
+        "direccion_bits": 64,
+        "DL_a": "11000Bh",
+        "tabla_segmentos": [
+          {"seg": 0, "base": "A00h", "tamano": "??"},
+          {"seg": 1, "base": "B10000h", "tamano": "??"},
+          {"seg": 2, "base": "B2000h", "tamano": "512 bytes"},
+          {"seg": 3, "base": "11B0000h", "tamano": "512 bytes"},
+          {"seg": 4, "base": "2000000h", "tamano": "2MiB"}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "medium",
+      "notes": "Los valores de base están impresos con dígitos poco uniformes (B10000h, B2000h, 11B0000h); revisar contra el PDF si hace falta. 'DL 11000Bh' leída tal cual."
+    },
+    {
+      "qid": "src-66e0560302151ab680b075dc:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Tres KLTs son planificados en un sistema usando Virtual Round Robin, con Q = 4. Ejecutan las trazas que se ven en la siguiente tabla, realizando sus entradas-salidas sobre el mismo dispositivo. Se sabe que estas operaciones escriben un archivo de log sin demasiada importancia, con lo cual su resultado no es chequeado nunca por los KLTs.\n\n| | Llegada | CPU | E/S | CPU |\n|---|---|---|---|---|\n| K1 | T=0 | 4 | 10 | 2 |\n| K2 | T=0 | 3 | 2 | 1 |\n| K3 | T=2 | 3 | 1 | 5 |\n\nRealice el gantt correspondiente para cada caso, sabiendo qué:",
+      "parts": [
+        {"label": "a", "statement": "las entradas-salidas son no bloqueantes"},
+        {"label": "b", "statement": "las entradas-salidas son bloqueantes"}
+      ],
+      "data": {
+        "algorithm": "Virtual Round Robin",
+        "quantum": 4,
+        "kernel_level_threads": {
+          "K1": {"arrival": 0, "cpu1": 4, "io": 10, "cpu2": 2},
+          "K2": {"arrival": 0, "cpu1": 3, "io": 2, "cpu2": 1},
+          "K3": {"arrival": 2, "cpu1": 3, "io": 1, "cpu2": 5}
+        },
+        "io_device": "mismo dispositivo"
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "exam_id": "src-a58cf167c4989bed49c8af84",
+  "source_file": "Final 2024-02-20.pdf",
+  "date": "2024-02-20",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios. (La página 2 del PDF contiene una resolución con respuestas; no se transcribe.)",
+  "questions": [
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si un recurso puede ser accedido a la vez (en paralelo) por conjunto de procesos, el mismo no puede ser causa de un deadlock entre ellos, pero sí de un livelock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un sistema monoprocesador, el algoritmo de planificación de corto plazo podría generar que se produzca una condición de carrera. Esto no es cierto si los procesos están correctamente sincronizados.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En entornos que no permiten E/S asincrónicas, estas pueden ser simuladas utilizando hilos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "La palabra 'asincrónicas' figura subrayada en el original."
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un sistema con una alta tasa de TLB hits, es posible que un page fault no genere accesos a disco.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "'page fault' figura en cursiva en el original."
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La compactación es una estrategia útil en todos los esquemas de asignación de bloques en disco.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "code",
+      "statement": "El siguiente pseudocódigo simula la interacción de N usuarios en la red social “Z” y un proceso analizador que toma cada uno de los posts generados para analizarlos. A pesar de estar sincronizado, el sistema se desempeña más lento de lo esperado y frecuentemente deja de funcionar hasta que el administrador reinicia el proceso Analizador:\n\nUsuario (N instancias):\nWhile(1) {\n  wait(mutexPosts);\n  post = generarPost();\n  postear(post, postsNuevos);\n  signal(hayPosts);\n  mostrarEnPantalla(post);\n  signal(mutexPosts);\n}\n\nAnalizador (1 instancia):\nWhile(1) {\n  wait(mutexPosts);\n  wait(hayPosts);\n  post = obtenerPost(postsNuevos);\n  resultado = procesar(post)\n  guardarEnDisco(resultado)\n  signal(mutexPosts)\n}\n\nVariables compartidas:\npostsNuevos -> cola que contiene los nuevos posts a analizar\nSemáforos:\nhayPosts -> semáforo contador inicializado en 0\nmutexPosts -> semáforo mutex\n\nEncuentre al menos 3 errores y/o mejoras en la sincronización planteada (no sincronizar nuevamente, solamente marcar y explicar los errores encontrados).",
+      "parts": [],
+      "data": {
+        "variables_compartidas": ["postsNuevos (cola)"],
+        "semaforos": {"hayPosts": "contador, inicial 0", "mutexPosts": "mutex"},
+        "usuarios": "N instancias",
+        "analizador": "1 instancia"
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de dos columnas (Usuario / Analizador) con pseudocódigo; en el original las líneas wait/signal de semáforos están en negrita. Transcripto en dos bloques.",
+      "confidence": "high",
+      "notes": "Código transcripto literal; el signal(mutexPosts) final del Analizador no lleva punto y coma en el original."
+    },
+    {
+      "qid": "src-a58cf167c4989bed49c8af84:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Se tienen dos procesos, P1 y P2 que generan respectivamente las siguientes secuencias de referencias a memoria (expresadas en número de página solicitada) que se repiten indefinidamente:\n\nP1: 10 11 12 13 14 15 16 17 . . . (repite desde el principio)\nP2: 10 11 0 3 4 3 11 4 0 3 4 3 0 11 . . . (repite desde el principio)\n\nSe sabe que cada proceso tiene 4 frames asignados, la sustitución de páginas es local mediante LRU y se tiene una TLB de 2 entradas con algoritmo de sustitución FIFO.\nPara cada proceso y de forma aislada, responda:",
+      "parts": [
+        {"label": "a", "statement": "Si se actualizara el sistema con una TLB de 4 entradas ¿Mejoraría en algo su ejecución? Justifique."},
+        {"label": "b", "statement": "¿Podría generarse thrashing? Justifique. En caso afirmativo indique cómo podría solucionarse."}
+      ],
+      "data": {
+        "P1_referencias": [10, 11, 12, 13, 14, 15, 16, 17],
+        "P2_referencias": [10, 11, 0, 3, 4, 3, 11, 4, 0, 3, 4, 3, 0, 11],
+        "repite": true,
+        "frames_por_proceso": 4,
+        "sustitucion": "local, LRU",
+        "tlb_entradas": 2,
+        "tlb_reemplazo": "FIFO",
+        "tlb_propuesta_a": 4
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "medium",
+      "notes": "La secuencia de P2 es larga y se lee bien pero conviene verificar contra el PDF: 10 11 0 3 4 3 11 4 0 3 4 3 0 11."
+    }
+  ]
+}

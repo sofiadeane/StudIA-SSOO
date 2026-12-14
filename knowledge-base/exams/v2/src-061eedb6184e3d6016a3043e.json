@@ -1,0 +1,119 @@
+{
+  "exam_id": "src-061eedb6184e3d6016a3043e",
+  "source_file": "Final 2019-05-23.pdf",
+  "date": "2019-05-23",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si en un disco formateado con FAT32 , clusters de 2Kb y 4 GiB de capacidad; si al crear un archivo el sistema indica que \"no hay más espacio en disco\", significa que hay 4 GiB de información (y/o meta-información) o menos ocupando ese disco (pero no más de 4GiB).",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Los KLT de un mismo proceso pueden competir por el uso del procesador. En cambio, no es posible que los ULT de un mismo proceso compitan por el procesador.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Tanto el uso de semáforos como la deshabilitación/habilitación de interrupciones, son técnicas que los usuarios pueden utilizar para resolver problemas de mutua exclusión sin producir espera activa.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un esquema con paginación, dos procesos podrían compartir una misma página con diferentes permisos de acceso cada uno.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un navegador web que constantemente ejecuta código desconocido cargado desde las páginas que se visita, la estrategia de concurrencia que brinda más seguridad consiste en asignar a cada pestaña un proceso diferente.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Imagine un sistema operativo con las siguientes características:\n- Se debe poder configurar un nivel máximo de multiprogramación\n- El planificador de corto plazo es virtual round robin\n- Los procesos en \"debugging\" (frenados por un breakpoint) deben ser identificados de forma exclusiva por el sistema operativo\n- Los procesos deben poder ser eliminados en cualquier momento\n- Todo proceso, una vez finalizada su ejecución, deja a disposición del proceso padre estadísticas de ejecución\n\nRealice un diagrama de estados que cumpla con las características especificadas, explicando cada estado de dicho diagrama y cada transición entre estados, en base a dichas características.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-061eedb6184e3d6016a3043e:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un sistema que utiliza la estrategia de detección y recupero de deadlock, se disponen de recursos cuya disponibilidad actual es: RA = RB = RD = 0; RC = RE = 1; y por otro lado el estado actual es:\n\nRecursos asignados\n\n| | RA | RB | RC | RD | RE |\n|---|---|---|---|---|---|\n| P1 | 0 | 0 | 0 | 2 | 0 |\n| P2 | 1 | 1 | 0 | 0 | 0 |\n| P3 | 0 | 0 | 1 | 0 | 0 |\n| P4 | 0 | 0 | 0 | 0 | 4 |\n| P5 | 0 | 0 | 0 | 0 | 1 |\n| P6 | 0 | 0 | 0 | 0 | 0 |\n\nSolicitudes pendientes\n\n| | RA | RB | RC | RD | RE |\n|---|---|---|---|---|---|\n| P1 | 1 | 0 | 0 | 0 | 0 |\n| P2 | 0 | 0 | 2 | 1 | 0 |\n| P3 | 0 | 1 | 0 | 0 | 0 |\n| P4 | 0 | 0 | 0 | 0 | 0 |\n| P5 | 0 | 0 | 0 | 0 | 2 |\n| P6 | 0 | 1 | 0 | 0 | 0 |",
+      "parts": [
+        {"label": "a", "statement": "Indique si existe actualmente un deadlock en el sistema, indicando los procesos involucrados en el mismo."},
+        {"label": "b", "statement": "Realice un grafo de asignación de recursos. En base al mismo y la información obtenida del punto anterior, indique qué procesos están bloqueados (y su motivo) y cuáles no."},
+        {"label": "c", "statement": "Recupere el sistema eliminando la existencia de deadlocks, sabiendo que la estrategia es eliminar un solo proceso, y se debe intentar elegir al de máxima prioridad que resuelva el problema (prioridad(P6) > prioridad (P5) > prioridad (P4), etc))"},
+        {"label": "d", "statement": "¿Es necesario en esta estrategia que los procesos al comenzar indiquen sus solicitudes máximas? En caso afirmativo, calcule dicha matriz. En caso negativo, indique si dicha matriz es necesaria en alguna otra estrategia (indicando cual, y por qué)"}
+      ],
+      "data": {
+        "recursos": ["RA", "RB", "RC", "RD", "RE"],
+        "disponibles": {"RA": 0, "RB": 0, "RC": 1, "RD": 0, "RE": 1},
+        "asignados": {"P1": [0,0,0,2,0], "P2": [1,1,0,0,0], "P3": [0,0,1,0,0], "P4": [0,0,0,0,4], "P5": [0,0,0,0,1], "P6": [0,0,0,0,0]},
+        "solicitudes_pendientes": {"P1": [1,0,0,0,0], "P2": [0,0,2,1,0], "P3": [0,1,0,0,0], "P4": [0,0,0,0,0], "P5": [0,0,0,0,2], "P6": [0,1,0,0,0]}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Paréntesis final de c) tiene un paréntesis de más, tal cual impreso."
+    }
+  ]
+}

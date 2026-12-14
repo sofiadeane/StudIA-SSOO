@@ -1,0 +1,28 @@
+{
+  "exam_id": "src-11318925c22836004d67b662",
+  "source_file": "Final 2017-02-14.pdf",
+  "date": "2017-02-14",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-11318925c22836004d67b662:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "La memoria se divide en marcos o frames de igual tamaño que los segmentos.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "En entornos que no permitan E/S asíncronas, estas pueden ser simuladas utilizando hilos", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Si la TLB posee una buena tasa de aciertos, es posible que un fallo de página no genere accesos a disco", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Dos procesos que comparten ciertos recursos pero no utilizan semáforos podrían quedar en Deadlock", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "El algoritmo Virtual Round Robin puede presentar inanición si se ejecutan concurrentemente demasiados procesos CPU Bound.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:E1", "section": "exercise", "number": 1, "pages": [1], "type": "code",
+     "statement": "Cupido sincroniza las flechas que envía a los futuros enamorados. Para ello, tiene M proveedores que se ocupan de que nunca se quede sin flechas. Dadas las dimensiones de Cupido, nunca cargará más de 10 flechas en su morral. Durante todo el día, elige aleatoriamente (pero sin repetir) entre N personas y les dispara. En caso de recibir un flechazo, dicha persona corre a comprar chucherías para regalar.\n\n| Cupido (1 instancia) | Persona (N instancias) | Proveedor de flechas (M instancias) |\n|---|---|---|\n| while(1) {<br>rand = valorAleatorio(0, N-1);<br>flecha = obtenerFlecha(flechas);<br>dispararFlecha(personas[rand], flecha);<br>flechazos[rand] = true;<br>} | while(1) {<br>caminar();<br>if(flechazos[miPosicion()]) {<br>flechazos[miPosicion()] = false;<br>irAComprarChucherias();<br>return;<br>}<br>} | while(1) {<br>nuevasFlecha = fabricarFlecha();<br>agregar(flechas, nuevasFlecha);<br>} |\n\nEl proceso persona posee una función “miPosicion()”, que indica el subíndice de esa persona en el array “personas”. Sincronice correctamente los procesos, para que Cupido tenga un 14 de Febrero con muchas ventas, sin deadlocks y sin inanición.",
+     "parts": [], "data": {"M_proveedores": "M", "N_personas": "N", "max_flechas_morral": 10}, "has_figure": true,
+     "figure_note": "Tres bloques de pseudocódigo en tabla (Cupido, Persona, Proveedor de flechas), transcriptos en la celda con <br> como salto de línea.", "confidence": "high", "notes": ""},
+    {"qid": "src-11318925c22836004d67b662:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Peter detecta que su disco de 512 GB, formateado con FAT16, se ha llenado de archivos, todos de 1 MB. Si bien este esquema le permitió direccionar todo el disco, es un poco antiguo para un disco tan grande, por lo que corre un proceso que migra el File System a FAT32, utilizando bloques del menor tamaño posible y manteniendo todos los archivos intactos.\n\nIndique el espacio libre que tendrá el disco luego de la actualización, descartando el tamaño ocupado por la FAT.",
+     "parts": [], "data": {"disco": "512 GB", "fs_origen": "FAT16", "fs_destino": "FAT32", "tam_archivos": "1 MB"}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

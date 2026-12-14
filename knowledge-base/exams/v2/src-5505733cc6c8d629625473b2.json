@@ -1,0 +1,41 @@
+{
+  "exam_id": "src-5505733cc6c8d629625473b2",
+  "source_file": "Final 2022-08-02.pdf",
+  "date": "2022-08-02",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-5505733cc6c8d629625473b2:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Luego de ejecutar correctamente una syscall del estilo write(file, message, size), el mensaje podría no haber sido escrito a disco todavía, y en ese caso el proceso debería evitar modificar la variable “message” por existir la operación de I/O en curso.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5505733cc6c8d629625473b2:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Para sincronizar el orden entre procesos siempre se debe utilizar semáforos mutex o contadores.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5505733cc6c8d629625473b2:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un sistema UFS, si todos los bloques de datos están ocupados, es imposible crear un archivo nuevo.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5505733cc6c8d629625473b2:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Si en un sistema se registra una utilización de CPU demasiado baja, siempre es recomendable aumentar el grado de multiprogramación para mitigar el problema.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5505733cc6c8d629625473b2:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Los KLTs no pueden ocasionar memory leaks, dado que el TCB no tiene referencia al heap del proceso.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5505733cc6c8d629625473b2:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "En un sistema con planificador de corto plazo Round Robin Q=2, se ponen a ejecutar 2 procesos que implementan hilos de usuario mediante una biblioteca que planifica mediante SJF (sin desalojo) y maneja sus I/O.\n\n| | T. de llegada | CPU | I/O | CPU |\n|---|---|---|---|---|\n| P1 – u1 | 7 | 1 | 1 | 1 |\n| P1 – u2 | 1 | 2 | 3 | 2 |\n| P2 – u1 | 0 | 1 | 1 | 1 |\n| P2 – u2 | 0 | 2 | 2 | 2 |\n\nRealice un diagrama GANTT correspondiente a la ejecución de los procesos.",
+     "parts": [],
+     "data": {"planificador_procesos": "RR", "quantum": 2, "planificador_ULT": "SJF sin desalojo", "hilos": [{"hilo": "P1-u1", "llegada": 7, "cpu1": 1, "io": 1, "cpu2": 1}, {"hilo": "P1-u2", "llegada": 1, "cpu1": 2, "io": 3, "cpu2": 2}, {"hilo": "P2-u1", "llegada": 0, "cpu1": 1, "io": 1, "cpu2": 1}, {"hilo": "P2-u2", "llegada": 0, "cpu1": 2, "io": 2, "cpu2": 2}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "La llegada de P1-u1 figura como 7 (se lee con claridad)."},
+    {"qid": "src-5505733cc6c8d629625473b2:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un Sistema Operativo usa segmentación paginada, con memoria virtual, punteros de 16 bits y marcos de 4 KiB y una TLB de 4 entradas. La tabla de segmentos de un proceso tiene la siguiente información, siendo RWX permisos de lectura, escritura y ejecución. Los procesos no pueden tener más de 4 segmentos, y estos son los únicos de este determinado proceso.\n\nSegmento 0 | RW-\n\n| Frame | P | U |\n|---|---|---|\n| 6 | 1 | 0 |\n| 9 | 0 | 0 |\n| 11 | 1 | 1 |\n| (tiene más páginas) | | |\n\nSegmento 1 | -X-\n\n| Frame | P | U |\n|---|---|---|\n| 9 | 1 | 0 |\n| B | 1 | 1 |\n| 7 | 1 | 0 |\n| (tiene más páginas) | | |\n\nSegmento 2 | R--\n\n| Frame | P | U |\n|---|---|---|\n| A | 0 | 0 |\n| 1 | 0 | 0 |\n| C | 0 | 0 |\n| (tiene más páginas) | | |\n\nTLB\n\n| Dir | Frame |\n|---|---|\n| B | 8 |\n| 3 | 1 |\n| (el resto está vacío) | |",
+     "parts": [
+       {"label": "a", "statement": "Indique las direcciones que generarán las siguientes escrituras del proceso en cuestión: 3C38h, FFACh, AA00h, sabiendo que el algoritmo de reemplazo de páginas es Clock, con reemplazo global y asignación dinámica."},
+       {"label": "b", "statement": "Se cree que uno de los segmentos contiene una biblioteca compartida, usada con muy poca frecuencia. Indique si esto podría o no ser así y por qué."}
+     ],
+     "data": {"bits_direccion": 16, "frame_size": "4KiB", "tlb_entradas": 4, "max_segmentos": 4, "reemplazo": "Clock global, asignación dinámica",
+              "segmentos": {"0": {"permisos": "RW-", "paginas": [{"frame": "6", "P": 1, "U": 0}, {"frame": "9", "P": 0, "U": 0}, {"frame": "11", "P": 1, "U": 1}], "tiene_mas_paginas": true}, "1": {"permisos": "-X-", "paginas": [{"frame": "9", "P": 1, "U": 0}, {"frame": "B", "P": 1, "U": 1}, {"frame": "7", "P": 1, "U": 0}], "tiene_mas_paginas": true}, "2": {"permisos": "R--", "paginas": [{"frame": "A", "P": 0, "U": 0}, {"frame": "1", "P": 0, "U": 0}, {"frame": "C", "P": 0, "U": 0}], "tiene_mas_paginas": true}},
+              "tlb": [{"dir": "B", "frame": 8}, {"dir": "3", "frame": 1}], "escrituras": ["3C38h", "FFACh", "AA00h"]},
+     "has_figure": true, "figure_note": "Tres tablas de segmento (con columnas Frame, P, U) y una TLB (Dir, Frame) en formato de texto monoespaciado; transcriptas en el enunciado. Los valores de Frame se mezclan decimal y hexadecimal (B, A, C) tal como figuran.", "confidence": "medium", "notes": "Imagen de baja resolución; valores de frame (A, B, C hex vs. decimales) transcriptos como se ven. No está claro si las columnas P y U son presencia y uso."}
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "exam_id": "src-4c0c6d33e3357ccf9816d303",
+  "source_file": "Final 2023-09-27.pdf",
+  "date": "2023-09-27",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El Quantum se considera un intervalo de tiempo indivisible, por lo tanto podemos afirmar que durante su duración el proceso no podrá ser interrumpido.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "A medida que más grandes sean las lecturas sobre un archivo (medidas en bytes leídos por syscall), menos accesos de I/O a disco se necesitarán realizar.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El uso de wait y signal en semáforos requiere realizar cambios de modo, tanto cuando se utilizan en KLTs como en ULTs.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si varios procesos que solicitan un mismo recurso que no se puede compartir y que posee una única instancia, y a su vez estos procesos retienen otros recursos, los procesos que no puedan acceder al recurso de forma inmediata, quedarán bloqueados en Deadlock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El método SCAN para la lectura de un disco puede tener inanición.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Dada la siguiente traza de ejecución:\n\n| Proceso | Hilos | Arribo | CPU | E/S | CPU |\n|---|---|---|---|---|---|\n| Proceso 1 | ULT1.1 | 0 | 4 | 1 | 2 |\n| Proceso 1 | ULT1.2 | 1 | 1 | 1 | 1 |\n| Proceso 2 | KLT 2 | 1 | 3 | 1 | 2 |",
+      "parts": [
+        {"label": "a", "statement": "Realice el diagrama de Gantt teniendo en cuenta que el planificador de corto plazo utiliza el algoritmo Round Robin con Q=2 y la biblioteca de hilos utiliza SJF sin desalojo. Los hilos solicitan las operaciones de E/S a través de la biblioteca."},
+        {"label": "b", "statement": "Sin rehacer el diagrama ¿A partir de qué instante cambiaría en caso que la biblioteca de hilos utilizase la técnica de Jacketing?"}
+      ],
+      "data": {
+        "planificador_corto_plazo": "Round Robin",
+        "quantum": 2,
+        "biblioteca_hilos": "SJF sin desalojo",
+        "hilos": [
+          {"proceso": "Proceso 1", "hilo": "ULT1.1", "arribo": 0, "rafagas": [["CPU", 4], ["ES", 1], ["CPU", 2]]},
+          {"proceso": "Proceso 1", "hilo": "ULT1.2", "arribo": 1, "rafagas": [["CPU", 1], ["ES", 1], ["CPU", 1]]},
+          {"proceso": "Proceso 2", "hilo": "KLT 2", "arribo": 1, "rafagas": [["CPU", 3], ["ES", 1], ["CPU", 2]]}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-4c0c6d33e3357ccf9816d303:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un File System tipo FAT32 con bloques de 4 KiB está dañado y es necesario recuperar un archivo muy importante de 82 MiB. Para la recuperación se dispone y se dispone de un almacenamiento que utiliza EXT2. Curiosamente, en todo el File System hay sólo dos bloques dañados y los bloques de datos que corresponden al archivo son perfectamente legibles. Pero a pesar de ello y luego de varios intentos sólo se pudo leer los primeros 13 MiB del archivo.",
+      "parts": [
+        {"label": "a", "statement": "Indique detalladamente por qué no se pudo haber completado la lectura del resto del archivo."},
+        {"label": "b", "statement": "Indique si existe algún motivo por el cual con dos bloques dañados no se podría haber recuperado ningún dato del archivo. Justifique detalladamente."},
+        {"label": "c", "statement": "Si el archivo dañado hubiese estado en un File System EXT2 y su inodo fuese totalmente legible (12 punteros directos, 1 indirecto simple, 1 indirecto doble y 1 indirecto triple):\n 1) Indique un caso en que se hubiese podido recuperar más de 13 MiB con dos bloques dañados asignados al archivo.\n 2) Indique un caso en que se hubiese podido recuperar menos de 13 MiB con dos bloques dañados asignados al archivo."}
+      ],
+      "data": {
+        "fat32_bloque": "4 KiB",
+        "archivo": "82 MiB",
+        "bloques_danados": 2,
+        "recuperado": "13 MiB",
+        "ext2_inodo": {"punteros_directos": 12, "indirecto_simple": 1, "indirecto_doble": 1, "indirecto_triple": 1}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "El enunciado dice literalmente 'se dispone y se dispone de un almacenamiento que utiliza EXT2' (repetición en el original)."
+    }
+  ]
+}

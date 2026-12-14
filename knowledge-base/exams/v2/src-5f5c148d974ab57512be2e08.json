@@ -1,0 +1,117 @@
+{
+  "exam_id": "src-5f5c148d974ab57512be2e08",
+  "source_file": "Final 2023-12-12.pdf",
+  "date": "2023-12-12",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Una syscall es necesaria para comunicar dos hilos, cuando los mismos son KLTs.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si un programa compilado contiene instrucciones privilegiadas, logrará ejecutar acciones críticas poniendo en peligro el sistema",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si un archivo no puede crecer en tamaño en FAT32 significa que el file system está completo porque ocupó todos los clusters (asumiendo que no hay clusters dañados). Esto aplica también para ext2.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La segmentación paginada no sufre de fragmentación externa",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Todos los algoritmos sin desalojo presentan el riesgo de que el sistema operativo pierda el control del sistema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Grafique las estructuras administrativas generadas al disponer de un archivo /home/user/file1.doc, con el contenido “hola”, con dos links:\n- Un symbolic link: /etc/s-file1.doc\n- Un hard link: /etc/h-file1.doc\nPara todos los casos, grafique las entradas de directorio e inodos, indicando el tipo de archivo y contador de hardlinks en cada caso. Incluya los bloques de datos en uso.",
+      "parts": [],
+      "data": {
+        "archivo": "/home/user/file1.doc",
+        "contenido": "hola",
+        "symlink": "/etc/s-file1.doc",
+        "hardlink": "/etc/h-file1.doc"
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5f5c148d974ab57512be2e08:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Proponga una solución utilizando semáforos a un problema bajo el cual existen cuatro procesos: “PA, PB, PC y PD”, que deben ejecutar bajo el siguiente patrón: PA, PB, PA, PC, PA, PD, PA, PB, ....",
+      "parts": [],
+      "data": {
+        "procesos": ["PA", "PB", "PC", "PD"],
+        "patron": ["PA", "PB", "PA", "PC", "PA", "PD", "PA", "PB"]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

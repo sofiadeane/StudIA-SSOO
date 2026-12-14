@@ -1,0 +1,138 @@
+{
+  "exam_id": "src-56dc286f8df6489f65d707eb",
+  "source_file": "Final 2025-12-16.pdf",
+  "date": "2025-12-16",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Crear un softlink implica crear una nueva entrada de directorio, pero crear un hardlink no.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Es posible combinar segmentación con paginación multinivel en un mismo esquema para obtener los beneficios de las dos estrategias.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Es posible invocar la llamada al sistema fork() desde un ULT.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Las únicas interrupciones que se podrían atender en el medio del ciclo de instrucción son las no enmascarables.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La estrategia de Prevención de deadlocks tiene menos overhead que la estrategia de Evasión y permite más flexibilidad en el uso de recursos que la estrategia de Detección y Recuperación.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Leonardo desea mover un archivo que tiene alojado en un File System de tipo EXT2 a una partición que tiene formateada con FAT32 pero quiere asegurarse que dicha acción es posible antes de realizarla. Sabe que el sistema EXT2 utiliza punteros de 32 bits y bloques de 4 KiB, con una configuración de 12 punteros directos, 1 simple, 1 doble y 1 triple.\nPudo averiguar que en dicho File System, el archivo está usando 1026 bloques de punteros (desconoce cuántos bloques de datos pero sabe que todos los punteros de dichos bloques están siendo usados para referenciar bloques de datos.).",
+      "parts": [
+        {"label": "a", "statement": "Sabiendo que FAT32 no permite guardar archivos de más de 4 GiB, ¿podría Peter mover dicho archivo?"},
+        {"label": "b", "statement": "Si la partición FAT32 utiliza bloques de 2 KiB y se sabe que la tabla FAT pesa 1 GiB, ¿cuál es el tamaño máximo direccionable real de la misma?"}
+      ],
+      "data": {
+        "fs_origen": "EXT2",
+        "tamano_puntero_bits": 32,
+        "tamano_bloque": "4 KiB",
+        "punteros_directos": 12,
+        "indirecto_simple": 1,
+        "indirecto_doble": 1,
+        "indirecto_triple": 1,
+        "bloques_de_punteros_usados": 1026,
+        "FAT32_max_archivo": "4 GiB",
+        "FAT32_bloque": "2 KiB",
+        "FAT32_tabla_FAT": "1 GiB"
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "El enunciado dice 'Leonardo' en el planteo y 'Peter' en el inciso a (literal del PDF)."
+    },
+    {
+      "qid": "src-56dc286f8df6489f65d707eb:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Se tiene una PC con procesador de 32 bits de direccionamiento que acepta el uso de páginas de 4 KiB de tamaño. Dicha PC cuenta, además, con un sistema operativo que utiliza paginación bajo demanda donde la política de asignación de frames es fija, siendo de 3 frames por proceso. La política de sustitución de páginas es local. Se está ejecutando un proceso de 6 páginas que sufre la mayor fragmentación interna posible para este sistema.\n\n| Puntero | Página | Frame | Uso | Modificado |\n|---|---|---|---|---|\n| ---> | 1 | 11 | 1 | 1 |\n|  | 4 | 12 | 0 | 1 |\n|  | 3 | 13 | 1 | 0 |\n\nA continuación se detallan las próximas referencias a memoria que el proceso realizará (en decimal):\n3000 - 4321 - 18123 - 20495 - 8456\n\nUsando el algoritmo CLOCK, indique el estado de las páginas en memoria luego de cada referencia, así como también los page faults producidos y las páginas que fueron escritas a disco.",
+      "parts": [],
+      "data": {
+        "bits_direccionamiento": 32,
+        "tamano_pagina": "4 KiB",
+        "frames_por_proceso": 3,
+        "asignacion": "fija",
+        "sustitucion": "local",
+        "algoritmo": "CLOCK",
+        "paginas_del_proceso": 6,
+        "tabla_inicial": [
+          {"puntero": true, "pagina": 1, "frame": 11, "uso": 1, "modificado": 1},
+          {"puntero": false, "pagina": 4, "frame": 12, "uso": 0, "modificado": 1},
+          {"puntero": false, "pagina": 3, "frame": 13, "uso": 1, "modificado": 0}
+        ],
+        "referencias_decimal": [3000, 4321, 18123, 20495, 8456]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "La página 2 del PDF contiene la RESOLUCIÓN de la cátedra (no es enunciado); no se transcribió."
+    }
+  ]
+}

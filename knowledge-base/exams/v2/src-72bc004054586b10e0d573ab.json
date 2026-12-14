@@ -1,0 +1,43 @@
+{
+  "exam_id": "src-72bc004054586b10e0d573ab",
+  "source_file": "Final 2022-09-07.pdf",
+  "date": "2022-09-07",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-72bc004054586b10e0d573ab:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En la mayoría de los casos es posible crear un hard link aún sin disponer de bloques libres.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-72bc004054586b10e0d573ab:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "En dispositivos con un solo procesador no es necesario implementar estrategias de sincronización.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-72bc004054586b10e0d573ab:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "La estrategia de detección de Deadlock requiere que cada proceso declare el número máximo de recursos de cada tipo que puede necesitar.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-72bc004054586b10e0d573ab:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Los procesos que utilizan hilos a nivel kernel pueden ejecutar en modo kernel y los que utilizan hilos a nivel usuario ejecutan en modo usuario.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-72bc004054586b10e0d573ab:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Una referencia a memoria puede provocar uno o más page faults cuando se utiliza paginación jerárquica con memoria virtual.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-72bc004054586b10e0d573ab:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Se tiene un HDD (disco magnético) con 900 cilindros, 10 sectores por pista y 10 cabezales. Además se tiene la siguiente cola de solicitudes de sectores lógicos para su lectura del disco:\n\n600-2218-2220-900-6710-10000-4362-541-5890-6524-9801\n\nSi el cabezal está posicionado en el sector lógico 2300 (previamente leyó el 0), y tarda 1 ms de tiempo entre pistas se solicita:\n\nNota: La fórmula para obtener una dirección física desde un sector lógico es:\n```\nsector lógico: x\n  x / (total cabezas * sectores por pista) = nro cilindro\n  resto anterior / sectores por pista = nro cabeza\n  resto anterior = nro sector físico\n```",
+     "parts": [
+       {"label": "a", "statement": "Indicar el orden de lectura de los pedidos según los siguientes algoritmos de planificación:\ni) SSTF.\nii) SCAN.\niii) C-SCAN."},
+       {"label": "b", "statement": "Considerando sólo los tiempos entre pistas calcule el tiempo total de atención en SCAN."}
+     ],
+     "data": {"cilindros": 900, "sectores_por_pista": 10, "cabezales": 10, "cola_sectores_logicos": [600, 2218, 2220, 900, 6710, 10000, 4362, 541, 5890, 6524, 9801], "cabezal_inicial_sector_logico": 2300, "lectura_previa": 0, "tiempo_entre_pistas_ms": 1},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "La página 2 del PDF contiene la resolución; no se transcribe."},
+    {"qid": "src-72bc004054586b10e0d573ab:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un sistema de archivos tipo UNIX tiene inodos compuesto por 12 punteros directos, 1 puntero indirecto simple y 1 puntero indirecto doble. Además, en este sistema el tamaño del puntero es de 4 bytes y el del bloque es de 2 KiB. Se sabe que los bloques leídos quedan cacheados en memoria ram por un tiempo indeterminado.",
+     "parts": [
+       {"label": "a", "statement": "Calcule:\ni) El tamaño máximo teórico que podría tener un archivo.\nii) El tamaño máximo teórico que podría tener el file system."},
+       {"label": "b", "statement": "Si se desea copiar dos hardlinks de un mismo archivo de 25 KiB  a un FAT32 con bloques de 2048 bytes.\ni) ¿Cuántos bloques tuvieron que ser leídos desde el disco del Sistema tipo Unix?\nii) ¿Cuántos clusters tuvieron que ser escritos en FAT32?"},
+       {"label": "c", "statement": "¿Cualquier archivo del sistema FAT32 mencionado (independientemente de su tamaño) podría copiarse al sistema UFS?. En caso que su respuesta sea afirmativa o negativa explique por qué y dé un ejemplo."}
+     ],
+     "data": {"ptrs_directos": 12, "ind_simple": 1, "ind_dobles": 1, "tamano_puntero_bytes": 4, "tamano_bloque": "2KiB", "archivo_a_copiar": "25KiB", "hardlinks": 2, "fat32_bloque_bytes": 2048},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

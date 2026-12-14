@@ -1,0 +1,45 @@
+{
+  "exam_id": "src-f1f8a1629138239af5f7c473",
+  "source_file": "Final 2017-05-26.pdf",
+  "date": "2017-05-26",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-f1f8a1629138239af5f7c473:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "El mecanismo de DMA, configurado bajo un bus de datos, permite que el intercambio de datos entre el módulo de DMA y el de E/S se realice en el bus de sistema.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "medium", "notes": "Texto levemente pequeño; transcripción 'bajo un bus de datos' / 'se realice en el bus de sistema' a verificar."},
+    {"qid": "src-f1f8a1629138239af5f7c473:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "En un sistema en el que ejecutan muchos procesos y cada uno de ellos posee un conjunto residente muy pequeño, esto implica un porcentaje muy bajo de fallo de páginas.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-f1f8a1629138239af5f7c473:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un File System tipo Unix, el nombre no es un atributo del archivo, ya que este no se encuentra en el I-nodo. Esto permite que los usuarios conozcan a los archivos por sus alias.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-f1f8a1629138239af5f7c473:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "En un sistema operativo multitarea UNIX, con paginación por demanda se encuentra el siguiente grafo de asignación de la figura, que posee un ciclo con recursos con un solo punto de entrada. R1 es una impresora, R2 un frame de memoria y R3 un registro con permiso de escritura para los procesos P3 y P1. El grafo demuestra que están en deadlock.", "parts": [], "data": {"R1": "impresora", "R2": "frame de memoria", "R3": "registro con permiso de escritura para P3 y P1"}, "has_figure": true,
+     "figure_note": "Grafo de asignación de recursos en ciclo con nodos P1 (círculo, izquierda), R1 (cuadrado, arriba), P2 (círculo, derecha), R2 (cuadrado, derecha-abajo), P3 (círculo, abajo) y R3 (cuadrado, izquierda-abajo), con aristas curvas formando un ciclo; los recursos tienen un punto (una instancia). Etiquetas y sentido exacto de las flechas muy pequeños, no legibles con certeza.", "confidence": "medium", "notes": "Sentido de aristas de la figura no legible con certeza."},
+    {"qid": "src-f1f8a1629138239af5f7c473:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "La sincronización mediante Semáforos Contadores, funciona gracias a que la variable del semáforo no puede ser accedida directamente por los procesos de usuarios.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-f1f8a1629138239af5f7c473:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Se dispone de un sistema con planificación a corto plazo bajo el algoritmo RR Q=3 y cada operación atómica consume 2 unidades de tiempo. En un determinado momento, ejecutan 4 procesos la siguiente traza de ejecución:\n\nInicialización de Semáforos: A=B=C=D=1\n\n| Procesos | P1 | P2 | P3 | P4 |\n|---|---|---|---|---|\n| Llegada | 2 | 9 | 3 | 0 |\n| | CPU (2) | Wait (B) | CPU (3) | Wait (A) |\n| | Wait (D) | I/O (2) | I/O (2) | I/O (1) |\n| | I/O (3) | Wait (C) | Wait (C) | CPU (3) |\n| | Wait (A) | Signal (B) | CPU (2) | Wait (D) |\n| | CPU (1) | | | |",
+     "parts": [
+       {"label": "a", "statement": "Realice el diagrama Gantt."},
+       {"label": "b", "statement": "Detalle el estado de finalización de cada proceso, justificando su respuesta."},
+       {"label": "c", "statement": "Indique los instantes en los que ocurre simultaneidad de eventos de planificación."}
+     ],
+     "data": {"algoritmo": "RR", "quantum": 3, "costo_operacion_atomica": 2, "semaforos_iniciales": {"A": 1, "B": 1, "C": 1, "D": 1},
+       "procesos": {
+         "P1": {"llegada": 2, "traza": ["CPU(2)", "Wait(D)", "I/O(3)", "Wait(A)", "CPU(1)"]},
+         "P2": {"llegada": 9, "traza": ["Wait(B)", "I/O(2)", "Wait(C)", "Signal(B)"]},
+         "P3": {"llegada": 3, "traza": ["CPU(3)", "I/O(2)", "Wait(C)", "CPU(2)"]},
+         "P4": {"llegada": 0, "traza": ["Wait(A)", "I/O(1)", "CPU(3)", "Wait(D)"]}
+       }},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-f1f8a1629138239af5f7c473:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Dos procesos A y B son ejecutados en un Sistema Operativo que reemplaza frames utilizando el algoritmo Clock, con sustitución global. Para esto se cuenta con 4 frames, inicialmente vacíos y las siguientes solicitudes: A1 B1 A6 B2 A0 B0 B2 B1 A2 A6 B2 B1. La página A6 contiene instrucciones cuyos operandos están en las páginas A2 y A3, por lo que antes de referenciarla el sistema debe cargar ambas páginas, de ser necesario.",
+     "parts": [
+       {"label": "a", "statement": "Indique el estado final de los frames, indicando los fallos de página ocurridos"},
+       {"label": "b", "statement": "Indique si es posible que ocurran menos fallos de página."}
+     ],
+     "data": {"algoritmo": "Clock", "sustitucion": "global", "frames": 4, "referencias": ["A1", "B1", "A6", "B2", "A0", "B0", "B2", "B1", "A2", "A6", "B2", "B1"], "dependencias": {"A6": ["A2", "A3"]}},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "exam_id": "src-db14f747264d587fa0a3f5aa",
+  "source_file": "Final 2026-02-24.pdf",
+  "date": "2026-02-24",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "Teoría: Evalúe como correctas o incorrectas las siguientes respuestas que dio un LLM a las afirmaciones realizadas. En ambos casos justifique su respuesta. Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "open_theory",
+      "statement": "- Afirmación: \"Las instrucciones que ejecuta la CPU son atómicas en todos los casos\"\n- Respuesta: \"Eso no es del todo cierto. Solamente son atómicas al deshabilitar las interrupciones. En otro caso las mismas podrían ser interrumpidas en el medio de su ejecución\"",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Se pide evaluar la respuesta del LLM como correcta o incorrecta, justificando."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "open_theory",
+      "statement": "- Afirmación: \"Una arquitectura multi-proceso será siempre recomendable sobre una arquitectura multi-hilo\"\n- Respuesta: \"¡Exacto! Utilizar una arquitectura multi-proceso otorga mayor estabilidad y además mejora el rendimiento por la velocidad de creación y facilidad de comunicación entre procesos en comparación con los hilos\"",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Se pide evaluar la respuesta del LLM como correcta o incorrecta, justificando."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "open_theory",
+      "statement": "- Afirmación: \"El uso de test & set o instrucciones similares permite evitar las condiciones de carrera\"\n- Respuesta: \"Eso es correcto. Los procesadores modernos incluyen instrucciones atómicas como test & set o swap & exchange que permiten leer y actualizar un valor compartido en una única operación indivisible. Sin embargo, es importante aclarar que estas instrucciones no eliminan automáticamente todas las condiciones de carrera en cualquier código. Lo que hacen es proveer un mecanismo seguro sobre el cual se pueden construir algoritmos de exclusión mutua\"",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Se pide evaluar la respuesta del LLM como correcta o incorrecta, justificando. En el PDF 'test & set' y 'swap & exchange' están en cursiva."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "open_theory",
+      "statement": "- Afirmación: \"Un hardlink es análogo al concepto de acceso directo en sistemas Windows\"\n- Respuesta: \"La afirmación es verdadera. Un hardlink es un nuevo archivo que no contiene los datos originales, sino la ruta hacia el archivo real. De esta manera, funciona como un acceso directo, permitiendo abrir el archivo desde otra ubicación sin duplicar su contenido en disco.\"",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Se pide evaluar la respuesta del LLM como correcta o incorrecta, justificando."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "open_theory",
+      "statement": "- Afirmación: \"El esquema de segmentación paginada combina beneficios de paginación y segmentación mitigando sus desventajas individuales\"\n- Respuesta: \"La afirmación es correcta. La segmentación paginada mantiene la división lógica en segmentos propia de la segmentación, pero evita la fragmentación externa al paginar cada segmento. De esta manera, combina la organización lógica del programa con la eficiencia en el uso de memoria física característica de la paginación.\"",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Se pide evaluar la respuesta del LLM como correcta o incorrecta, justificando."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "María tiene una computadora personal con un disco de 2 GiB formateado con FAT16. Luego de finalizar su trabajo de Sistemas Operativos observa que todos los archivos de configuración de los módulos ocupan un tamaño significativo aún cuando sabe que los mismos solo tienen unos pocos bytes de información real. Usando sus conocimientos de Sistemas Operativos decide que actualizar su File System a FAT32 podría mejorar la situación y al hacerlo confirma sus sospechas.",
+      "parts": [
+        {"label": "a", "statement": "Explique qué sucedía antes cuando usaba FAT16. ¿Cuánto pesaban esos archivos pequeños? ¿Por qué?"},
+        {"label": "b", "statement": "Sabiendo que ahora los archivos pesan cómo mínimo 4 KiB en su FAT32, ¿cuántas entradas FAT posee su File System?"}
+      ],
+      "data": {
+        "disco": "2 GiB",
+        "fs_antes": "FAT16",
+        "fs_despues": "FAT32",
+        "tamano_minimo_archivo_FAT32": "4 KiB"
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "La página 2 del PDF contiene la RESOLUCIÓN de la cátedra (no es enunciado); no se transcribió."
+    },
+    {
+      "qid": "src-db14f747264d587fa0a3f5aa:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema que planifica la ejecución de sus KLT mediante un algoritmo FIFO debe ejecutar dos procesos que realizan múltiples accesos a memoria. El primer proceso se compone de 2 KLT y el segundo proceso de 1 KLT que administra una biblioteca de hilos de usuario, la cual planifica bajo el algoritmo FIFO. Se sabe que todos los hilos están listos inicialmente en \"orden tabla\".\nEl sistema gestiona la memoria mediante paginación bajo demanda con asignación fija de 2 frames por proceso y sustitución bajo LRU. Se sabe que el tamaño de página es de 1 KiB y que todos los accesos realizados son válidos. El sistema no posee TLB.\nDados los siguientes accesos a DL (en decimal):\n\n| KLT 1.1 | KLT 1.2 | ULT 2.1 | ULT 2.2 |\n|---|---|---|---|\n| escritura (28999)<br>lectura (21601) | lectura (21999)<br>lectura (15621) | escritura (9333)<br>lectura (9444) | escritura (9222) |",
+      "parts": [
+        {"label": "a", "statement": "Realice un diagrama GANTT mostrando la ejecución de los procesos/hilos teniendo en cuenta que: Una lectura a tablas de páginas así como un acceso a la DF final conllevan 1 intervalo de CPU cada uno. Por otro lado, al atender un Page Fault, mover una página de disco a memoria y viceversa conlleva 2 intervalos de tiempo de trabajo del disco por cada página a mover."}
+      ],
+      "data": {
+        "planificador_KLT": "FIFO",
+        "proceso_1": ["KLT 1.1", "KLT 1.2"],
+        "proceso_2": {"KLT": "1 KLT con biblioteca de ULTs", "planificador_ULT": "FIFO", "hilos": ["ULT 2.1", "ULT 2.2"]},
+        "orden_inicial": "orden tabla",
+        "paginacion": "bajo demanda",
+        "frames_por_proceso": 2,
+        "asignacion": "fija",
+        "sustitucion": "LRU",
+        "tamano_pagina": "1 KiB",
+        "TLB": false,
+        "accesos_DL": {
+          "KLT 1.1": [{"op": "escritura", "dl": 28999}, {"op": "lectura", "dl": 21601}],
+          "KLT 1.2": [{"op": "lectura", "dl": 21999}, {"op": "lectura", "dl": 15621}],
+          "ULT 2.1": [{"op": "escritura", "dl": 9333}, {"op": "lectura", "dl": 9444}],
+          "ULT 2.2": [{"op": "escritura", "dl": 9222}]
+        },
+        "costos": {"lectura_tabla_paginas": "1 intervalo CPU", "acceso_DF_final": "1 intervalo CPU", "mover_pagina_disco_a_memoria_o_viceversa": "2 intervalos de disco por pagina"}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "DL = dirección lógica, DF = dirección física (interpretación de siglas del PDF)."
+    }
+  ]
+}

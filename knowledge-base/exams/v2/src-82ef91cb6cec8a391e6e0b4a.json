@@ -1,0 +1,138 @@
+{
+  "exam_id": "src-82ef91cb6cec8a391e6e0b4a",
+  "source_file": "Final 2025-07-29.pdf",
+  "date": "2025-07-29",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Cuando un proceso es interrumpido, puede reanudar su ejecución después de la interrupción sólo si es el de prioridad más alta.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Se puede utilizar hilos, sólo si el sistema operativo implementa procesos multihilo.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Para evitar que se produzca Deadlock, es fundamental utilizar semáforos mutex para proteger los recursos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Comparado con la paginación simple, el uso de la paginación jerárquica permite optimizar el tiempo requerido para la traducción de las direcciones.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Todos los bloques de un mismo archivo, al ser de tamaño fijo, sufren fragmentación interna.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema utiliza paginación simple con memoria virtual aplicando el algoritmo Clock. La asignación de marcos es variable y el reemplazo es local. Inicialmente se asignan 3 marcos por proceso y no hay más marcos libres. Se inician los procesos A y B y realizan, repetidamente las siguientes referencias a páginas:\n- A: 0 - 4 - 0 - 4 - 0 - 4 - 0 - 4 - 0... (son sólo lecturas).\n- B: 1 - 2 - 3 - 4 - 1 - 2 - 3 - 4 - 1...\nResponda:",
+      "parts": [
+        {"label": "a", "statement": "Indique cuántos page faults generó cada proceso en sus primeras 9 referencias."},
+        {"label": "b", "statement": "Indique cómo modificaría el conjunto residente de cada proceso para optimizar el uso de la memoria, generando menor cantidad de page faults."},
+        {"label": "c", "statement": "Si el proceso A ejecuta fork() para crear el proceso C ¿de qué manera podría optimizarse el uso de la memoria a pesar que inicialmente se asignan 3 marcos a cada procesos? ¿Cómo quedaría la tabla de página de cada proceso?"},
+        {"label": "d", "statement": "Si el proceso B, luego de su novena referencia y manteniendo 3 marcos, cambia su comportamiento y referencia las páginas, 5, 2, 1, 7. Indique cómo quedaría la tabla de páginas del proceso.\nNota: Puede asumir información faltante sobre los números de marco para la creación de las tablas de páginas del punto c y d."}
+      ],
+      "data": {
+        "algoritmo": "Clock",
+        "asignacion": "variable",
+        "reemplazo": "local",
+        "marcos_iniciales_por_proceso": 3,
+        "marcos_libres": 0,
+        "A_referencias_ciclo": [0, 4],
+        "A_tipo": "solo lecturas",
+        "B_referencias_ciclo": [1, 2, 3, 4],
+        "d_nuevas_referencias_B": [5, 2, 1, 7]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-82ef91cb6cec8a391e6e0b4a:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Se dispone de un sistema en donde hay un proceso productor, seis procesos consumidores (encargados de procesar dichos elementos producidos obtenidos de una lista compartida) y un proceso notificador que avisa cuando cada elemento fue procesado exitosamente. Se pide responder, justificando cada respuesta:\n\n| Productor (1 instancia) | Consumidor (6 instancias) | Notificador (1 instancia) |\n|---|---|---|\n| a = producir()<br>wait(B)<br>depositar(lista, a)<br>signal(B)<br>signal(C) | wait(C)<br>wait(B)<br>e = retirar(lista)<br>signal(B)<br>procesar(e)<br>signal(D) | wait(D)<br>wait(B)<br>notificar(lista_mensajes)<br>signal(B) |",
+      "parts": [
+        {"label": "a", "statement": "¿Qué semáforo limita la cantidad de elementos de lista y cuál indica cuántos hay en un momento?"},
+        {"label": "b", "statement": "¿Cuál es y en qué valor se debe inicializar el semáforo utilizado para disparar notificaciones?"},
+        {"label": "c", "statement": "¿En qué valor debería inicializarse el semáforo B? ¿Es innecesario su uso en algún proceso?"},
+        {"label": "d", "statement": "Si todos los consumidores estuvieran ejecutando wait(B) concurrentemente ¿Cuántos elementos (como mínimo) fueron producidos?"},
+        {"label": "e", "statement": "¿Podría ocurrir un problema si en el proceso Consumidor se intercambian wait(C) y wait(B)? En caso afirmativo, explique el mismo paso a paso. De lo contrario, detalle una traza de ejecución exitosa."}
+      ],
+      "data": {
+        "productores": 1,
+        "consumidores": 6,
+        "notificadores": 1,
+        "semaforos": ["B", "C", "D"],
+        "productor": ["a = producir()", "wait(B)", "depositar(lista, a)", "signal(B)", "signal(C)"],
+        "consumidor": ["wait(C)", "wait(B)", "e = retirar(lista)", "signal(B)", "procesar(e)", "signal(D)"],
+        "notificador": ["wait(D)", "wait(B)", "notificar(lista_mensajes)", "signal(B)"]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "En la imagen, las operaciones wait/signal aparecen en negrita; las demás en texto normal. No se pudo representar la negrita dentro de la tabla (en la tabla original los renglones están separados en celdas multilínea)."
+    }
+  ]
+}

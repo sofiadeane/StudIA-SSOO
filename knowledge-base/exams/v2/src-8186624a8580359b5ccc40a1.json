@@ -1,0 +1,132 @@
+{
+  "exam_id": "src-8186624a8580359b5ccc40a1",
+  "source_file": "Final 2019-07-16.pdf",
+  "date": "2019-07-16",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un sistema que sufre el fenómeno de inversión de prioridades, es posible solucionar este problema cambiando su algoritmo de planificación por Virtual Round Robin.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un entorno con un procesador poco potente, muchos recursos y la necesidad de garantizar que no haya Deadlocks, conviene implementar una estrategia de Evasión.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un File System que utiliza asignación contigua atiende lecturas secuenciales con rapidez. Un esquema FAT podría alcanzar igual rapidez, en ciertos casos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Los KLTs no pueden ocasionar memory leaks, dado que el TCB no tiene referencia al heap del proceso.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Toda E/S síncrona debe ser bloqueante.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un Sistema Operativo usa segmentación paginada, con memoria virtual, punteros de 16 bits y marcos de 4 KB y una TLB de 4 entradas. La tabla de segmentos de un proceso tiene la siguiente información, siendo RWX permisos de lectura, escritura y ejecución. Los procesos no pueden tener más de 4 segmentos, y estos son los únicos de este determinado proceso.\n\nSegmento 0 | RW-\n\n| Frame | P | U |\n|---|---|---|\n| 6 | 1 | 0 |\n| 9 | 0 | 0 |\n| 11 | 1 | 1 |\n| (tiene más páginas) | | |\n\nSegmento 1 | -X-\n\n| Frame | P | U |\n|---|---|---|\n| 9 | 1 | 0 |\n| B | 1 | 1 |\n| 7 | 1 | 0 |\n| (tiene más páginas) | | |\n\nSegmento 2 | R--\n\n| Frame | P | U |\n|---|---|---|\n| A | 0 | 0 |\n| 1 | 0 | 0 |\n| C | 0 | 0 |\n| (tiene más páginas) | | |\n\nTLB\n\n| Dir | Frame |\n|---|---|\n| B | 8 |\n| 3 | 1 |\n| (el resto está vacío) | |",
+      "parts": [
+        {"label": "a", "statement": "Indique las direcciones que generarán las siguientes escrituras del proceso en cuestión: 3C38h, FFACh, AA00h, sabiendo que el algoritmo de reemplazo de páginas es Clock, con reemplazo global y asignación dinámica."},
+        {"label": "b", "statement": "Se cree que uno de los segmentos contiene una biblioteca compartida, usada con muy poca frecuencia. Indique si esto podría o no ser así y porqué."}
+      ],
+      "data": {
+        "pointer_bits": 16,
+        "frame_size": "4 KB",
+        "tlb_entries": 4,
+        "max_segments": 4,
+        "algoritmo_reemplazo": "Clock, reemplazo global, asignación dinámica",
+        "escrituras_DL": ["3C38h", "FFACh", "AA00h"],
+        "segmentos": {
+          "0": {"permisos": "RW-", "paginas": [["6",1,0],["9",0,0],["11",1,1]]},
+          "1": {"permisos": "-X-", "paginas": [["9",1,0],["B",1,1],["7",1,0]]},
+          "2": {"permisos": "R--", "paginas": [["A",0,0],["1",0,0],["C",0,0]]}
+        },
+        "paginas_columnas": ["frame","P","U"],
+        "tlb": [["B","8"],["3","1"]]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Los valores de Frame y Dir de la TLB están en hexadecimal tal cual (6, 9, 11, A, B, 7, C). La página 2 del PDF contiene una resolución (no se transcribe, no es enunciado)."
+    },
+    {
+      "qid": "src-8186624a8580359b5ccc40a1:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Tres tipos de procesos se utilizan para generar y leer reportes de una base de datos de gran tamaño. Los diferentes generadores de reportes obtienen una de las 10 conexiones disponibles, y luego de crear la consulta que necesitan correr, la envían al motor de base de datos. Una vez obtenida esa información generan reportes, y una vez listos los escriben en un gran archivo de reportes (siendo esta la única estructura compartida entre procesos). Una serie de proceso lectores consume luego dichos reportes, sin borrarlos del archivo en cuestión. Dado que va creciendo cada vez más, las lecturas sobre el archivo de reportes pueden llevar horas, pero las escrituras están optimizadas para llevar unos pocos segundos.\n\n| Lector (10 instancias) | Generador de reportes (100 instancias) | Motor de DB (1 instancia) |\n|---|---|---|\n| while (1) {<br>  nro = rand()<br>  rep = leer(reportes, nro)<br>  print(rep)<br>} | while (1) {<br>  db = obtenerConexion()<br>  query = generarConsulta()<br>  data = correr(query, db)<br>  rep = generar(data)<br>  escribir(reportes, rep)<br>} | while (1) {<br>  abrirConexion()<br>  devolverConsulta()<br>  cerrarConexion()<br>} |",
+      "parts": [
+        {"label": "a", "statement": "Sincronice los procesos para que funcionen correctamente, utilizando sólo semáforos"},
+        {"label": "b", "statement": "Indique si en alguno de los casos, sería útil utilizar otra herramienta en lugar de semáforos, explicando porqué"}
+      ],
+      "data": {
+        "instances": {"Lector": 10, "Generador de reportes": 100, "Motor de DB": 1},
+        "conexiones_disponibles": 10
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de tres columnas con pseudocódigo de Lector, Generador de reportes y Motor de DB (transcrito en el enunciado).",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "exam_id": "src-fca30d58c60c2031ac33ed85",
+  "source_file": "Final 2023-05-23.pdf",
+  "date": "2023-05-23",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Dentro del ciclo de instrucción se incrementa el PC, por lo tanto, la ejecución siempre se realiza en forma secuencial",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un esquema de segmentación paginada presenta mayor fragmentación interna que segmentación y paginación pero también permite utilizar en forma más eficiente la memoria que segmentación.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un deadlock es un bloqueo permanente entre procesos, debido a que éstos solicitaron recursos en común.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un conjunto de procesos A se ejecuta en el mismo sistema que otro conjunto de procesos B con los que no comparten recursos. Si los procesos del conjunto A entraran en deadlock no afectaría a la ejecución de los procesos del conjunto B, pero sí lo haría si fuese un livelock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Al copiar archivos de un fs UFS a otra computadora con fs UFS a través de un pendrive con FAT32, algunos datos se perderían.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un sistema que utiliza Round Robin con Q=3 se ejecutan 2 procesos. El proceso A tiene 2 hilos de usuario cuya biblioteca utiliza SJF sin desalojo.\n\n| Proceso | Hilo | Arribo | CPU | E/S | CPU | E/S | CPU | E/S | CPU |\n|---|---|---|---|---|---|---|---|---|---|\n| A | ULTA1 | 0 | 2 | 1 | 1 | 2 | 1 | 1 | 4 |\n| A | ULTB1 | 0 | 3 | 2 | 1 | - | - | - | - |\n| B | KLTB1 | 3 | 4 | 2 | 2 | - | - | - | - |\n| B | KLTB2 | 16 | 5 | - | - | - | - | - | - |",
+      "parts": [
+        {"label": "a", "statement": "Realice el diagrama GANTT según la traza de ejecución que muestra la tabla."},
+        {"label": "b", "statement": "En el caso en que la biblioteca ULT utilice jacketing ¿Cuándo comenzaría la ejecución de KLTB1?"}
+      ],
+      "data": {
+        "planificador_corto_plazo": "Round Robin",
+        "quantum": 3,
+        "biblioteca_ult_proceso_A": "SJF sin desalojo",
+        "hilos": [
+          {"proceso": "A", "hilo": "ULTA1", "arribo": 0, "rafagas": [["CPU", 2], ["ES", 1], ["CPU", 1], ["ES", 2], ["CPU", 1], ["ES", 1], ["CPU", 4]]},
+          {"proceso": "A", "hilo": "ULTB1", "arribo": 0, "rafagas": [["CPU", 3], ["ES", 2], ["CPU", 1]]},
+          {"proceso": "B", "hilo": "KLTB1", "arribo": 3, "rafagas": [["CPU", 4], ["ES", 2], ["CPU", 2]]},
+          {"proceso": "B", "hilo": "KLTB2", "arribo": 16, "rafagas": [["CPU", 5]]}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "El hilo del proceso A se llama ULTB1 en la tabla (tal como figura impreso, aunque pertenece al proceso A)."
+    },
+    {
+      "qid": "src-fca30d58c60c2031ac33ed85:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Dada la siguiente traza de Páginas calcule la cantidad de fallos de páginas si utiliza el algoritmo FIFO, LRU y OPTIMO Referencia de páginas: 1R, 2R,3W,2R,3R,4R,1R,2R,6R,5R,3R,1W,2R Hay 3 Frames de Memoria.",
+      "parts": [
+        {"label": "a", "statement": "Muestre en cada momento el estado de la memoria."},
+        {"label": "b", "statement": "Calcule el tiempo de atención si una operación de fallo de página tarda 3 mseg si no hay remoción y 20 mseg si hay remoción. La velocidad de acceso a memoria es 100 nanoseg y no utiliza TLB."}
+      ],
+      "data": {
+        "referencias": ["1R","2R","3W","2R","3R","4R","1R","2R","6R","5R","3R","1W","2R"],
+        "frames": 3,
+        "algoritmos": ["FIFO", "LRU", "OPTIMO"],
+        "fallo_sin_remocion_ms": 3,
+        "fallo_con_remocion_ms": 20,
+        "acceso_memoria_ns": 100,
+        "tlb": false
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

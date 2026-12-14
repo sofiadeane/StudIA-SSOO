@@ -1,0 +1,144 @@
+{
+  "exam_id": "src-2a57507152bec88db1ff726a",
+  "source_file": "Final 2025-09-25.pdf",
+  "date": "2025-09-25",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-2a57507152bec88db1ff726a:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La utilización de la técnica de jacketing podría permitir que dos ULTs pertenecientes al mismo KLT ejecuten en forma paralela si dicho sistema posee dos o más procesadores.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "No utilizar ninguna técnica de tratamiento de deadlocks es aceptable en sistemas en donde la criticidad de la ocurrencia de un deadlock es baja.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La utilización de paginación multinivel podría implicar que la traducción de una dirección muchos accesos a memoria solo si no hay TLB presente en el sistema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Redacción literal del PDF (falta el verbo 'genere' respecto a la versión del 02/12/2025)."
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El hecho de que la tabla FAT esté cargada en memoria principal es fundamental para evitar accesos consecutivos a disco innecesarios.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un algoritmo con prioridades fijas podría generar inanición pero no monopolización de la CPU por parte de los procesos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Sabiendo que la ejecución de estos hilos (tabla) generó la traza mostrada en el GANTT:\n\n| KLT | HILOS | ARRIBO | CPU | IO | CPU |\n|---|---|---|---|---|---|\n| KLTA | ULT1 | 0 | 5 | 1 | 4 |\n| KLTA | ULT2 | 1 | 2 | 3 | 2 |\n| KLTB | ULT3 | 3 | 6 | 2 | 4 |\n| KLTB | ULT4 | 4 | 6 | 3 | 1 |\n| KLTB | ULT5 | 6 | 3 | 1 | 1 |\n\n[Diagrama de GANTT con filas ULT1..ULT5 agrupadas en KLTA (ULT1, ULT2) y KLTB (ULT3, ULT4, ULT5), eje de tiempo 0 a 35; ver figure_note]\n\nResponda, justificando en todos los casos con al menos un instante en el que se aprecie claramente:",
+      "parts": [
+        {"label": "a", "statement": "¿Qué algoritmo de corto plazo está utilizando el Sistema Operativo?"},
+        {"label": "b", "statement": "¿Qué algoritmo de corto plazo está utilizando la biblioteca de ULTs del KLTA? ¿Tiene jacketing?"},
+        {"label": "c", "statement": "¿Qué algoritmo de corto plazo está utilizando la biblioteca de ULTs del KLTB? ¿Tiene jacketing?"}
+      ],
+      "data": {
+        "hilos": [
+          {"klt": "KLTA", "hilo": "ULT1", "arribo": 0, "cpu1": 5, "io": 1, "cpu2": 4},
+          {"klt": "KLTA", "hilo": "ULT2", "arribo": 1, "cpu1": 2, "io": 3, "cpu2": 2},
+          {"klt": "KLTB", "hilo": "ULT3", "arribo": 3, "cpu1": 6, "io": 2, "cpu2": 4},
+          {"klt": "KLTB", "hilo": "ULT4", "arribo": 4, "cpu1": 6, "io": 3, "cpu2": 1},
+          {"klt": "KLTB", "hilo": "ULT5", "arribo": 6, "cpu1": 3, "io": 1, "cpu2": 1}
+        ],
+        "eje_tiempo": "0 a 35"
+      },
+      "has_figure": true,
+      "figure_note": "Diagrama GANTT con una fila por hilo (ULT1, ULT2 bajo KLTA; ULT3, ULT4, ULT5 bajo KLTB) y columnas de tiempo 0 a 35. Celdas negras = ejecución en CPU, celdas grises con texto 'IO' = entrada/salida, 'X' = fin del hilo. Lectura aproximada (baja precisión por tamaño de celdas): ULT1 ejecuta al inicio (t=0-1) y luego bloques más adelante, con IO alrededor de t=21-22 y X cerca de t=33; ULT2 con IO en t=4-6 (tres 'IO') y X en t=13; ULT3 con IO en t=10-11 (dos 'IO') y X en t=31; ULT4 con IO en t=25-27 (tres 'IO') y X en t=35; ULT5 con IO en t=18 (un 'IO') y X en t=26. La traza exacta de celdas negras no se pudo transcribir celda por celda.",
+      "confidence": "low",
+      "notes": "El diagrama GANTT es muy denso; no se transcribió celda por celda. Consultar la imagen original para resolver."
+    },
+    {
+      "qid": "src-2a57507152bec88db1ff726a:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema utiliza paginación bajo demanda con asignación fija de 2 frames de 1 MiB por proceso. La paginación es jerárquica de dos niveles con direcciones lógicas de 32 bits (se usa igual cantidad de bits para cada nivel) y el algoritmo de sustitución de páginas es LRU. El sistema posee también una TLB cuyas entradas sólo poseen número de página y número de frame. Actualmente el proceso P1 está en ejecución y luego se carga un nuevo proceso P2 (aún no tiene páginas en memoria y se le asignan los frames 50 y 60 en orden).\nEl estado actual de la TLB es:\npág 223h - frame 11 (decimal)\npág 001h - frame 30 (decimal)\nSi se realizan las siguientes referencias a memoria: P1 223A0B34h (E) - P1 00111001h (L) - P1 01022222h (E) - P2 010AA221h (E: escrituras, L: Lectura)\nSe pide:",
+      "parts": [
+        {"label": "a", "statement": "Formato de la dirección lógica."},
+        {"label": "b", "statement": "Por cada referencia, indique:\ni) ¿Hay lectura de la tabla de páginas?\nii) ¿Hay modificación de la tabla de páginas?\niii) ¿Hay escritura de página a disco?\niv) La dirección física generada."},
+        {"label": "c", "statement": "Muestre el estado final de la TLB."}
+      ],
+      "data": {
+        "paginacion": "bajo demanda, jerarquica 2 niveles",
+        "direccion_logica_bits": 32,
+        "frames_por_proceso": 2,
+        "tamano_frame": "1 MiB",
+        "sustitucion": "LRU",
+        "asignacion": "fija",
+        "TLB_inicial": [
+          {"pagina_hex": "223", "frame_dec": 11},
+          {"pagina_hex": "001", "frame_dec": 30}
+        ],
+        "P2_frames_asignados": [50, 60],
+        "referencias": [
+          {"proceso": "P1", "direccion_hex": "223A0B34", "tipo": "E"},
+          {"proceso": "P1", "direccion_hex": "00111001", "tipo": "L"},
+          {"proceso": "P1", "direccion_hex": "01022222", "tipo": "E"},
+          {"proceso": "P2", "direccion_hex": "010AA221", "tipo": "E"}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

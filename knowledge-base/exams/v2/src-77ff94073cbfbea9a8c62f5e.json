@@ -1,0 +1,39 @@
+{
+  "exam_id": "src-77ff94073cbfbea9a8c62f5e",
+  "source_file": "Final 2017-12-05.pdf",
+  "date": "2017-12-05",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En un sistema con memoria virtual en estado ocioso, incrementar el nivel de multiprogramación siempre permite subir el porcentaje de uso de la CPU.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Si se copian archivos de un fs de tipo unix a otro de tipo FAT, inevitablemente se perderá cierto tipo de meta-información.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Podría ocurrir starvation entre distintos hilos que utilizan un mismo semáforo.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Un programa compilado para correr como un proceso estándar con instrucciones privilegiadas, nunca podría ejecutarlas exitosamente.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Un sistema con segmentación paginada no sufre de fragmentación externa.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Se tiene un sistema operativo con planificador RR con Q=2, con un filesystem de tipo Unix. Los procesos A, B y C que llegan en los instantes 0, 4 y 5 respectivamente.\nSe sabe que la función realizar_calculos() toma 3 unidades de tiempo. Las operaciones sobre archivos trabajan todas dentro del mismo directorio, y su duración es en función de las estructuras de datos modificadas (considerando solamente el archivo de tipo “directorio”, el bitmap de bloques libres y la tabla de inodos). Cada estructura modificada insume una unidad de tiempo.\n\n| Proceso A (llegada: 0) | Proceso B (llegada: 4) | Proceso C (llegada: 5) |\n|---|---|---|\n| realizar_calculos()<br>crear_archivo()<br>realizar_calculos() | realizar_calculos()<br>renombrar_archivo()<br>realizar_calculos() | realizar_calculos()<br>escribir_al final_de_archivo()<br>realizar_calculos() |\n\nRealice el diagrama de gantt de dichos procesos, indicando para cada operación con archivos cuáles estructuras se modificaron, y todas las interrupciones ocurridas (indicando de qué tipo es cada una).",
+     "parts": [],
+     "data": {"algoritmo": "RR", "quantum": 2, "fs": "Unix", "realizar_calculos_ut": 3, "costo_por_estructura_modificada_ut": 1,
+       "estructuras_consideradas": ["directorio", "bitmap de bloques libres", "tabla de inodos"],
+       "procesos": {"A": {"llegada": 0, "traza": ["realizar_calculos()", "crear_archivo()", "realizar_calculos()"]},
+                    "B": {"llegada": 4, "traza": ["realizar_calculos()", "renombrar_archivo()", "realizar_calculos()"]},
+                    "C": {"llegada": 5, "traza": ["realizar_calculos()", "escribir_al final_de_archivo()", "realizar_calculos()"]}}},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "Nombre de operación del proceso C transcripto como figura: 'escribir_al final_de_archivo()' (espacio entre 'al' y 'final')."},
+    {"qid": "src-77ff94073cbfbea9a8c62f5e:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un sistema maneja su memoria virtual utilizando paginación por demanda, con direcciones lógicas de 16 bits, y asignando hasta 4 frames por proceso, con sustitución local. El proceso A realiza las siguientes referencias: A000h, 0300h, 3500h, 1000h, 4100h y A001h\n\n| Pagina | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Frame | 5 | - | - | 9 | 7 | 1 | - | - | ? | - |\n\nSabiendo que todas las referencias son válidas y que la primera (A000h) no produce un fallo, indique la traza de ejecución, señalando los fallos de página que ocurren, para los siguientes algoritmos:",
+     "parts": [
+       {"label": "a", "statement": "LRU (sabiendo que los frames se cargaron en orden ascendente)"},
+       {"label": "b", "statement": "Clock (sabiendo que todos los bits de uso están en cero, y el puntero está en el frame 9)"}
+     ],
+     "data": {"bits_direccion": 16, "max_frames_por_proceso": 4, "sustitucion": "local", "referencias_hex": ["A000", "0300", "3500", "1000", "4100", "A001"],
+       "tabla_paginas": {"0": 5, "1": null, "2": null, "3": 9, "4": 7, "5": 1, "6": null, "7": null, "8": "?", "9": null}},
+     "has_figure": false, "figure_note": "", "confidence": "medium", "notes": "La celda de la página 8 aparece en blanco (sin guion) en la imagen; transcripta como '?'."}
+  ]
+}

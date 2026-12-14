@@ -1,0 +1,131 @@
+{
+  "exam_id": "src-754181fd51be52dbbce82d16",
+  "source_file": "Final 2023-08-01.pdf",
+  "date": "2023-08-01",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios. (La página 2 del PDF contiene una resolución con respuestas; no se transcribe.)",
+  "questions": [
+    {
+      "qid": "src-754181fd51be52dbbce82d16:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Teniendo dos ULTs dentro un mismo KLT, el ULT2 es capaz de modificar el heap de ULT1 pero no puede cambiar el stack del mismo.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un algoritmo de planificación Virtual Round Robin algunos procesos con ráfagas de CPU muy largas pueden sufrir inanición si el quantum es muy corto.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si bien una solución de software resuelve la mutua exclusión, esta siempre ocasiona espera activa y además puede provocar deadlocks (pero no livelocks).",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "No es posible bajo ninguna circunstancia que un proceso entre en thrashing si éste es el único en ejecución en un determinado momento.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Algunas ventajas que tiene FAT por sobre UFS son que permite accesos directos más rápidos (en promedio), requiriendo traer menos bloques de disco y que requiere tener menos estructuras en memoria.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema utiliza detección y recuperación para manejar los deadlocks. En el mismo se asume que mientras más recursos tiene asignados un proceso está más próximo a terminar su ejecución. Se sabe que en el mismo hay la siguiente cantidad de recursos máximos: [R1, R2, R3, R4] = [4, 5, 7, 5]\n\nPETICIONES ACTUALES\n\n| | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| P1 | 1 | 0 | 2 | 2 |\n| P2 | 0 | 2 | 1 | 0 |\n| P3 | 2 | 1 | 0 | 1 |\n| P4 | 0 | 0 | 0 | 0 |\n| P5 | 1 | 0 | 2 | 0 |\n\nASIGNACIONES\n\n| | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| P1 | 0 | 0 | 0 | 0 |\n| P2 | 1 | 1 | 2 | 0 |\n| P3 | 1 | 2 | 3 | 1 |\n| P4 | 1 | 1 | 1 | 1 |\n| P5 | 1 | 1 | 1 | 2 |",
+      "parts": [
+        {"label": "a", "statement": "Se sabe que en el sistema hay un deadlock. Indique justificando detalladamente en qué situación está cada proceso."},
+        {"label": "b", "statement": "¿Qué proceso mataría si se quiere minimizar la pérdida de ejecución ya realizada?"},
+        {"label": "c", "statement": "Luego de matar el proceso en el punto b) ¿Quedaría el deadlock solucionado o habría que matar más procesos?"}
+      ],
+      "data": {
+        "recursos_maximos": {"R1": 4, "R2": 5, "R3": 7, "R4": 5},
+        "peticiones_actuales": {"P1": [1,0,2,2], "P2": [0,2,1,0], "P3": [2,1,0,1], "P4": [0,0,0,0], "P5": [1,0,2,0]},
+        "asignaciones": {"P1": [0,0,0,0], "P2": [1,1,2,0], "P3": [1,2,3,1], "P4": [1,1,1,1], "P5": [1,1,1,2]}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-754181fd51be52dbbce82d16:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema utiliza paginación bajo demanda con una TLB de 6 entradas de capacidad (se sabe que sólo logra guardar info de 1% de los frames de la memoria principal) y una política de reemplazo de LRU. Por otro lado, para las tablas de página se utiliza Clock modificado con sustitución local. En dicho sistema se encuentra ejecutando PB, quien tiene 3 páginas cargadas en memoria (sabiendo que su último acceso fue escribir en la DL A55093h). El tamaño de marco es 1 MiB.\n\nTabla de páginas PB\n\n| Pág | Marco | P | U | M |\n|---|---|---|---|---|\n| 0 | 10 | 0 | 0 | 0 |\n| 1 | 11 | 1 | 1 | 0 |\n| 2 | 13 | 1 | 0 | 1 |\n| 3 | 12 | 0 | 0 | 0 |\n| 4 | 12 | 0 | 0 | 0 |\n| 5 | - | 0 | - | - |\n| Continúa ... | | | | |\n\nP= Presencia // U = Uso // M = Modificado\n\nTLB\n\n| Entrada | Pr | Pa | Mar | TUR |\n|---|---|---|---|---|\n| 0 | PA | 1 | 10 | 100 |\n| 1 | PB | 1 | 11 | 120 |\n| 2 | PA | 12 | 12 | 90 |\n| 3 | PB | 2 | 13 | 60 |\n| 4 | PB | 10 | 14 | 121 |\n| 5 | PC | 20 | 16 | 80 |\n\nPr = Proceso // Pa = página // Mar = Marco // TUR = tiempo de última referencia (se incrementa con cada acceso)\n\nAnalizando la configuración del sistema y el estado anterior responda y justifique:",
+      "parts": [
+        {"label": "a", "statement": "¿Qué tipo de asignación de frames tiene el sistema?"},
+        {"label": "b", "statement": "Si luego PB accede (en modo lectura) a DL 1400001h y DL 511102h ¿A qué frames estaríamos accediendo?"},
+        {"label": "c", "statement": "Luego de los nuevos accesos, ¿en qué posiciones de la TLB quedarían dichas entradas?"},
+        {"label": "d", "statement": "¿Cuál es el tamaño del bitmap de frames libres del sistema?"}
+      ],
+      "data": {
+        "tlb_entradas": 6,
+        "tlb_cubre_porcentaje_frames": 1,
+        "reemplazo_tlb": "LRU",
+        "reemplazo_tabla_paginas": "Clock modificado, sustitución local",
+        "paginas_cargadas_PB": 3,
+        "ultimo_acceso_PB": "escritura en DL A55093h",
+        "tam_marco": "1 MiB",
+        "accesos_lectura": ["1400001h", "511102h"]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "medium",
+      "notes": "Tabla de páginas PB truncada con 'Continúa ...' (solo se muestran páginas 0 a 5). Los marcos de las páginas 3 y 4 figuran ambos como 12 y la página 5 sin marco; transcripto tal cual se ve."
+    }
+  ]
+}

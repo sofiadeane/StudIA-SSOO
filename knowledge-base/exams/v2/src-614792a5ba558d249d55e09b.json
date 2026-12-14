@@ -1,0 +1,43 @@
+{
+  "exam_id": "src-614792a5ba558d249d55e09b",
+  "source_file": "Final 2018-06-07 .pdf",
+  "date": "2018-06-07",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-614792a5ba558d249d55e09b:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En un sistema con paginación, la sobrepaginación es un problema que se puede dar con o sin memoria virtual tanto con sustitución de páginas local o global.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "El journaling permite mantener integridad dentro de un file system.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Siempre que el algoritmo de planificación sea con desalojo, en caso de ocurrir una interrupción la atenderá y evaluará si conviene replanificar; en caso contrario (sin desalojo) se atenderán las interrupciones al bloquearse o finalizar.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "El tamaño real máximo de un archivo siempre está dado por una relación entre el tamaño del bloque de datos y la cantidad de direcciones de referencia posibles.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "En caso de querer hacer nuestra propia implementación de wait y signal (sin usar las syscalls que provee el SO) deberíamos usar otra estrategia extra de sincronización para garantizar la atomicidad.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un sistema utiliza paginación bajo demanda con asignación fija de 2 frames de 1MiB por proceso. La paginación es jerárquica de dos niveles con direcciones lógicas de 32bits (se usa igual cantidad de bits para cada nivel) y el algoritmo de sustitución de páginas es LRU. El sistema posee también una TLB cuyas entradas poseen sólo nro de página y nro de frame. Actualmente un proceso P1 está en ejecución y luego se carga un nuevo proceso P2 (aún no tiene páginas en memoria y se le asignan los frames 100 y 120).\nEste nuevo proceso realizará modificaciones sobre un archivo de 300MiB; para hacerlo de forma más eficiente lo mapeará a su imagen (a partir de la dirección lógica 20000000h de la misma).\nEl FS utilizado es EXT2 con inodos que poseen 10 ptrs directos, 1 ind simple y 2 dobles (bloques 1 KiB y ptrs de 32 bits).\nSi se realizan las siguientes referencias a memoria: P1 123A0B34h - P1 00111001h - P2 010AA221h - P2 21000001h - P2 01022222h - P1 001ABCDEh - P2 30000001h\nIndicar para cada acceso:\n\nEstado TLB: pág 123h - frame 20 || pág 001h frame 30\nNota: dentro del límite de 2 frames por proceso no se cuentan las páginas de la tabla de páginas (paginación jerárquica)",
+     "parts": [
+       {"label": "a", "statement": "Si se accedió a la TLB y/o a la tabla de páginas. Indicar si se leyeron dichas estructuras o si también fue necesario actualizarlas."},
+       {"label": "b", "statement": "En caso de realizarse una operación de lectura/escritura de páginas correspondientes al archivo indicar la cantidad de accesos a bloques del FS."}
+     ],
+     "data": {"asignacion": "fija 2 frames de 1MiB por proceso", "niveles": 2, "bits_direccion": 32, "reemplazo": "LRU", "frames_P2": [100, 120], "archivo": "300MiB", "mapeo_desde_direccion_logica_hex": "20000000", "fs": "EXT2", "inodo": "10 directos, 1 indirecto simple, 2 dobles", "bloque_fs": "1 KiB", "ptr_bits": 32,
+       "referencias": ["P1 123A0B34h", "P1 00111001h", "P2 010AA221h", "P2 21000001h", "P2 01022222h", "P1 001ABCDEh", "P2 30000001h"],
+       "tlb_inicial": [{"pagina": "123h", "frame": 20}, {"pagina": "001h", "frame": 30}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-614792a5ba558d249d55e09b:E2", "section": "exercise", "number": 2, "pages": [1], "type": "code",
+     "statement": "Se dispone de un sistema con planificación a corto plazo bajo el algoritmo VRR Q=3. En un determinado momento, ejecutan 4 procesos:\n\n| P1 | P2 | P3 | P4 | Datos |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 0 | Valores iniciales: sem_t A=B=C=1; y int a=b=1<br>La segunda fila corresponde al tiempo de llegada de cada proceso<br>Las operaciones wait y signal son atómicas mediante la deshabilitación de interrupciones y consumen 2 ut.<br>Las operaciones no atómicas consumen 1 ut.<br>Las lecturas insumen una unidad de tiempo por unidad de lectura (no ejecutan en la CPU).<br>La función sleep(X) bloquea el proceso X unidades de tiempo.<br>Funciones:<br>read(puntero_archivo, buffer, unidades_lectura);<br>sleep(unidades_tiempo);<br>print(variable) |\n| wait(A);<br>read(file, &c, 1);<br>a--;<br>b--;<br>*c=0;<br>a=b;<br>wait(B);<br>print(a);<br>print(b); | a++;<br>b++;<br>wait(B);<br>b=a;<br>read(file, &c, 2);<br>wait(A);<br>a++;<br>print(b); | wait(B);<br>wait(C);<br>read(file, &c, 2);<br>signal(B); | sleep(18);<br>signal(A);<br>signal(B);<br>signal(B); | |\n\nRealice un diagrama de gantt y detalle el estado de cada uno de los procesos. En todos los casos que se ejecute ‘print’ imprima el valor.",
+     "parts": [],
+     "data": {"algoritmo": "VRR", "quantum": 3, "semaforos_iniciales": {"A": 1, "B": 1, "C": 1}, "variables_iniciales": {"a": 1, "b": 1}, "llegadas": {"P1": 1, "P2": 2, "P3": 3, "P4": 0},
+       "costos_ut": {"wait_signal": 2, "operacion_no_atomica": 1, "read": "1 ut por unidad de lectura (no usa CPU)"},
+       "procesos": {
+         "P1": ["wait(A)", "read(file,&c,1)", "a--", "b--", "*c=0", "a=b", "wait(B)", "print(a)", "print(b)"],
+         "P2": ["a++", "b++", "wait(B)", "b=a", "read(file,&c,2)", "wait(A)", "a++", "print(b)"],
+         "P3": ["wait(B)", "wait(C)", "read(file,&c,2)", "signal(B)"],
+         "P4": ["sleep(18)", "signal(A)", "signal(B)", "signal(B)"]}},
+     "has_figure": true, "figure_note": "Tabla con el código de los cuatro procesos y la columna Datos; transcripta con <br>. Los números 1, 2, 3, 0 son los tiempos de llegada.", "confidence": "high",
+     "notes": "La cabecera de la tabla tiene la fila de llegada (1,2,3,0) y la columna 'Datos' con texto que ocupa las dos filas; transcripto aplanado."}
+  ]
+}

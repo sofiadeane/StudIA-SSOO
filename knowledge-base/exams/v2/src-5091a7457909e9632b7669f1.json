@@ -1,0 +1,40 @@
+{
+  "exam_id": "src-5091a7457909e9632b7669f1",
+  "source_file": "Final 2023-03-07.pdf",
+  "date": "2023-03-07",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-5091a7457909e9632b7669f1:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Es posible crear Softlinks en FAT32 solo si las referencias se realizan en distintos directorios.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5091a7457909e9632b7669f1:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Utilizar ULTs con Jacketing tiene los mismo beneficios que utilizar KLTs, solamente que los primeros son más portables por ser independientes del sistema operativo utilizado.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5091a7457909e9632b7669f1:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "No es recomendable utilizar Evasión como técnica de tratamiento de Deadlocks en un sistema que opera sobre un hardware de bajas prestaciones.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5091a7457909e9632b7669f1:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "La principal desventaja de utilizar Entrada Salida con DMA es que la CPU debe encargarse de la transferencia de información entre el controlador del dispositivo externo  y la memoria principal.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5091a7457909e9632b7669f1:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Segmentación paginada podría causar fragmentación externa en un sistema que  ejecute muchos procesos de poco tamaño.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-5091a7457909e9632b7669f1:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un sistema de alta sofisticación decide competir con OpenIA, para armar un chat que pueda responder preguntas de seres humanos. Para dicho entrenamiento, se arma una simulación con 3 procesos, que intentan coordinar la reproducción de una conocida frase realizada por un futbolista: “¿Qué mirás? bobo. Andá pa allá, bobo”, seguido de “Tranquilo Leo”.\n\n| Proceso 1 | Proceso 2 | Proceso 3 | Proceso 4 |\n|---|---|---|---|\n| while(true){<br>&nbsp;&nbsp;aprendizaje()<br>&nbsp;&nbsp;printf(“bobo”)<br>} | while(true){<br>&nbsp;&nbsp;aprendizaje()<br>&nbsp;&nbsp;printf(“. Andá pa allá, ”)<br>} | while(true){<br>&nbsp;&nbsp;aprendizaje()<br>&nbsp;&nbsp;printf(“¿Qué mirás? ”)<br>} | while(true){<br>&nbsp;&nbsp;aprendizaje()<br>&nbsp;&nbsp;printf(“Tranquilo Leo”)<br>} |\n\nSincronice los procesos utilizando semáforos para lograr que los procesos reproduzcan de manera permanente la famosa frase, sabiendo que la etapa de aprendizaje solo acepta hasta dos procesos en simultáneo.",
+     "parts": [],
+     "data": {"procesos": {"P1": "aprendizaje(); printf(bobo)", "P2": "aprendizaje(); printf(. Andá pa allá, )", "P3": "aprendizaje(); printf(¿Qué mirás? )", "P4": "aprendizaje(); printf(Tranquilo Leo)"}, "max_procesos_simultaneos_en_aprendizaje": 2},
+     "has_figure": true, "figure_note": "Tabla de cuatro columnas con el pseudocódigo while(true){aprendizaje(); printf(...)} de cada proceso; transcripta en el enunciado. El enunciado dice '3 procesos' pero hay 4 en la tabla (literal).", "confidence": "high", "notes": "La página 2 del PDF contiene la resolución; no se transcribe."},
+    {"qid": "src-5091a7457909e9632b7669f1:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Se desea copiar un archivo de 16 MiB de un FS Ext2 a otro en Ext3 cuyos i-nodos cuentan con 10 punteros directos, un indirecto simple y un indirecto doble. Se sabe que los punteros son de 64 bits y el tamaño de bloque es de 1 KiB.",
+     "parts": [
+       {"label": "a", "statement": "¿Es posible copiar el archivo de un FS al otro? En caso afirmativo, indique cuántos bloques serían necesarios en el Ext3 para almacenar la copia. De lo contrario, proponga un esquema para el i-nodo de forma tal que sea posible copiar dicho archivo."},
+       {"label": "b", "statement": "¿Cuántos bloques habría que acceder para leer desde el byte 10.000 al 400.000?"},
+       {"label": "c", "statement": "Si se desea reemplazar el archivo de Ext2 para que referencie al que se copió (y así evitar inconsistencias), ¿qué tipo de link se debería utilizar? ¿Por qué no el otro? Justifique."}
+     ],
+     "data": {"archivo": "16MiB", "fs_origen": "Ext2", "fs_destino": "Ext3", "ptrs_directos": 10, "ind_simple": 1, "ind_dobles": 1, "ptr_bits": 64, "block_size": "1KiB", "lectura_bytes": [10000, 400000]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

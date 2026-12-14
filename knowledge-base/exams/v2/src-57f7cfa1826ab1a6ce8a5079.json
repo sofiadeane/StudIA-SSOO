@@ -1,0 +1,42 @@
+{
+  "exam_id": "src-57f7cfa1826ab1a6ce8a5079",
+  "source_file": "Final 2023-02-14.pdf",
+  "date": "2023-02-14",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Un soft link es mejor que un hard link si se los compara en versatilidad de almacenamiento en diversos volúmenes y espacio ocupado en disco.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "El tamaño de una tabla de páginas invertida no varía nunca, independientemente de la cantidad de los procesos activos o su tamaño.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un esquema de segmentación, al traer o remover un segmento desde/hacia memoria, alcanza con actualizar en la tabla de segmentos el atributo “Presencia”, indicando si está o no en memoria.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "En un sistema monoprocesador, dos procesos que comparten una variable global no tendrán problemas de concurrencia si la sentencia que usa dicha variable realiza una operación aritmética de resta, como “variable = variable – 1”",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "En los algoritmos FIFO y HRRN, un proceso podría monopolizar el Procesador de manera permanente.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un sistema de alta sofisticación decide competir con OpenIA, para armar un chat que pueda responder preguntas de seres humanos. Para dicho entrenamiento, se arma una simulación con 3 procesos, que intentan coordinar la reproducción de una conocida frase realizada por un futbolista: “Qué mirás bobo, andá pa allá, bobo”.\n\n| Proceso 1 | Proceso 2 | Proceso 3 |\n|---|---|---|\n| while(true){<br>&nbsp;&nbsp;printf(“bobo”)<br>} | while(true){<br>&nbsp;&nbsp;printf(“Qué mirás”);<br>} | while(true){<br>&nbsp;&nbsp;printf(“andá pa allá”)<br>} |",
+     "parts": [
+       {"label": "a", "statement": "Sincronice los procesos utilizando semáforos para lograr que los procesos reproduzcan de manera permanente la famosa frase."},
+       {"label": "b", "statement": "Suponga que se agrega un cuarto proceso, que es el encargado de habilitar que se pronuncie la frase completa, ejecutando la función “iniciar()”, con la restricción de que no puede haber más de 5 pedidos pendientes de iniciar la frase (aclaración: se considera iniciada la frase cuando se dice “Que mirás”). Proponga un pseudo código para dicho proceso, y agregue semáforos y pseudo código necesario en los procesos que se necesite para cumplir con dicho requerimiento"}
+     ],
+     "data": {"procesos": {"P1": "printf(bobo)", "P2": "printf(Qué mirás)", "P3": "printf(andá pa allá)"}, "max_pedidos_pendientes": 5},
+     "has_figure": true, "figure_note": "Tabla de tres columnas con el pseudocódigo while(true){printf(...)} de cada proceso; transcripta en el enunciado.", "confidence": "high", "notes": ""},
+    {"qid": "src-57f7cfa1826ab1a6ce8a5079:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "En un Sistema Operativo que planifica utilizando el algoritmo Round Robin (Q=3), están ejecutando dos procesos que crearon hilos de usuario con una biblioteca que planifica por medio del algoritmo SJF sin desalojo. Dada la siguiente traza:\n\n| Proceso | Hilo | Tiempo de Llegada | CPU | E/S | CPU |\n|---|---|---|---|---|---|\n| PROCESO 1 | ULT1.A | 0 | 2 | 2 | 1 |\n| PROCESO 1 | ULT1.B | 0 | 2 | 2 | 3 |\n| PROCESO 2 | ULT2.C | 1 | 2 | 2 | 1 |\n| PROCESO 2 | ULT2.C | 1 | 3 | 1 | 2 |\n\nResponda las siguientes preguntas justificando cada respuestas:",
+     "parts": [
+       {"label": "1", "statement": "Si la biblioteca de hilos utiliza Jacketing:\na. ¿Qué hilo continúa ejecutando en t=2?\nb. Luego de ejecutar el hilo respondido en el punto anterior. ¿Qué hilo debe ejecutar?\nc. Este último hilo ¿en qué instante comenzará a ejecutar?"},
+       {"label": "2", "statement": "Si la biblioteca de hilos NO utiliza Jacketing:\na. ¿Qué hilo continúa ejecutando en t=2?\nb. Si la biblioteca de hilos replanifica luego de cada E/S ¿Qué hilo debe ejecutar luego del hilo respondido en el punto anterior?"}
+     ],
+     "data": {"planificador_procesos": "RR", "quantum": 3, "planificador_ULT": "SJF sin desalojo", "hilos": [{"proceso": 1, "hilo": "ULT1.A", "llegada": 0, "rafagas": [{"cpu": 2}, {"io": 2}, {"cpu": 1}]}, {"proceso": 1, "hilo": "ULT1.B", "llegada": 0, "rafagas": [{"cpu": 2}, {"io": 2}, {"cpu": 3}]}, {"proceso": 2, "hilo": "ULT2.C", "llegada": 1, "rafagas": [{"cpu": 2}, {"io": 2}, {"cpu": 1}]}, {"proceso": 2, "hilo": "ULT2.C (segunda fila, rótulo repetido)", "llegada": 1, "rafagas": [{"cpu": 3}, {"io": 1}, {"cpu": 2}]}]},
+     "has_figure": false, "figure_note": "", "confidence": "medium", "notes": "El PDF rotula las dos filas del Proceso 2 como 'ULT2.C' (la segunda probablemente debería ser otro nombre); se transcribió literal. Los incisos del PDF están numerados 1. y 2. con subincisos a., b., c.; se pusieron como parts con labels '1' y '2'."}
+  ]
+}

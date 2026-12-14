@@ -1,0 +1,131 @@
+{
+  "exam_id": "src-7e5f7530fcbce9a60d2d3f00",
+  "source_file": "Final 2024-02-27.pdf",
+  "date": "2024-02-27",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios. (La página 2 del PDF contiene una resolución con respuestas; no se transcribe.)",
+  "questions": [
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En filesystem, usando la asignación enlazada, la mejor manera de lograr la menor fragmentación interna es aplicando la técnica de next fit.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Dentro de una aplicación conformada por varios procesos monohilo, ejecutando en un sistema monoprocesador, no hay concurrencia.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El PSW es un conjunto de registros que no pueden ser manipulados explícita y arbitrariamente por los procesos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Los archivos de un file system basado en I-Nodos no pueden ser accedidos de manera secuencial.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si en el análisis del estado de un sistema se verifica que existe una espera circular a través de un grafo de asignación de recursos, entonces podría concluirse que existe un deadlock sin la necesidad de mayor análisis.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un sistema que utiliza Round Robin con Q=3 se ejecutan 2 procesos. El proceso A tiene 2 hilos de usuario cuya biblioteca utiliza SJF sin desalojo.\n\n| Proceso | Hilo | Arribo | CPU | E/S | CPU | E/S | CPU | E/S | CPU |\n|---|---|---|---|---|---|---|---|---|---|\n| A | ULTA1 | 0 | 2 | 1 | 1 | 2 | 1 | 1 | 4 |\n| A | ULTB1 | 0 | 3 | 2 | 1 | - | - | - | - |\n| B | KLTB1 | 3 | 4 | 2 | 2 | - | - | - | - |\n| B | KLTB2 | 16 | 5 | - | - | - | - | - | - |",
+      "parts": [
+        {"label": "a", "statement": "Realice el diagrama GANTT según la traza de ejecución que muestra la tabla."},
+        {"label": "b", "statement": "En el caso en que la biblioteca ULT utilice jacketing ¿Cuándo comenzaría la ejecución de KLTB1?"}
+      ],
+      "data": {
+        "planificador_corto_plazo": "Round Robin",
+        "quantum": 3,
+        "biblioteca_ult_proceso_A": "SJF sin desalojo",
+        "hilos": [
+          {"proceso": "A", "hilo": "ULTA1", "arribo": 0, "rafagas": [["CPU", 2], ["ES", 1], ["CPU", 1], ["ES", 2], ["CPU", 1], ["ES", 1], ["CPU", 4]]},
+          {"proceso": "A", "hilo": "ULTB1", "arribo": 0, "rafagas": [["CPU", 3], ["ES", 2], ["CPU", 1]]},
+          {"proceso": "B", "hilo": "KLTB1", "arribo": 3, "rafagas": [["CPU", 4], ["ES", 2], ["CPU", 2]]},
+          {"proceso": "B", "hilo": "KLTB2", "arribo": 16, "rafagas": [["CPU", 5]]}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Mismo ejercicio que el de 23/05/2023. El hilo del proceso A se llama ULTB1 en la tabla, tal como figura impreso."
+    },
+    {
+      "qid": "src-7e5f7530fcbce9a60d2d3f00:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema maneja memoria virtual utilizando paginación bajo demanda, con direcciones lógicas de 16 bits, asignando hasta 4 frames por proceso, con sustitución local y algoritmo de reemplazo LRU. La tabla de páginas del proceso A es la siguiente:\n\n| Página | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Frame | 5 | - | - | 9 | 7 | 1 | - | - | - | - |\n| Últ. ref | 200 | - | - | 400 | 300 | 100 | - | - | - | - |",
+      "parts": [
+        {"label": "a", "statement": "Indique la traza de ejecución, señalando los fallos de página que ocurren si el proceso A realiza las siguientes referencias: A000h, 0300h, 3500h, 1000h, 4100h y A001h\nSe sabe que todas las referencias son válidas y la primera (A000h) no produce PF. Además, los frames se cargaron en orden ascendente."},
+        {"label": "b", "statement": "En qué referencia cambiaría la traza de ejecución si se utilizara FIFO como algoritmo de reemplazo? Justifique sin volver a realizar el ejercicio."}
+      ],
+      "data": {
+        "direccion_logica_bits": 16,
+        "frames_max_por_proceso": 4,
+        "reemplazo": "LRU, sustitución local",
+        "tabla_paginas_A": {"0": {"frame": 5, "ult_ref": 200}, "3": {"frame": 9, "ult_ref": 400}, "4": {"frame": 7, "ult_ref": 300}, "5": {"frame": 1, "ult_ref": 100}},
+        "referencias": ["A000h", "0300h", "3500h", "1000h", "4100h", "A001h"]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Las páginas 1, 2, 6, 7, 8, 9 tienen '-' (no presentes)."
+    }
+  ]
+}

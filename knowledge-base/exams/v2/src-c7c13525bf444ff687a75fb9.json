@@ -1,0 +1,41 @@
+{
+  "exam_id": "src-c7c13525bf444ff687a75fb9",
+  "source_file": "Final 2024-05-10.pdf",
+  "date": "2024-05-10",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas",
+  "questions": [
+    {"qid": "src-c7c13525bf444ff687a75fb9:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "El algoritmo del banquero permite que el sistema reaccione inmediatamente ante la ocurrencia de Deadlock.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-c7c13525bf444ff687a75fb9:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "En un algoritmo de planificación Virtual Round Robin algunos procesos con ráfagas de CPU muy largas pueden sufrir inanición si el quantum es muy corto.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-c7c13525bf444ff687a75fb9:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un filesystem como FAT, agregar un bitmap de bloques libres (solamente en memoria, sin persistir a disco) mejoraría la performance del sistema.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-c7c13525bf444ff687a75fb9:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "La presencia de la espera activa en un proceso para proteger secciones críticas, implica que se está utilizando soluciones de software.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-c7c13525bf444ff687a75fb9:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Utilizar paginación multinivel en un sistema con memoria virtual permite que el tamaño ocupado por tablas de páginas en memoria RAM sea en general menor comparado con utilizar paginación tradicional.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-c7c13525bf444ff687a75fb9:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un sistema de archivos tipo UNIX tiene inodos compuesto por 12 punteros directos, 1 puntero indirecto simple y 1 puntero indirecto doble. Además, en este sistema el tamaño del puntero es de 4 bytes y el del bloque es de 2 KiB. Se sabe que los bloques leídos quedan cacheados en memoria ram por un tiempo indeterminado.",
+     "parts": [
+       {"label": "a", "statement": "Calcule:\n i) El tamaño máximo teórico que podría tener un archivo.\n ii) El tamaño máximo teórico que podría tener el file system."},
+       {"label": "b", "statement": "Si se desea copiar dos hardlinks de un mismo archivo de 25 KiB a un FAT32 con bloques de 2048 bytes.\n i) ¿Cuántos bloques tuvieron que ser leídos desde el disco del Sistema tipo Unix?\n ii) ¿Cuántos clusters tuvieron que ser escritos en FAT32?"}],
+     "data": {"direct_pointers": 12, "simple_indirect": 1, "double_indirect": 1, "pointer_bytes": 4, "block_size": "2 KiB", "file_KiB": 25, "fat32_block_bytes": 2048},
+     "has_figure": false, "figure_note": "", "confidence": "high",
+     "notes": "El PDF incluye una página 2 con la resolución (no transcripta)."},
+    {"qid": "src-c7c13525bf444ff687a75fb9:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un sistema maneja memoria virtual utilizando paginación bajo demanda, con direcciones lógicas de 16 bits, asignando hasta 4 frames por proceso, con sustitución local y algoritmo de reemplazo LRU. La tabla de páginas del proceso A es la siguiente:\n\n| Página | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Frame | 5 | - | - | 9 | 7 | 1 | - | - | - | - |\n| Últ. ref | 200 | - | - | 400 | 300 | 100 | - | - | - | - |",
+     "parts": [
+       {"label": "a", "statement": "Indique la traza de ejecución, señalando los fallos de página que ocurren si el proceso A realiza las siguientes referencias: A000h, 0300h, 3500h, 1000h, 4100h y A001h\nSe sabe que todas las referencias son válidas y la primera (A000h) no produce PF. Además, los frames se cargaron en orden ascendente."},
+       {"label": "b", "statement": "En qué referencia cambiaría la traza de ejecución si se utilizara FIFO como algoritmo de reemplazo? Justifique sin volver a realizar el ejercicio."}],
+     "data": {"logical_address_bits": 16, "max_frames_per_process": 4, "replacement": "LRU local", "page_table": {"0": {"frame": 5, "last_ref": 200}, "3": {"frame": 9, "last_ref": 400}, "4": {"frame": 7, "last_ref": 300}, "5": {"frame": 1, "last_ref": 100}}, "references_hex": ["A000h", "0300h", "3500h", "1000h", "4100h", "A001h"]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

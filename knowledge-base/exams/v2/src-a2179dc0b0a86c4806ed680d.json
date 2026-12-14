@@ -1,0 +1,47 @@
+{
+  "exam_id": "src-a2179dc0b0a86c4806ed680d",
+  "source_file": "Final 2024-03-05.pdf",
+  "date": "2024-03-05",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas",
+  "questions": [
+    {"qid": "src-a2179dc0b0a86c4806ed680d:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Si dos hilos de un mismo proceso operan sobre el mismo archivo para lectura/escritura, los resultados de las operaciones podrían no ser consistentes, independientemente de que sean hilos ULTs o KLTs.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Tanto en Prevención como en Evasión de deadlocks, se finaliza a los procesos que se encuentran en una espera circular.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "La tabla de páginas invertida nunca cambia su tamaño durante la ejecución de un Proceso.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Tanto en EXT2 como en FAT, al corromperse un bloque de un archivo, siempre se podrá seguir accediendo al resto de bloques del archivo.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "En los algoritmos de planificación de corto plazo sin desalojo, se tiene la desventaja de que un Proceso puede monopolizar la CPU, pero si esto nunca ocurre, no se genera inanición.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "La Constructora SRL ha optado por adquirir varios discos externos de 0,5 TiB para satisfacer las necesidades de sus empleados. Estos dispositivos están formateados en EXT2, con bloques de 1024 Bytes y punteros de 32 bits. La configuración incluye 12 punteros directos, 1 indirecto simple y dos indirectos dobles. Los alumnos deberán abordar los siguientes ítems:",
+     "parts": [
+       {"label": "a", "statement": "¿Será posible para el empleado almacenar un archivo de 52 MiB en este disco? En caso afirmativo, indique cuánto espacio podría crecer (en MiB), considerando que su información administrativa ocupa 1 MiB. En caso contrario, proporcione la cantidad de espacio faltante (en MiB) con dicha configuración."},
+       {"label": "b", "statement": "¿Cuántos accesos son necesarios para leer 3024 bloques de datos de un archivo, comenzando desde el byte 13312?"},
+       {"label": "c", "statement": "Indiquen la diferencia (en GiB) que existiría entre el tamaño máximo teórico y el tamaño real del FS."}],
+     "data": {"disk_size": "0,5 TiB", "block_size_bytes": 1024, "pointer_bits": 32, "direct_pointers": 12, "simple_indirect": 1, "double_indirect": 2, "file_a_MiB": 52, "admin_info_MiB": 1, "blocks_to_read": 3024, "start_byte": 13312},
+     "has_figure": false, "figure_note": "", "confidence": "high",
+     "notes": "El PDF incluye una página 2 con la resolución (no transcripta, solo se transcribe el enunciado)."},
+    {"qid": "src-a2179dc0b0a86c4806ed680d:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un SO con un planificador a corto plazo que implementa un algoritmo Round Robin Q=2 y la biblioteca de hilos de usuario utiliza un algoritmo SJF (sin desalojo). Los hilos solicitan las operaciones de E/S a través de la biblioteca.\n\n| Proceso | Hilos | Arribo | CPU | E/S | CPU |\n|---|---|---|---|---|---|\n| Proceso 1 | ULT1.1 | 0 | 4 | 1 | 2 |\n| Proceso 1 | ULT1.2 | 1 | 1 | 1 | 1 |\n| Proceso 2 | KLT 2 | 1 | 3 | 1 | 2 |",
+     "parts": [
+       {"label": "a", "statement": "Realice el diagrama de Gantt correspondiente a la ejecución de los hilos"},
+       {"label": "b", "statement": "Mencione los instantes en los cuales se produce una llamada o ejecución de la biblioteca de hilos (aclarando si también ocurre una syscall o no)"},
+       {"label": "c", "statement": "Sin rehacer el diagrama ¿A partir de qué instante cambiaría en caso que la biblioteca de hilos utilizase la técnica de Jacketing?"},
+       {"label": "d", "statement": "¿Quiénes seguirían ejecutando si el ULT 1.1 ejecutara la syscall de procesos \"exit()\" en el instante 1?"}],
+     "data": {"quantum_RR": 2, "lib_algorithm": "SJF sin desalojo", "threads": [
+       {"process": "Proceso 1", "thread": "ULT1.1", "arrival": 0, "cpu1": 4, "io": 1, "cpu2": 2},
+       {"process": "Proceso 1", "thread": "ULT1.2", "arrival": 1, "cpu1": 1, "io": 1, "cpu2": 1},
+       {"process": "Proceso 2", "thread": "KLT 2", "arrival": 1, "cpu1": 3, "io": 1, "cpu2": 2}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

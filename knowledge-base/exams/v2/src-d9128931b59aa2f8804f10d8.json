@@ -1,0 +1,30 @@
+{
+  "exam_id": "src-d9128931b59aa2f8804f10d8",
+  "source_file": "Final 2018-02-06.pdf",
+  "date": "2018-02-06",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-d9128931b59aa2f8804f10d8:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Si una aplicación lograra insertar un código para manejar una interrupción (supongamos, la de i/o del teclado), la integridad del sistema se podría ver totalmente afectada", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d9128931b59aa2f8804f10d8:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "El tamaño mínimo que un proceso ocupará en memoria virtual está determinado exclusivamente por los segmentos de código y datos estáticos.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d9128931b59aa2f8804f10d8:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "La imagen de un proceso cuando se elimina de memoria cuando pasa al estado suspendido/listo", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "medium", "notes": "El enunciado impreso parece incompleto/mal redactado (sin verbo principal); transcripto literal."},
+    {"qid": "src-d9128931b59aa2f8804f10d8:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Los cambios necesarios en el algoritmo Round Robin en búsqueda de la máxima equidad inevitablemente traen aparejados una baja en la tasa de procesamiento del sistema", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d9128931b59aa2f8804f10d8:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "En un sistema de archivos con asignación enlazada, la máxima fragmentación interna que podría ocurrir en un archivo es ½ del tamaño del bloque", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d9128931b59aa2f8804f10d8:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un disco de 4 GiB, formateado con FAT32, con clusters de 4KiB y sectores de 1KiB, atiende pedidos utilizando NSTEP-CSCAN (una variante de NSTEP-SCAN, con las mejoras que otorga CSCAN), con N=3. En un instante llegan pedidos a las pistas 10, 50, 30, 210, y después de 60ms aparecen los pedidos 60, 220 y 50.\nIndique el orden de atención de los pedidos, sabiendo que el brazo comienza en la pista 70, que el tiempo entre pistas es de 1ms.\n\nNota: La etiqueta del disco rígido menciona que hay 4 platos (es decir, 8 caras) y 1024 sectores por pista.",
+     "parts": [],
+     "data": {"disco": "4 GiB", "fs": "FAT32", "cluster": "4KiB", "sector": "1KiB", "algoritmo": "NSTEP-CSCAN", "N": 3, "pedidos_iniciales_pistas": [10, 50, 30, 210], "pedidos_tras_60ms_pistas": [60, 220, 50], "pista_inicial": 70, "tiempo_entre_pistas_ms": 1, "platos": 4, "caras": 8, "sectores_por_pista": 1024},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d9128931b59aa2f8804f10d8:E2", "section": "exercise", "number": 2, "pages": [1], "type": "code",
+     "statement": "Un reconocido artista decide modelar el manejo de un auto para poder aprender dicha destreza que considera todavía no tiene dominada. Su nombre es Chano Cocarpentier. En la clase de manejo le pasan el siguiente pseudo-código, el cual consiste en cuatro procesos para sus manos y pies:\n\n| Pie Izquierdo | Pie Derecho | Mano derecha | Mano Izquierda |\n|---|---|---|---|\n| if (paredEnfrente) {<br>frenar()<br>}<br>pisar_embrague()<br>soltar_embrague() | if (paredEnfrente) {<br>frenar()<br>}<br>pisar_acelerador() | poner_cambio()<br>acomod_anteojos()<br>componer_canción() | acomod_anteojos()<br>agarrar_volante() |\n\nChano tiene la lamentable tendencia de intentar pisar el freno con cualquier pie, por lo tanto intentará al menos no hacerlo con ambos al mismo tiempo. También hará lo propio con los anteojos, los cuales se suelen acomodar con cualquier mano (pero le dijeron que no lo haga con las dos a la vez porque podría ser peligroso). Según le dijeron en la escuela de manejo, él debería primero pisar el embrague, luego poner el cambio, luego agarrar el volante con la mano izquierda, luego soltar el embrague, y luego pisar el acelerador.\n\nSe pide que, sin que se produzca deadlock ni starvation, le ayude a Chano sincronizando dicho pseudo-código utilizando semáforos.",
+     "parts": [], "data": {"procesos": ["Pie Izquierdo", "Pie Derecho", "Mano derecha", "Mano Izquierda"]},
+     "has_figure": true, "figure_note": "Cuatro bloques de pseudocódigo en tabla (Pie Izquierdo, Pie Derecho, Mano derecha, Mano Izquierda), transcriptos en celdas con <br>.", "confidence": "high", "notes": ""}
+  ]
+}

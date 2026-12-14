@@ -1,0 +1,40 @@
+{
+  "exam_id": "src-3171da8ae00722820f17e439",
+  "source_file": "Final 2022-05-26.pdf",
+  "date": "2022-05-26",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-3171da8ae00722820f17e439:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En un programa donde existan condiciones de carrera, seguramente se producirán interbloqueos en el corto o largo plazo",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "En un filesystem como FAT, agregar un bitmap de bloques libres (solamente en memoria, sin persistir a disco) mejoraría la performance del sistema.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un sistema con memoria virtual, un proceso que no realiza syscalls relacionadas con e/s podría igualmente terminar bloqueado esperando una lectura o escritura de disco.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Uno de los grandes problemas de las bibliotecas de ULTs es que no permiten multiprocesamiento. Afortunadamente, esto puede solucionarse si se implementa jacketing.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Un proceso que implementa todas sus E/S en modo no-bloqueante sería más priorizado bajo una planificación con algoritmo SJF que con Round Robin.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Se dispone de un sistema operativo con algoritmo de planificación HRRN, donde los procesos usan hilos de usuario con planificación RR con Q = 2.\nDada la siguiente traza de procesos:\n\n| | | LLEGADA | CPU | I/O | CPU |\n|---|---|---|---|---|---|\n| PROCESO 1 | ULT1 | 0 | 7 | - | - |\n| PROCESO 1 | ULT2 | 3 | 6 | - | - |\n| PROCESO 2 | ULT3 | 1 | 3 | 1 | 2 |\n| PROCESO 2 | ULT4 | 2 | 3 | 2 | 4 |\n\nSe pide:",
+     "parts": [
+       {"label": "a", "statement": "Grafique el diagrama de gantt"},
+       {"label": "b", "statement": "Indique los instantes donde hayan ocurrido cambios de modo, interrupciones, y calcule la tasa de procesamiento promedio del sistema."}
+     ],
+     "data": {"planificador_procesos": "HRRN", "planificador_ULT": "RR", "quantum_ULT": 2,
+              "hilos": [{"proceso": 1, "ult": "ULT1", "llegada": 0, "rafagas": [{"cpu": 7}]}, {"proceso": 1, "ult": "ULT2", "llegada": 3, "rafagas": [{"cpu": 6}]}, {"proceso": 2, "ult": "ULT3", "llegada": 1, "rafagas": [{"cpu": 3}, {"io": 1}, {"cpu": 2}]}, {"proceso": 2, "ult": "ULT4", "llegada": 2, "rafagas": [{"cpu": 3}, {"io": 2}, {"cpu": 4}]}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-3171da8ae00722820f17e439:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Se dispone de un sistema con particionamiento dinámico, y ocurre la siguiente secuencia de eventos:\n\n- Se carga el Proceso 1 (10 MB), se carga el proceso 2 (12 MB), se carga el proceso 3 ( 6 MB), se descarga el proceso 2, se carga el Proceso 4 (6 MB), se descarga el Proceso 1, se carga el proceso 5 (8 MB), se carga el proceso 1 (10 MB), se carga el proceso 6 (8 MB)\n\nAsumiendo que el algoritmo de ubicación es Best fit (mejor ajuste), indique el estado de la memoria en cada caso. Indique también si en algun momento ocurrió algún tipo de fragmentación.",
+     "parts": [],
+     "data": {"particionamiento": "dinámico", "ubicacion": "Best fit", "eventos": [["carga", "P1", 10], ["carga", "P2", 12], ["carga", "P3", 6], ["descarga", "P2"], ["carga", "P4", 6], ["descarga", "P1"], ["carga", "P5", 8], ["carga", "P1", 10], ["carga", "P6", 8]], "unidad": "MB"},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "El enunciado no indica el tamaño total de la memoria."}
+  ]
+}

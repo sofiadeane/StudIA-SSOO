@@ -1,0 +1,45 @@
+{
+  "exam_id": "src-49a070f5fd856d31486a498b",
+  "source_file": "Final 2022-12-21.pdf",
+  "date": "2022-12-21",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-49a070f5fd856d31486a498b:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Las instrucciones privilegiadas sólo pueden ser ejecutadas por el sistema operativo.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-49a070f5fd856d31486a498b:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Los permisos que indican qué puede hacer un Hilo (en términos de operaciones sobre archivos) son iguales para todos los Hilos de ese mismo Proceso.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-49a070f5fd856d31486a498b:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Cuando no se utiliza Memoria Virtual, no es necesario el acceso a la TLB debido que no se producirán Page Fault.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-49a070f5fd856d31486a498b:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "De los tres mecanismos de asignación de datos a archivos (continua, enlazada e indexada), el mecanismo indexado es el que más espacio ocupa en el FCB",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-49a070f5fd856d31486a498b:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Un proceso cuyos hilos sufren condición de carrera es menos propenso a que los mismos sufran deadlock entre sí.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-49a070f5fd856d31486a498b:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Si se tiene un disco rígido de 4 TiB, y se desea formatear con FAT32:",
+     "parts": [
+       {"label": "a", "statement": "¿Cuál sería el tamaño mínimo de cluster para poder direccionar el disco? (descartando el espacio ocupado por la información administrativa del filesystem)"},
+       {"label": "b", "statement": "Si en este esquema se almacena un archivo de 491521 bytes, ¿Qué espacio en disco ocuparía?"},
+       {"label": "c", "statement": "¿Qué tamaño tendría la FAT si se usara el mismo tamaño de cluster para formatear un pendrive de 1 TiB?"},
+       {"label": "d", "statement": "Grafique las entradas de directorio, un extracto de la fat y de los bloques del volumen para explicitar la existencia de dos archivos, uno de 10 KiB  y otro de 20 KiB."}
+     ],
+     "data": {"disco": "4TiB", "fs": "FAT32", "archivo_bytes": 491521, "pendrive": "1TiB", "archivos_grafico": ["10KiB", "20KiB"]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "La página 2 del PDF contiene la resolución; no se transcribe."},
+    {"qid": "src-49a070f5fd856d31486a498b:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "En un sistema que soporta semáforos con bloqueo ejecuta actualmente un proceso con 2 hilos, teniendo en cuenta la siguiente porción de pseudocódigo:\n\n| Hilo 1 | Hilo 2 |\n|---|---|\n| uint32_t valor = cálculo()<br>wait(sem1)<br>wait(mutex)<br>&nbsp;&nbsp;acumulador += valor<br>signal(mutex)<br>signal(sem2) | uint32_t valor = cálculo()<br>wait(mutex)<br>wait(sem2)<br>&nbsp;&nbsp;acumulador += valor<br>signal(mutex)<br>signal(sem1) |\n\nsem1=1 ; sem2=0 ; mutex=1\n\nNota: “acumulador” es una variable global del Proceso",
+     "parts": [
+       {"label": "a", "statement": "Encuentre un orden de ejecución de los mismos donde se produzca un Deadlock. ¿Qué algoritmo de planificación podría estar siendo usado para que ello ocurra?"},
+       {"label": "b", "statement": "Sabiendo que los semáforos utilizados son propios del Proceso, de generarse un Deadlock ¿Tendría algún impacto sobre otros Procesos del sistema? ¿Cambiaría su respuesta si los semáforos estuviesen implementados sin bloqueo?"},
+       {"label": "c", "statement": "Proponga un cambio en el pseudocódigo para que ya no pueda ocurrir Deadlock."}
+     ],
+     "data": {"hilo1": ["valor = cálculo()", "wait(sem1)", "wait(mutex)", "acumulador += valor", "signal(mutex)", "signal(sem2)"], "hilo2": ["valor = cálculo()", "wait(mutex)", "wait(sem2)", "acumulador += valor", "signal(mutex)", "signal(sem1)"], "semaforos_iniciales": {"sem1": 1, "sem2": 0, "mutex": 1}},
+     "has_figure": true, "figure_note": "Tabla de dos columnas (Hilo 1 / Hilo 2) con el pseudocódigo de cada hilo; transcripta en el enunciado.", "confidence": "high", "notes": ""}
+  ]
+}

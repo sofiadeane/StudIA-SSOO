@@ -1,0 +1,125 @@
+{
+  "exam_id": "src-6f83747082d68a4954160ab4",
+  "source_file": "Final 2019-12-10.pdf",
+  "date": "2019-12-10",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-6f83747082d68a4954160ab4:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si un proceso lograra modificar el registro PC de forma malintencionada, podría lograr ejecutar instrucciones por fuera de su espacio de direcciones.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Sería imposible para un proceso poder realizar dos operaciones de E/S en paralelo, aún si las mismas fueran sobre distintos discos.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "A diferencia del algoritmo de detección, en el algoritmo del banquero es obligatorio que los procesos declaren de antemano la cantidad máxima de recursos que van a utilizar, sin poder pedir nuevos recursos posteriormente.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La MMU se encarga de crear la tabla de páginas de un proceso, inicializarla, y accederla cuando es necesario realizar una traducción (a menos que encuentre dicha información en la TLB).",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si el módulo de planificación falla en un kernel monolítico, todo el sistema fallaría. No ocurriría lo mismo en una arquitectura microkernel.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Peter se une a Los Palmeras para preparar la fiesta de Colón. Para ello, programa una serie de scripts que simulan su gran éxito. Los procesos corren infinitamente, y deben repetir la frase \"A E E A Yo soy Sabalero. A E E A Sabalero, Sabalero\". Dado que la idea es que el público participe, los procesos \"Sabale\" y \"Público\" deberían alternarse para correr una vez cada uno.\n\n| A (N instancias) | E (N instancias) | Sabalero (1 instancia) | Público (1 instancia) |\n|---|---|---|---|\n| while(1) {<br>  print(\"A\");<br>  print(\"A\");<br>} | while(1) {<br>  print(\"E\");<br>} | while(1) {<br>  print(\"Yo soy Sabalero\");<br>  print(\"Sabalero, Sabalero\");<br>} | while(1) {<br>  print(\"Yo soy Sabalero\");<br>  print(\"Sabalero, Sabalero\");<br>} |\n\nSincronice los procesos utilizando únicamente semáforos para garantizar el correcto orden, sabiendo que las funciones proximo() y actual() devuelven 0 si el proceso es \"Sabale\" y 1 si el proceso es \"público\", y pueden ser usadas de ser necesario.",
+      "parts": [],
+      "data": {
+        "instances": {"A": "N", "E": "N", "Sabalero": 1, "Publico": 1},
+        "frase": "A E E A Yo soy Sabalero. A E E A Sabalero, Sabalero",
+        "proximo_actual": "devuelven 0 si el proceso es 'Sabale' y 1 si es 'público'"
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de cuatro columnas con pseudocódigo de A, E, Sabalero y Público (transcrito en el enunciado).",
+      "confidence": "high",
+      "notes": "Texto 'Sabale' y 'Sabalero' tal cual impreso."
+    },
+    {
+      "qid": "src-6f83747082d68a4954160ab4:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Dado un filesystem FAT con punteros de 2 bytes y bloques de 64 Kb.",
+      "parts": [
+        {"label": "-", "statement": "Calcule el tamaño máximo real del mismo, sabiendo que la partición donde se encuentra es de 2Gb y el disco es de 8 Gb ."},
+        {"label": "-", "statement": "Repita el cálculo, pero modificando el tamaño de bloque de manera tal que la fragmentación en archivos de 16000 bytes sea la mínima posible (justificando si la solución propuesta tiene también algún aspecto negativo)."},
+        {"label": "-", "statement": "¿Se podría crear un archivo vacío? En caso afirmativo, ¿Cuánto espacio ocuparía en disco?"},
+        {"label": "-", "statement": "Calcule el porcentaje de espacio ocupado por la tabla FAT en los primeros dos puntos."}
+      ],
+      "data": {
+        "tipo": "FAT",
+        "puntero_bytes": 2,
+        "bloque": "64 Kb",
+        "particion": "2Gb",
+        "disco": "8 Gb",
+        "tamano_archivo_bytes_punto2": 16000
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Unidades 'Kb', 'Gb' tal cual impresas."
+    }
+  ]
+}

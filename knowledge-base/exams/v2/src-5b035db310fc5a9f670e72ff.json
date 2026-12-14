@@ -1,0 +1,127 @@
+{
+  "exam_id": "src-5b035db310fc5a9f670e72ff",
+  "source_file": "Final 2026-02-10.pdf",
+  "date": "2026-02-10",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "De todos los tipos de planificadores, solo los de mediano y largo plazo influyen en el nivel de multiprogramación.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un sistema operativo con arquitectura microkernel mejora el rendimiento en comparación con uno monolítico.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Los procesos que no forman parte de un deadlock no resultan afectados por dicho interbloqueo.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un entorno de paginación simple con memoria virtual, la MMU y la TLB favorecen el rendimiento del sistema porque generan menos page fault.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un sistema de archivos EXT, al eliminar un acceso directo tipo hardlink, el sistema no elimina el inodo porque asume que puede haber otro hardlink apuntando al inodo.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un sistema que utiliza Round Robin Q=2, ejecutan sólo tres procesos y existen dos recursos de E/S (Red y Disco).\n\n| Proceso | Arribo a Ready | CPU | E/S | CPU |\n|---|---|---|---|---|\n| A | 0 | 2 ut | Red (5 ut) | 3 ut |\n| B | 1 | 2 ut | Disco (4 ut) | 3 ut |\n| C | 2 | 2 ut | Red (4 ut) | 3 ut |\n\nut: Unidades de tiempo",
+      "parts": [
+        {"label": "a", "statement": "Realice el diagrama GANTT según la siguiente traza de ejecución."},
+        {"label": "b", "statement": "Indique en qué instantes se produjeron interrupciones y de qué tipo."}
+      ],
+      "data": {
+        "algoritmo": "Round Robin",
+        "quantum": 2,
+        "recursos_es": ["Red", "Disco"],
+        "procesos": [
+          {"proceso": "A", "arribo": 0, "cpu1": 2, "es": "Red", "es_duracion": 5, "cpu2": 3},
+          {"proceso": "B", "arribo": 1, "cpu1": 2, "es": "Disco", "es_duracion": 4, "cpu2": 3},
+          {"proceso": "C", "arribo": 2, "cpu1": 2, "es": "Red", "es_duracion": 4, "cpu2": 3}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "La página 2 del PDF contiene la RESOLUCIÓN de la cátedra (no es enunciado); no se transcribió."
+    },
+    {
+      "qid": "src-5b035db310fc5a9f670e72ff:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Calcule el tamaño máximo teórico y real de un archivo en los siguientes sistemas:",
+      "parts": [
+        {"label": "a", "statement": "Un sistema UFS con 12 punteros directos, 1 indirecto simple, uno doble y dos triples. Se sabe que Los bloques son de 512 bytes y los punteros son de 2 bytes. El disco tiene un tamaño de 10 GB."},
+        {"label": "b", "statement": "Un sistema FAT32 con clusters de 32 KB y un disco de 1 TB."}
+      ],
+      "data": {
+        "a": {"fs": "UFS", "directos": 12, "indirecto_simple": 1, "indirecto_doble": 1, "indirecto_triple": 2, "bloque_bytes": 512, "puntero_bytes": 2, "disco": "10 GB"},
+        "b": {"fs": "FAT32", "cluster": "32 KB", "disco": "1 TB"}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

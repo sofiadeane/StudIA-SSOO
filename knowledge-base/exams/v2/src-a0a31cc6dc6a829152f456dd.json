@@ -1,0 +1,130 @@
+{
+  "exam_id": "src-a0a31cc6dc6a829152f456dd",
+  "source_file": "Final 2018-12-18.pdf",
+  "date": "2018-12-18",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si un recurso puede ser accedido a la vez por un conjunto de procesos, el mismo no puede ser causa de un deadlock entre ellos, pero sí de un livelock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si en un sistema se registra una utilización de CPU demasiado baja, siempre es recomendable aumentar el grado de multiprogramación para mitigar el problema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "A pesar de que el algoritmo clock modificado es uno de los pocos que toma en cuenta el bit de modificado a la hora de decidir qué página reemplazar, este bit es necesario aún cuando se utilice cualquier otro algoritmo de reemplazo.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Se detecta que en el Filesystem de un sistema, los archivos pequeños ocupan mucho más espacio en disco que el contenido que almacenan. Reducir el tamaño de bloques del Filesystem ayudaría a mitigar el problema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un proceso que implementa todas sus E/S en modo no-bloqueante se vería más beneficiado bajo una planificación con algoritmo SJF que con Round Robin, ya que no tiene que esperar a que finalice la operación para continuar.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Papá Noel se prepara para Navidad, y entrega sus regalos en diferentes tandas. Para ello, pone a trabajar a sus gnomos y renos. Los gnomos arman juguetes a toda velocidad y los colocan en la bolsa roja, siempre y cuando Papá Noel no se la haya llevado. La bolsa es devuelta, cuando termina una tanda de entregas. Los renos aceleran y frenan, para luego esperar a que se entregue un juguete, y reiniciar el ciclo.\nNAVIDAD vale \"TRUE\" hasta que, pasadas 24hs, se cambia automáticamente a \"FALSE\". REGALOS se inicializó en cero.\n\n| Gnomo (N instancias) | Reno (9 instancias) | Papá Noel (1 instancia) |\n|---|---|---|\n| while(NAVIDAD) {<br>  armar_juguete();<br>  guardar_en_bolsa();<br>  REGALOS ++;<br>} | while(NAVIDAD) {<br>  while(REGALOS > 0) {<br>    acelerar();<br>    frenar();<br>  }<br>} | while(NAVIDAD) {<br>  tomar_bolsa();<br>  while(REGALOS > 0) {<br>    entregar_juguete();<br>    REGALOS --;<br>  }<br>} |",
+      "parts": [
+        {"label": "a", "statement": "Sincronice los procesos utilizando semáforos, para que la entrega de regalos no sufra deadlocks ni inanición."},
+        {"label": "b", "statement": "Para realizar la entrega a tiempo se calcula que hay miles de Papás Noel, cada uno usando sus propios renos. Muestre que la solución anterior no funcionará correctamente (arruinando la Navidad) si no se la adecúa, e indique cómo corregirlo."}
+      ],
+      "data": {
+        "instances": {"Gnomo": "N", "Reno": 9, "Papa Noel": 1},
+        "NAVIDAD": "TRUE hasta 24hs, luego FALSE",
+        "REGALOS_init": 0
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de tres columnas con pseudocódigo de Gnomo, Reno y Papá Noel (transcrito en el enunciado).",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-a0a31cc6dc6a829152f456dd:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Dos procesos, PA y PB, siendo ambos de 64 KiB de tamaño, disponen de tres marcos fijos, 1, 3 y 7, compartidos para ejecutar (con sustitución global y asignación fija), los cuales fueron asignados inicialmente en orden creciente. A su vez, se sabe el estado de las tablas de páginas en un instante dado y que se utiliza el algoritmo Clock modificado para el reemplazo de las mismas, y el puntero se encuentra actualmente en el frame 7.\n\nProceso A\n\n| Página | Frame | P | U | M | Ref |\n|---|---|---|---|---|---|\n| 1 | 7 | 0 | 0 | 1 | 10 |\n| 4 | 7 | 1 | 0 | 0 | 25 |\n| 11 | - | 0 | 0 | 0 | - |\n| 27 | - | 0 | 0 | 0 | - |\n\nProceso B\n\n| Página | Marco | P | U | M | Ref |\n|---|---|---|---|---|---|\n| 3 | 3 | 1 | 1 | 0 | 30 |\n| 4 | 1 | 0 | 0 | 0 | 20 |\n| 6 | - | 0 | 0 | 0 | - |\n| 8 | 1 | 1 | 1 | 1 | 80 |\n\nLa última dirección lógica fue 20FBh, generó la dirección física 04FBh, y los siguientes pedidos son PA:0FD2h (lectura), PA:122Dh (escritura), PB:134Eh (escritura), PA:0D34h (escritura), PB:2676h (escritura), PA:14EEh (lectura)",
+      "parts": [
+        {"label": "a", "statement": "Teniendo en cuenta la traza de páginas, justifique si se podría haber optimizado significativamente la ejecución de dichos procesos agregando una TLB con PID."},
+        {"label": "b", "statement": "¿Cuántos accesos a disco se produjeron? ¿Hubiese ocurrido la misma cantidad de accesos si se hubiese utilizado LRU?"}
+      ],
+      "data": {
+        "process_size_KiB": 64,
+        "frames": [1, 3, 7],
+        "algorithm": "Clock modificado",
+        "clock_pointer_frame": 7,
+        "ultima_DL": "20FBh",
+        "ultima_DF": "04FBh",
+        "tabla_A": [[1,7,0,0,1,10],[4,7,1,0,0,25],[11,null,0,0,0,null],[27,null,0,0,0,null]],
+        "tabla_B": [[3,3,1,1,0,30],[4,1,0,0,0,20],[6,null,0,0,0,null],[8,1,1,1,1,80]],
+        "tabla_columnas": ["pagina","frame","P","U","M","Ref"],
+        "pedidos": ["PA:0FD2h (lectura)", "PA:122Dh (escritura)", "PB:134Eh (escritura)", "PA:0D34h (escritura)", "PB:2676h (escritura)", "PA:14EEh (lectura)"]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "Tal como está impreso: Proceso A pág 1 y pág 4 ambas con frame 7 (no corregido). Proceso B pág 4 con marco 1 y pág 8 con marco 1."
+    }
+  ]
+}

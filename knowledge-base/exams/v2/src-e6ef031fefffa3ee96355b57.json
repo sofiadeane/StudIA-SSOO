@@ -1,0 +1,48 @@
+{
+  "exam_id": "src-e6ef031fefffa3ee96355b57",
+  "source_file": "Final 2017-07-25.pdf",
+  "date": "2017-07-25",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-e6ef031fefffa3ee96355b57:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Un sistema en el cual los procesos deben solicitar todos los recursos que van a utilizar al iniciarse, es un sistema en el cual nunca ocurrirá un interbloqueo", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-e6ef031fefffa3ee96355b57:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Una llamada al sistema bloqueante, realizada por un KLT, podría hacer que el resto de los KLTs del mismo proceso no puedan continuar su ejecución", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-e6ef031fefffa3ee96355b57:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Además de semáforos, es posible garantizar el orden de los procesos utilizando otras herramientas del Sistema Operativo", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-e6ef031fefffa3ee96355b57:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Todos los algoritmos de planificación, que no se basan en el orden de llegada a \"listos\" para elegir el siguiente proceso, presentan inanición", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-e6ef031fefffa3ee96355b57:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Es posible que un proceso entre en thrashing, siendo el único en ejecución en un determinado momento", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-e6ef031fefffa3ee96355b57:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un Sistema Operativo, el cual planifica utilizando el algoritmo SJF (sin desalojo), corre dos procesos P1 y P2 que acceden a un conjunto de archivos en común. Cada acceso a ellos consume 1ut si el archivo se encuentra en la tabla de archivos abiertos del proceso, 2ut si se encuentra sólo en la tabla global de archivos abiertos y 3ut si nunca fue accedido aún. Se sabe también que el dispositivo de E/S no permite accesos en paralelo, y ambos procesos se encuentran en la cola de listos en el instante 0.\n\n| | | CPU | E/S | CPU | E/S | CPU |\n|---|---|---|---|---|---|---|\n| P1 | KLT 1 | 1 | arch1 | 1 | arch2 | 1 |\n| | KLT 2 | 3 | arch2 | 2 | arch1 | 1 |\n| P2 | KLT 3 | 2 | arch2 | 2 | arch1 | 1 |\n| | | - | - | 3 | arch1 | 1 |\n\nPor último, el proceso P2 utiliza una biblioteca de hilos que planifica utilizando SJF (sin desalojo), y crea un segundo ULT inmediatamente después de finalizar su primera E/S.\n\nIndique los tiempos de finalización de cada proceso o hilo y todo problema que ocurra, justificando con el diagrama de gantt correspondiente y sabiendo que los archivos:",
+     "parts": [
+       {"label": "a", "statement": "son abiertos con locks de lectura y cerrados al final de la ejecución."},
+       {"label": "b", "statement": "son abiertos con locks de escritura y cerrados al final de la ejecución."}
+     ],
+     "data": {"algoritmo": "SJF sin desalojo", "costo_acceso_ut": {"en_tabla_del_proceso": 1, "solo_en_tabla_global": 2, "nunca_accedido": 3}, "llegada_ambos": 0,
+       "hilos": {
+         "P1.KLT1": ["CPU 1", "E/S arch1", "CPU 1", "E/S arch2", "CPU 1"],
+         "P1.KLT2": ["CPU 3", "E/S arch2", "CPU 2", "E/S arch1", "CPU 1"],
+         "P2.KLT3": ["CPU 2", "E/S arch2", "CPU 2", "E/S arch1", "CPU 1"],
+         "P2.ULT2 (fila sin etiqueta)": ["-", "-", "CPU 3", "E/S arch1", "CPU 1"]
+       }},
+     "has_figure": false, "figure_note": "", "confidence": "medium",
+     "notes": "La cuarta fila de la tabla no tiene etiqueta de hilo (celdas '-', '-', 3, arch1, 1); se interpreta como el segundo ULT de P2 pero no está rotulada en el PDF. Etiqueta '-' en las dos primeras celdas transcripta tal cual."},
+    {"qid": "src-e6ef031fefffa3ee96355b57:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un SIstema Operativo corre diferentes procesos que controlan la interacción con diferentes grupos de dispositivos. En este sistema, cada frame tiene un tamaño de 1KB, y en un instante determinado, su tabla de páginas invertida tiene el siguiente contenido:\n\n| Frame | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Página | 0 | 1 | 0 | - | 2 | 0 | 1 | - | - | - |\n| PID | 0 | 0 | 10 | - | 0 | 5 | 5 | - | - | - |\n\nSabiendo que su función de hash es f(Página, PID) = MOD((Página x Página) + (PID x PID), 10), indique:",
+     "parts": [
+       {"label": "a", "statement": "Qué colisiones ocurrieron, y cómo se solucionaron, sabiendo que la función que las trata es Colision(Frame) = Frame + 1"},
+       {"label": "b", "statement": "Qué direcciones físicas generan la direcciones lógica 3DDh y 6FAh (en ese orden), del proceso 4"},
+       {"label": "c", "statement": "Qué dirección lógica se corresponde con la dirección física 987h"},
+       {"label": "d", "statement": "Cuál es el máximo de fallos de página que pudo haber ocurrido para cargar la tabla de páginas"}
+     ],
+     "data": {"tam_frame": "1KB", "hash": "f(Pagina, PID) = MOD((Pagina*Pagina) + (PID*PID), 10)", "colision": "Colision(Frame) = Frame + 1",
+       "tabla_invertida": {"frame": [0,1,2,3,4,5,6,7,8,9], "pagina": [0,1,0,null,2,0,1,null,null,null], "pid": [0,0,10,null,0,5,5,null,null,null]},
+       "direcciones_logicas_pid4_hex": ["3DD", "6FA"], "direccion_fisica_hex": "987"},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

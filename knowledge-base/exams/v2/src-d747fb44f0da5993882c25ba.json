@@ -1,0 +1,130 @@
+{
+  "exam_id": "src-d747fb44f0da5993882c25ba",
+  "source_file": "Final 2019-02-19.pdf",
+  "date": "2018-02-19",
+  "date_status": "confirmed_in_document",
+  "date_note": "El PDF imprime 19/02/2018 pero el nombre del archivo dice 2019-02-19; probablemente error de tipeo en el encabezado. Se transcribe la fecha impresa.",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En caso de disminuir la cantidad de procesos ejecutando, nos aseguramos de no caer en el problema de sobrepaginación.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un algoritmo de planificación de corto plazo sin desalojo generalmente produce menos overhead pero podría caer en starvation sin importar qué criterio utilice.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Dos procesos corriendo concurrentemente, cada uno en un procesador diferente, jamás podrían entrar en deadlock",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Una vez iniciado un proceso, todos los elementos de su imagen pueden ser llevados al área de swap (total o parcialmente) si el algoritmo de reemplazo así lo determina.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El mecanismo de DMA, configurado bajo un bus de datos, permite que el intercambio de datos entre el módulo de DMA y el de E/S se realice usando el bus de control.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un grupo de estudiantes abre un archivo de 11 MB, que se encuentra online. El sitio que permite accederlo funciona utilizando un servidor web, con un file system de tipo EXT2 estándar, sobre un disco de 4 GB. El disco posee bloques de 4 KB (también el file system), 1024 sectores por pista y 8 caras, y planifica los pedidos usando el algoritmo SSTF.\n\nInicialmente, el brazo del disco se encuentra en la pista 0, se sabe que todos los bloques de punteros del archivo en cuestión se encuentran en la pista 5 y los bloques de datos se encuentran ordenados y contiguos, a partir del primer bloque de la pista 10. Indique cuántas pistas se recorrerán para leer este archivo si dos estudiantes lo abren en diferentes computadoras (uno instantes después que el otro) y:\n\na) el servidor web utilizado atiende a cada estudiante usando procesos\nb) el servidor web utilizado atiende a cada estudiante usando KLTs\n\nNota: el puntero utilizado es de 32 bits.",
+      "parts": [
+        {"label": "a", "statement": "el servidor web utilizado atiende a cada estudiante usando procesos"},
+        {"label": "b", "statement": "el servidor web utilizado atiende a cada estudiante usando KLTs"}
+      ],
+      "data": {
+        "archivo": "11 MB",
+        "filesystem": "EXT2 estándar",
+        "disco": "4 GB",
+        "bloque": "4 KB",
+        "sectores_por_pista": 1024,
+        "caras": 8,
+        "planificacion_disco": "SSTF",
+        "pista_inicial_brazo": 0,
+        "pista_bloques_de_punteros": 5,
+        "pista_primer_bloque_de_datos": 10,
+        "puntero_bits": 32,
+        "estudiantes": 2
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "El enunciado dice 'uno instantes después que el otro' (tal cual)."
+    },
+    {
+      "qid": "src-d747fb44f0da5993882c25ba:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un modelo novedoso para intentar entender la realidad mediática de Estados Unidos, la universidad del MIT desarrolla un modelo que simula los interminables tweets de su presidente, Donald Trump.\nTrump publica tweets, aunque por su torpeza al twittear no envía más mensajes si llega a tener 100 de los mismos en su bandeja de salida. Al mismo tiempo Twitter, no desea abrumar a los seguidores así que se asegura que no tengan más de 1000 tweets sin leer. En este modelo, cada tweets de Trump es consumido por un solo Seguidor.\nFinalmente, recién cuando 1 millón de seguidores se han indignado, Trump vuelve a twittear (a excepción de la primera vez).\n\n| Trump (1 instancia) | Twitter (M instancias) | Seguidor de Trump (N instancias) |\n|---|---|---|\n| while (true){<br>  publicar(mensaje, bandeja_salida);<br>} | while(true){<br>  mensaje = extraer(bandeja_salida)<br>  depositar(mensaje, cola)<br>} | while(true){<br>  mensaje2 = extraer(cola)<br>  leer(mensaje2)<br>  indignarse()<br>} |\n\nSincronize el pseudo-código utilizando solamente semáforos, evitando deadlock y starvation.",
+      "parts": [],
+      "data": {
+        "instances": {"Trump": 1, "Twitter": "M", "Seguidor": "N"},
+        "capacidad_bandeja_salida": 100,
+        "max_tweets_sin_leer_en_cola": 1000,
+        "seguidores_indignados_para_retwittear": 1000000
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de tres columnas con pseudocódigo de Trump, Twitter y Seguidor de Trump (transcrito en el enunciado).",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

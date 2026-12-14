@@ -1,0 +1,129 @@
+{
+  "exam_id": "src-89bbac31f34d977385cd3b2f",
+  "source_file": "Final 2023-04-25.pdf",
+  "date": "2023-04-25",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios. (La página 2 del PDF contiene una resolución con respuestas; no se transcribe.)",
+  "questions": [
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Previo a cada ejecución de una instrucción privilegiada, el sistema operativo interviene para verificar que el proceso tenga los privilegios adecuados.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Uno de los grandes problemas de las bibliotecas de ULTs es que no permiten multiprocesamiento. Afortunadamente, esto puede solucionarse si se implementa jacketing.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Un conjunto de procesos A se ejecuta en el mismo sistema que otro conjunto de procesos B con los que no comparten recursos. Si los procesos del conjunto A entraran en deadlock no afectaría a la ejecución de los procesos del conjunto B, pero sí lo haría si fuese un livelock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un filesystem como FAT, agregar un bitmap de bloques libres (solamente en memoria, sin persistir a disco) mejoraría la performance del sistema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El mecanismo de DMA, configurado bajo un bus de datos, permite que el intercambio de datos entre el módulo de DMA y el de E/S se realice usando el bus de control.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En un sistema con planificador de corto plazo Round Robin Q=2, se ponen a ejecutar 2 procesos que implementan hilos de usuario mediante una biblioteca que planifica mediante SJF (sin desalojo) y maneja sus I/O.\n\n| | T. de llegada | CPU | I/O | CPU |\n|---|---|---|---|---|\n| P1 - u1 | 7 | 1 | 1 | 1 |\n| P1 - u2 | 1 | 2 | 3 | 2 |\n| P2 - u1 | 0 | 1 | 1 | 1 |\n| P2 - u2 | 0 | 2 | 2 | 2 |\n\nRealice un diagrama GANTT correspondiente a la ejecución de los procesos.\nResponda: ¿Existe simultaneidad de eventos en algún momento de la traza? De ser afirmativo, indique el instante, los eventos involucrados y la decisión tomada.",
+      "parts": [],
+      "data": {
+        "planificador_corto_plazo": "Round Robin",
+        "quantum": 2,
+        "biblioteca_ult": "SJF sin desalojo, maneja sus I/O",
+        "hilos": [
+          {"hilo": "P1-u1", "llegada": 7, "rafagas": [["CPU", 1], ["IO", 1], ["CPU", 1]]},
+          {"hilo": "P1-u2", "llegada": 1, "rafagas": [["CPU", 2], ["IO", 3], ["CPU", 2]]},
+          {"hilo": "P2-u1", "llegada": 0, "rafagas": [["CPU", 1], ["IO", 1], ["CPU", 1]]},
+          {"hilo": "P2-u2", "llegada": 0, "rafagas": [["CPU", 2], ["IO", 2], ["CPU", 2]]}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-89bbac31f34d977385cd3b2f:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema de archivos tipo UNIX tiene inodos compuesto por 12 punteros directos, 1 puntero indirecto simple y 1 puntero indirecto doble. Además, en este sistema el tamaño del puntero es de 4 bytes y el del bloque es de 2 KiB. Se sabe que los bloques leídos quedan cacheados en memoria ram por un tiempo indeterminado.",
+      "parts": [
+        {"label": "a", "statement": "Calcule:\n i) El tamaño máximo teórico que podría tener un archivo.\n ii) El tamaño máximo teórico que podría tener el file system."},
+        {"label": "b", "statement": "Si se desea copiar dos hardlinks de un mismo archivo de 25 KiB a un FAT32 con bloques de 2048 bytes.\n i) ¿Cuántos bloques tuvieron que ser leídos desde el disco del Sistema tipo Unix?\n ii) ¿Cuántos clusters tuvieron que ser escritos en FAT32?"},
+        {"label": "c", "statement": "¿Cualquier archivo del sistema FAT32 mencionado (independientemente de su tamaño) podría copiarse al sistema UFS?. En caso que su respuesta sea afirmativa o negativa explique por qué y dé un ejemplo."}
+      ],
+      "data": {
+        "inodo": {"punteros_directos": 12, "indirecto_simple": 1, "indirecto_doble": 1},
+        "tam_puntero_bytes": 4,
+        "tam_bloque": "2 KiB",
+        "archivo_b": "25 KiB, dos hardlinks",
+        "fat32_bloque_bytes": 2048
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

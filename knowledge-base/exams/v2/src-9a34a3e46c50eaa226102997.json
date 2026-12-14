@@ -1,0 +1,38 @@
+{
+  "exam_id": "src-9a34a3e46c50eaa226102997",
+  "source_file": "Final 2025-05-20.pdf",
+  "date": "2025-05-20",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas",
+  "questions": [
+    {"qid": "src-9a34a3e46c50eaa226102997:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En el uso de memoria virtual, los algoritmos de reemplazo y el thrashing están relacionados.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "La ejecución de una llamada al sistema evita llamar al SO si no es bloqueante.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Es imposible que un hardlink apunte a un archivo por fuera de la partición de origen.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "Si en el sistema se impide que un proceso adquiera un recurso mientras tiene asignado otro previamente, entonces se garantiza que nunca ocurrirá un deadlock.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Dos ULTs del mismo proceso pueden ejecutar en distintos procesadores si se utiliza la técnica de jacketing.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "En un sistema operativo algoritmo RR con Q=2, grafique el diagrama de gantt, incluyendo al sistema operativo, y señalando los instantes en los cuales ocurran interrupciones..\n\n| | CPU | I/O | CPU |\n|---|---|---|---|\n| Proceso A | 6 | 2 | 2 |\n| Proceso B | 1 | 1 | 1 |\n\nNota:\n- Ambos procesos se encuentran en Ready, donde A llegó primero.\n- Cada process switch insume 2 ut\n- Los siguientes cambios de estado insumen 1 ut: Blocked->Ready, Run->Exit",
+     "parts": [],
+     "data": {"quantum_RR": 2, "process_switch_ut": 2, "blocked_to_ready_ut": 1, "run_to_exit_ut": 1, "processes": [{"name": "A", "cpu1": 6, "io": 2, "cpu2": 2}, {"name": "B", "cpu1": 1, "io": 1, "cpu2": 1}], "initial_ready_order": ["A", "B"]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-9a34a3e46c50eaa226102997:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un proceso de 21 KiB está siendo ejecutado en un sistema operativo que utiliza paginación bajo demanda con asignación fija y reemplazo local, que no puede asignar más de 6 frames por proceso. Además, ejecuta otro proceso que es otra instancia del mismo programa.\n\nLas primeras dos páginas de los procesos pertenecen al código y a algunas constantes que siempre son utilizadas. El resto de las páginas corresponde a una estructura de datos que se recorre de inicio a fin, repetidas veces. La memoria es de 40 KiB (sin considerar el espacio utilizado por el sistema operativo). El proceso completo en memoria ocuparía 6 páginas pero sólo la 0 y la 1 permanecen siempre en memoria.",
+     "parts": [
+       {"label": "a", "statement": "Indique cuáles afirmaciones son ciertas y justifique:\n 1. Los dos procesos generarán page faults constantemente.\n 2. Usar hilos en lugar de procesos podría solucionar el problema.\n 3. Eliminar un proceso reduce la cantidad de accesos a disco."},
+       {"label": "b", "statement": "Sin cambiar los procesos ni el tamaño de la memoria, que puede realizar el sistema operativo para que no se produzcan page faults. Explique cómo lo haría ejemplificando con estructuras utilizadas para la administración de memoria."}],
+     "data": {"process_size": "21 KiB", "max_frames_per_process": 6, "memory": "40 KiB", "pages_per_process": 6, "resident_pages": [0, 1], "instances": 2},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "El enunciado no indica el tamaño de página."}
+  ]
+}

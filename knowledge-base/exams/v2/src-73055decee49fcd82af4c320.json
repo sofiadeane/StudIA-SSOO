@@ -1,0 +1,132 @@
+{
+  "exam_id": "src-73055decee49fcd82af4c320",
+  "source_file": "Final 2025-12-02.pdf",
+  "date": "2025-12-02",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-73055decee49fcd82af4c320:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "El algoritmo Round Robin mejora el  tiempo de respuesta promedio con respecto a FIFO.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Algunos semáforos permiten asegurar la exclusión mutua pero pueden generar un bloqueo permanente.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "La utilización de paginación multinivel podría implicar que la traducción de una dirección genere muchos accesos a memoria solo si no hay TLB presente en el sistema.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un filesystem UFS, el esquema de seguridad ACL es más granular a la hora de asignar permisos que el esquema de tipo Unix",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En la estrategia de Evasión por denegación de recurso, donde los estados posibles del sistema son Seguro/Inseguro, el mismo nunca podrá quedar en deadlock.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "En una computadora con 2 CPUs, se tiene un planificador a nivel SO de tipo FIFO, mientras que los ULTs planifican SJF sin desalojo. Dada la siguiente traza:\n\n| KLT | Hilo | Llegada | CPU | IO |\n|---|---|---|---|---|\n| KLTA | ULT1 | 0 | 3 | - |\n| KLTA | ULT2 | 0 | 2 | - |\n| KLTB | ULT3 | 2 | 1 | 2 |\n| KLTB | ULT4 | 2 | 2 | - |",
+      "parts": [
+        {"label": "a", "statement": "Grafique el diagrama de gantt para reflejar la ejecución de dichos hilos."},
+        {"label": "b", "statement": "Sin rehacer al gantt, en qué instante cambiaría el diagrama si se aplicara la técnica de jacketing. Justifique."}
+      ],
+      "data": {
+        "cpus": 2,
+        "planificador_SO": "FIFO",
+        "planificador_ULT": "SJF sin desalojo",
+        "hilos": [
+          {"klt": "KLTA", "hilo": "ULT1", "llegada": 0, "cpu": 3, "io": null},
+          {"klt": "KLTA", "hilo": "ULT2", "llegada": 0, "cpu": 2, "io": null},
+          {"klt": "KLTB", "hilo": "ULT3", "llegada": 2, "cpu": 1, "io": 2},
+          {"klt": "KLTB", "hilo": "ULT4", "llegada": 2, "cpu": 2, "io": null}
+        ]
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": "En la fila de ULT3, el valor de IO es 2 y no hay ráfaga de CPU posterior en la tabla; las celdas vacías/guion se transcribieron como '-'."
+    },
+    {
+      "qid": "src-73055decee49fcd82af4c320:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Se desea copiar un archivo de 16 MiB de un FS tipo Ext2 a otro del mismo tipo cuyos inodos cuentan con 10 punteros directos, un indirecto simple y un indirecto doble. Se sabe que los punteros son de 64 bits y el tamaño de bloque es de 1 KiB.",
+      "parts": [
+        {"label": "a", "statement": "¿Es posible copiar el archivo de un FS al otro? En caso afirmativo, indique cuántos bloques serían necesarios escribir para almacenar la copia. De lo contrario, proponga un esquema de punteros para el inodo de forma tal que sea posible copiar dicho archivo."},
+        {"label": "b", "statement": "Si se desea poder acceder desde el FS original a la copia recién creada ¿Qué tipo de link se debería utilizar? ¿Por qué no el otro? Justifique."}
+      ],
+      "data": {
+        "tamano_archivo": "16 MiB",
+        "punteros_directos": 10,
+        "indirecto_simple": 1,
+        "indirecto_doble": 1,
+        "tamano_puntero_bits": 64,
+        "tamano_bloque": "1 KiB"
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

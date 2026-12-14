@@ -1,0 +1,44 @@
+{
+  "exam_id": "src-4d428b8caa49bb6a4f286e18",
+  "source_file": "Final 2025-02-18.pdf",
+  "date": "2025-02-18",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas",
+  "questions": [
+    {"qid": "src-4d428b8caa49bb6a4f286e18:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Al interrumpir un proceso siempre se cambia su estado y se ejecuta otro proceso.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Los estados que involucran a los planificadores de largo plazo sólo cumplen la función de iniciar y finalizar procesos.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Algunos semáforos permiten asegurar la exclusión mutua pero pueden generar un bloqueo permanente.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "El uso de memoria virtual permite que los procesos estén en estado bloqueado por menor cantidad de tiempo.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Los inodos guardan información sobre qué procesos están utilizando el archivo para saber cuándo deben ser borrados.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "En un sistema que utiliza FIFO como planificador de corto plazo y la biblioteca de hilos utiliza SJF sin desalojo ejecutan dos procesos. Dada la siguiente traza de ejecución:\n\n| Procesos | Hilos | Arribo | CPU | E/S | CPU |\n|---|---|---|---|---|---|\n| Proceso 1 | KLT1 | 0 | 2 | 1 | 3 |\n| Proceso 1 | KLT2 | 2 | 3 | 2 | 1 |\n| Proceso 2 | ULT1 | 1 | 3 | 2 | 3 |\n| Proceso 2 | ULT2 | 3 | 2 | 1 | 2 |",
+     "parts": [
+       {"label": "a", "statement": "Responda justificando la respuesta ¿Qué proceso ejecuta a partir del instante 5?\n i) Si ULT1 realizó una llamada al sistema.\n ii) Si ULT1 realizó la E/S a través de la biblioteca y no hay jacketing.\n iii) Si ULT1 realizó la E/S a través de la biblioteca y hay jacketing."},
+       {"label": "b", "statement": "Responda justificando la respuesta. Cuando vuelva a ejecutar el proceso 2 ¿qué hilo continuará ejecutando?\n i) Si ULT1 realizó la E/S a través de la biblioteca.\n ii) Si ULT1 realizó una llamada al sistema."}],
+     "data": {"short_term": "FIFO", "lib_algorithm": "SJF sin desalojo", "threads": [
+       {"process": "Proceso 1", "thread": "KLT1", "arrival": 0, "cpu1": 2, "io": 1, "cpu2": 3},
+       {"process": "Proceso 1", "thread": "KLT2", "arrival": 2, "cpu1": 3, "io": 2, "cpu2": 1},
+       {"process": "Proceso 2", "thread": "ULT1", "arrival": 1, "cpu1": 3, "io": 2, "cpu2": 3},
+       {"process": "Proceso 2", "thread": "ULT2", "arrival": 3, "cpu1": 2, "io": 1, "cpu2": 2}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-4d428b8caa49bb6a4f286e18:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Utilizando un Sistema de Archivos EXT2 se quiere crear un archivo final.doc de 140 KiB. Los inodos poseen 10 punteros directos, y uno de cada tipo de indirección (hasta triple indirecto). Los bloques son de 1 KiB y los punteros de 8 bytes. Responda:",
+     "parts": [
+       {"label": "a", "statement": "¿Cuántos bloques serán ocupados tras la creación del archivo?"},
+       {"label": "b", "statement": "¿Qué necesita agregarse al Sistema de Archivos si en el directorio de final.doc se desea crear un hardlink y un softlink sobre final.doc? Muestre cómo quedaría el directorio, las estructuras y los bloques modificados."}],
+     "data": {"file_KiB": 140, "direct_pointers": 10, "indirections": "simple, doble y triple (uno de cada)", "block_size": "1 KiB", "pointer_bytes": 8},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}

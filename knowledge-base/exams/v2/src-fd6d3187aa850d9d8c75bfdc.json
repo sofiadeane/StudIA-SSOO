@@ -1,0 +1,127 @@
+{
+  "exam_id": "src-fd6d3187aa850d9d8c75bfdc",
+  "source_file": "Final 2019-12-17.pdf",
+  "date": "2019-12-17",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Defina explícitamente como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remante. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:T1",
+      "section": "theory",
+      "number": 1,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Implementar segmentación paginada permite combinar la ventaja de ambos esquemas, eliminando tanto la fragmentación interna como externa.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:T2",
+      "section": "theory",
+      "number": 2,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Si se copian archivos de un fs de tipo unix a otro de tipo FAT, inevitablemente se perderá cierto tipo de meta-información.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:T3",
+      "section": "theory",
+      "number": 3,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Una incorrecta configuración del planificador de largo plazo podría generar thrashing (sobrepaginación)",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:T4",
+      "section": "theory",
+      "number": 4,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "Una transición entre el estado Running y el estado Ready sólo es posible en algoritmos con quantum.",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:T5",
+      "section": "theory",
+      "number": 5,
+      "pages": [1],
+      "type": "true_false",
+      "statement": "En un programa donde existan condiciones de carrera, seguramente se producirán interbloqueos en el corto o largo plazo",
+      "parts": [],
+      "data": {},
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:E1",
+      "section": "exercise",
+      "number": 1,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Un sistema maneja su memoria virtual utilizando paginación por demanda, con direcciones lógicas de 16 bits, y asignando hasta 4 frames por proceso, con sustitución local. El proceso A realiza las siguientes referencias: A000h, 0300h, 3500h, 1000h, 4100h y A001h\n\n| Página | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Frame | 5 | - | - | 9 | 7 | 1 | - | - | - | - |\n\nSabiendo que todas las referencias son válidas y que la primera (A000h) no produce un fallo, indique la traza de ejecución, señalando los fallos de página que ocurren, para los siguientes algoritmos:",
+      "parts": [
+        {"label": "a", "statement": "LRU (sabiendo que los frames se cargaron en orden ascendente)"},
+        {"label": "b", "statement": "Clock (sabiendo que todos los bits de uso están en cero, y el puntero está en el frame 9)"}
+      ],
+      "data": {
+        "direccion_bits": 16,
+        "max_frames_por_proceso": 4,
+        "sustitucion": "local",
+        "referencias": ["A000h", "0300h", "3500h", "1000h", "4100h", "A001h"],
+        "tabla_paginas": {"0": "5", "1": "-", "2": "-", "3": "9", "4": "7", "5": "1", "6": "-", "7": "-", "8": "-", "9": "-"}
+      },
+      "has_figure": false,
+      "figure_note": "",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "qid": "src-fd6d3187aa850d9d8c75bfdc:E2",
+      "section": "exercise",
+      "number": 2,
+      "pages": [1],
+      "type": "exercise",
+      "statement": "Scaloni está pensando en el próximo partido. Para ello pone un equipo con 4 defensores, 3 volantes y 3 delanteros. La mayoría de las veces no lo atacan, el 80% de las veces la pelota circula y casi siempre la pelota entra al arco contrario, pero por si acaso, la AFA contrató a Peter para simular, utilizando el algoritmo que corresponda. Si los procesos se encuentran donde muestra la flecha, ¿está el equipo en estado seguro?\n\n| Defender() | PasarLaPelota() | PegarleAlArco() |\n|---|---|---|\n| Defender() {<br>  Asignar(defensor, 2);<br>  =><br>  if(nos_estan_atacando) {<br>    Asignar(defensor, 2);<br>    Asignar(volante, 2);<br>  }<br>} | PasarLaPelota() {<br>  Asignar(volante, 2);<br>  =><br>  if(la_pelota_no_circula) {<br>    Asignar(volante, 1);<br>    Asignar(delantero, 1);<br>  }<br>} | PegarleAlArco() {<br>  Asignar(delantero, 2);<br>  =><br>  if(la_pelota_no_entra) {<br>    Asignar(defensor, 2);<br>    Asignar(volante, 2);<br>  }<br>} |\n\nNota: \"Asignar\" es una función bloqueante, que asigna la cantidad de recursos indicada, hasta finalizar el proceso.",
+      "parts": [],
+      "data": {
+        "recursos_totales": {"defensor": 4, "volante": 3, "delantero": 3},
+        "estado_actual_flecha": "cada proceso ya ejecutó su primer Asignar (marcado con =>): Defender 2 defensores, PasarLaPelota 2 volantes, PegarleAlArco 2 delanteros",
+        "solicitudes_futuras": {
+          "Defender": {"defensor": 2, "volante": 2},
+          "PasarLaPelota": {"volante": 1, "delantero": 1},
+          "PegarleAlArco": {"defensor": 2, "volante": 2}
+        },
+        "nota_enunciado": "80% la pelota circula, casi siempre entra al arco, la mayoría de las veces no lo atacan"
+      },
+      "has_figure": true,
+      "figure_note": "Tabla de tres columnas con pseudocódigo de Defender, PasarLaPelota y PegarleAlArco; el '=>' marca el punto de ejecución actual de cada proceso (la 'flecha' del enunciado).",
+      "confidence": "high",
+      "notes": "El campo data.estado_actual_flecha es una lectura del enunciado, no una solución."
+    }
+  ]
+}

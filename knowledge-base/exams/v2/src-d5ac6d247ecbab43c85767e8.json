@@ -1,0 +1,40 @@
+{
+  "exam_id": "src-d5ac6d247ecbab43c85767e8",
+  "source_file": "Final 2017-19-12.pdf",
+  "date": "2017-12-19",
+  "date_status": "confirmed_in_document",
+  "date_note": "El nombre del archivo usa formato AAAA-DD-MM (19-12); el PDF imprime 19/12/2017.",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-d5ac6d247ecbab43c85767e8:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Algunos algoritmos de planificación de disco no pueden ser implementados exactamente igual a su definición", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Un recurso que no puede ser modificado, no puede ser la causa de un deadlock.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En un sistema con planificación Round Robin, podría ocurrir inanición entre muchos procesos que compartan el mismo semáforo, aún cuando los mismos usen el semáforo correctamente.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "El sistema de particionamiento de memoria Buddy System solo sufre de fragmentación externa.", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "La compactación es una estrategia útil en todos los tipos de asignación de bloques de datos de un archivo", "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Luego de un más profundo análisis, Peter pensó que sería mejor minar distintos tipos de criptomonedas. Para esto decidió ir un paso más adelante y tunear el planificador de su biblioteca de hilos. Inspirado en un nuevo lenguaje de programación que encontró, realizó un cambio en su biblioteca de forma tal que su planificador (que utiliza SJF con desalojo) se ejecute cuando finaliza una syscall o cuando no hay ULTs ejecutando.\n\n| P1 - ULT1 (t=0) | P1 - ULT2 (t=1) | P1 - ULT3 (t=3) |\n|---|---|---|\n| wait(a);<br>minar_bitcoins();<br>wait(b);<br>signal(a);<br>minar_ethernum();<br>minar_zcash();<br>signal(b); | wait(a);<br>wait(b);<br>minar_ethernum();<br>signal(b); | wait(a);<br>minar_litecoins();<br>signal(a); |\n\nLas operaciones de wait/signal toman 2 instantes de tiempo, mientras que minar las criptomonedas toma 3 instantes de tiempo. Los semáforos se inicializan de la siguiente manera: a=1, b=1. Nota: las colas de los semáforos utilizan FIFO, y los mismos sólo bloquean al ULT que realizó la llamada.",
+     "parts": [
+       {"label": "a", "statement": "Realizar diagrama de gantt e indicar claramente en qué instantes de tiempo intervino el planificador de la biblioteca de hilos."},
+       {"label": "b", "statement": "Hay deadlock? En caso afirmativo, cómo se podría haber evitado? De lo contrario indique el estado de los hilos."}
+     ],
+     "data": {"planificador_ult": "SJF con desalojo; se ejecuta cuando finaliza una syscall o cuando no hay ULTs ejecutando", "wait_signal_ut": 2, "minar_ut": 3, "semaforos": {"a": 1, "b": 1}, "colas_semaforos": "FIFO",
+       "ults": {"ULT1": {"inicio": 0, "codigo": ["wait(a)", "minar_bitcoins()", "wait(b)", "signal(a)", "minar_ethernum()", "minar_zcash()", "signal(b)"]},
+                "ULT2": {"inicio": 1, "codigo": ["wait(a)", "wait(b)", "minar_ethernum()", "signal(b)"]},
+                "ULT3": {"inicio": 3, "codigo": ["wait(a)", "minar_litecoins()", "signal(a)"]}}},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-d5ac6d247ecbab43c85767e8:E2", "section": "exercise", "number": 2, "pages": [1], "type": "code",
+     "statement": "Un Sistema Operativo utiliza un Filesystem de tipo UNIX, con bloques de 4 KB, inodos de 8 punteros directos y una indirección simple, y además punteros de 64 bits. Por otro lado, utiliza frames de 4 KB los cuales asigna localmente, y paginación por demanda. En un instante determinado, se corre desde el inicio, un único proceso con el siguiente pseudocódigo:\n\n```\n#include \"funciones_que_faltan.h\"\nmain() {\n  arch = abrir_archivo(file.dat);\n  if(CONDICION) {\n    contenido = leer_completo(arch);\n  } else {\n    contenido = mapear_en_mem(arch);\n  }\n  usar(contenido);\n}\n```\n\nSabiendo que file.dat tiene un tamaño de 15 KB y que el Sistema asigna hasta 10 frames por proceso, utilizando el algoritmo LRU, indique para cada sentencia de código el contenido de los frames, la cantidad de bloques leídos y escritos en disco y cuando ocurren estas operaciones si:\n\nNota: en este caso, los diferentes elementos de la imagen del proceso ocupan una página cada uno. No considere estructuras del Sistema Operativo.",
+     "parts": [
+       {"label": "a", "statement": "CONDICION es igual a TRUE"},
+       {"label": "b", "statement": "CONDICION es igual a FALSE"}
+     ],
+     "data": {"bloque_fs": "4 KB", "inodo": "8 punteros directos + 1 indireccion simple", "puntero_bits": 64, "frame": "4 KB", "max_frames_por_proceso": 10, "reemplazo": "LRU local", "paginacion": "por demanda", "file.dat": "15 KB"},
+     "has_figure": true, "figure_note": "Pseudocódigo C con main(), abrir_archivo, if(CONDICION) leer_completo / else mapear_en_mem, usar(contenido); transcripto en el enunciado.", "confidence": "high", "notes": "Los incisos a) y b) aparecen en el PDF después del párrafo 'Sabiendo que...' ('...si:'), a la derecha del código."}
+  ]
+}

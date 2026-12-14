@@ -1,0 +1,49 @@
+{
+  "exam_id": "src-32a502714b05dcd8a48efbe7",
+  "source_file": "Final 2025-02-11.pdf",
+  "date": "2025-02-11",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas",
+  "questions": [
+    {"qid": "src-32a502714b05dcd8a48efbe7:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "Un Proceso solamente puede ejecutar en modo kernel cuando ejecuta una syscall.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "El algoritmo de planificación HRRN resuelve el problema de starvation.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "Un symbolic link ocupa siempre más espacio en disco que un hard link al mismo archivo.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "El principio de localidad es indispensable para el funcionamiento óptimo de un esquema con memoria virtual.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Ciertas implementaciones de Hilos permiten tener algoritmos de planificación no soportados por el SO.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "Un sistema operativo con un planificador a corto plazo implementa el algoritmo Round Robin (Q=2) para dos procesos. Uno de los procesos utiliza una biblioteca de hilos de usuario que emplea un algoritmo SJF con desalojo y sus operaciones de E/S son gestionadas por la biblioteca.\nEn el instante 0 llega ULTB1, en el instante 1 llegan ULTB2 y KLTA2, y en el instante 4 llega KLTA1.\n\n| Procesos | Hilos | CPU | I/O | CPU |\n|---|---|---|---|---|\n| A | KLTA1 | 1 | 1 | 2 |\n| A | KLTA2 | 3 | 1 | 1 |\n| B | ULTB1 | 3 | 1 | 1 |\n| B | ULTB2 | 1 | 2 | 2 |",
+     "parts": [
+       {"label": "a", "statement": "Realice el diagrama de GANTT según la traza de ejecución que muestra la tabla."},
+       {"label": "b", "statement": "¿En qué instante cambiaría el GANTT si la biblioteca de hilos utilizara la técnica Jacketing?"}],
+     "data": {"quantum_RR": 2, "lib_algorithm": "SJF con desalojo", "arrivals": {"ULTB1": 0, "ULTB2": 1, "KLTA2": 1, "KLTA1": 4}, "threads": [
+       {"process": "A", "thread": "KLTA1", "cpu1": 1, "io": 1, "cpu2": 2},
+       {"process": "A", "thread": "KLTA2", "cpu1": 3, "io": 1, "cpu2": 1},
+       {"process": "B", "thread": "ULTB1", "cpu1": 3, "io": 1, "cpu2": 1},
+       {"process": "B", "thread": "ULTB2", "cpu1": 1, "io": 2, "cpu2": 2}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-32a502714b05dcd8a48efbe7:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "En un sistema con direccionamiento lógico de 32 bits y memoria física de 32 MiB (dividida en 8192 frames), se utiliza un sistema operativo que implementa paginación bajo demanda. En este sistema, la política de asignación de frames es fija, asignando 3 frames por proceso y utilizando una estrategia de sustitución local. Actualmente, se está ejecutando un proceso con la siguiente asignación de frames:\n\n| Marco | Página | Uso | Modificado | Inst. carga | Inst. última ref |\n|---|---|---|---|---|---|\n| 2 | 10 | 1 | 1 | 29 | 29 |\n| 6 | -> 17 | 0 | 0 | 11 | 11 |\n| 8 | 19 | 1 | 0 | 12 | 12 |\n\nA continuación, se detallan las próximas referencias a memoria que el proceso realizará: 8100 (Escritura) – 9000 (Lectura) – 40990(Escritura) – 3500(Lectura)\nSe pide actualizar el estado de los frames luego de cada referencia, indicando los page faults producidos y las páginas que fueron escritas a disco para los siguientes algoritmos:\na) LRU\nb) Clock modificado\nNotas: \"inst. carga\" e \"inst. última ref\" son contadores incrementales, a mayor valor, más reciente.",
+     "parts": [
+       {"label": "a", "statement": "LRU"},
+       {"label": "b", "statement": "Clock modificado"}],
+     "data": {"logical_address_bits": 32, "physical_memory": "32 MiB", "frames_total": 8192, "frames_per_process": 3, "replacement_scope": "local", "frame_table": [
+       {"frame": 2, "page": 10, "use": 1, "modified": 1, "load_inst": 29, "last_ref_inst": 29},
+       {"frame": 6, "page": 17, "use": 0, "modified": 0, "load_inst": 11, "last_ref_inst": 11, "pointer_marker": "-> en la celda de página"},
+       {"frame": 8, "page": 19, "use": 1, "modified": 0, "load_inst": 12, "last_ref_inst": 12}],
+       "references": [{"address": 8100, "op": "W"}, {"address": 9000, "op": "R"}, {"address": 40990, "op": "W"}, {"address": 3500, "op": "R"}]},
+     "has_figure": false, "figure_note": "", "confidence": "medium",
+     "notes": "La celda de página del marco 6 se lee como '-> 17' (la flecha probablemente indica el puntero del Clock); transcripta tal cual. Los números de página 10/17/19 se ven claros."}
+  ]
+}

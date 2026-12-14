@@ -1,0 +1,43 @@
+{
+  "exam_id": "src-1f95ecaec8bcd0f2cb66df75",
+  "source_file": "Final 2023-02-28.pdf",
+  "date": "2023-02-28",
+  "date_status": "confirmed_in_document",
+  "date_note": "",
+  "duration_minutes": 90,
+  "instructions": "A) Teoría: Explícitamente defina como VERDADERA o FALSA cada una de estas afirmaciones justificando brevemente. B) Práctica: Resuelva los ejercicios justificando las respuestas. El tiempo de duración del examen final será de 90' a contar desde el momento de comienzo del mismo. Si el alumno por algún motivo comenzará más tarde sólo podrá utilizar el tiempo remanente. Utilice hojas separadas para la teoría / ejercicios.",
+  "questions": [
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:T1", "section": "theory", "number": 1, "pages": [1], "type": "true_false",
+     "statement": "En un sistema en el cual los procesos deben solicitar todos los recursos que van a utilizar al iniciarse, nunca ocurrirá un interbloqueo entre los mismos.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:T2", "section": "theory", "number": 2, "pages": [1], "type": "true_false",
+     "statement": "Todos los algoritmos de planificación tipo Feedback (colas multinivel retroalimentadas) que implementan prioridades entre colas pueden generar Inanición.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:T3", "section": "theory", "number": 3, "pages": [1], "type": "true_false",
+     "statement": "En una aplicación tipo servidor que utiliza una biblioteca externa con posibles memory leaks lo ideal es crear un hilo por cada solicitud para mitigar el impacto de dicha situación.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:T4", "section": "theory", "number": 4, "pages": [1], "type": "true_false",
+     "statement": "En un sistema que utiliza EXT, es posible que un acceso directo a un byte requiera de 4 accesos a bloques diferentes.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:T5", "section": "theory", "number": 5, "pages": [1], "type": "true_false",
+     "statement": "Utilizar paginación multinivel en un sistema con memoria virtual permite que el tamaño ocupado por tablas de páginas en memoria RAM sea en general menor comparado con utilizar paginación tradicional.",
+     "parts": [], "data": {}, "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:E1", "section": "exercise", "number": 1, "pages": [1], "type": "exercise",
+     "statement": "En un Sistema Operativo que planifica utilizando el algoritmo SJF (sin desalojo) corren dos procesos P1 y P2 que necesitan acceder a un conjunto de archivos en común mediante lock de escritura (exclusivo) y no los cierran durante su ejecución. Estos archivos no están inicialmente abiertos por ningún proceso y cada acceso a ellos consume 1ut más 1ut extra si nunca fue abierto aún. Se sabe que el dispositivo de E/S no permite accesos en paralelo y ambos procesos se encuentran en la cola de listos en el instante 0.\n\n| | | CPU | E/S | CPU | E/S | CPU |\n|---|---|---|---|---|---|---|\n| P1 | KLT 1 | 1 | arch1 | 1 | arch2 | 1 |\n| | KLT 2 | 3 | arch2 | 2 | arch1 | 1 |\n| P2 | KLT 3 | 2 | arch2 | 2 | arch1 | 1 |",
+     "parts": [
+       {"label": "a", "statement": "Realice el diagrama de gantt e Indique los tiempos de finalización de cada hilo y/o todo problema que ocurra."},
+       {"label": "b", "statement": "¿En qué instante cambiaría el diagrama si los archivos fueran abiertos mediante lock de lectura (compartido)?"}
+     ],
+     "data": {"planificador": "SJF sin desalojo", "lock": "escritura (exclusivo), no se cierran", "costo_acceso_ut": 1, "costo_extra_primera_apertura_ut": 1, "es_paralelo": false, "llegada_todos": 0,
+              "hilos": [{"proceso": "P1", "klt": "KLT 1", "rafagas": [{"cpu": 1}, {"es": "arch1"}, {"cpu": 1}, {"es": "arch2"}, {"cpu": 1}]}, {"proceso": "P1", "klt": "KLT 2", "rafagas": [{"cpu": 3}, {"es": "arch2"}, {"cpu": 2}, {"es": "arch1"}, {"cpu": 1}]}, {"proceso": "P2", "klt": "KLT 3", "rafagas": [{"cpu": 2}, {"es": "arch2"}, {"cpu": 2}, {"es": "arch1"}, {"cpu": 1}]}]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": "La página 2 del PDF contiene la resolución; no se transcribe. La fila de KLT 2 no tiene rótulo de proceso en el PDF (pertenece a P1, celda combinada)."},
+    {"qid": "src-1f95ecaec8bcd0f2cb66df75:E2", "section": "exercise", "number": 2, "pages": [1], "type": "exercise",
+     "statement": "Un sistema maneja memoria virtual utilizando paginación bajo demanda, con direcciones lógicas de 16 bits, asignando hasta 4 frames por proceso, con sustitución local y algoritmo de reemplazo LRU. La tabla de páginas del proceso A es la siguiente:\n\n| Página | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Frame | 5 | - | - | 9 | 7 | 1 | - | - | - | - |\n| Últ. ref | 200 | - | - | 400 | 300 | 100 | - | - | - | - |",
+     "parts": [
+       {"label": "a", "statement": "Indique la traza de ejecución, señalando los fallos de página que ocurren si el proceso A realiza las siguientes referencias: A000h, 0300h, 3500h, 1000h, 4100h y A001h\nSe sabe que todas las referencias son válidas y la primera (A000h) no produce PF. Además, los frames se cargaron en orden ascendente."},
+       {"label": "b", "statement": "En qué referencia cambiaría la traza de ejecución si se utilizara FIFO como algoritmo de reemplazo? Justifique sin volver a realizar el ejercicio."}
+     ],
+     "data": {"bits_direccion": 16, "frames_por_proceso": 4, "sustitucion": "local", "algoritmo": "LRU", "tabla_paginas_A": {"0": {"frame": 5, "ult_ref": 200}, "3": {"frame": 9, "ult_ref": 400}, "4": {"frame": 7, "ult_ref": 300}, "5": {"frame": 1, "ult_ref": 100}}, "referencias_hex": ["A000h", "0300h", "3500h", "1000h", "4100h", "A001h"]},
+     "has_figure": false, "figure_note": "", "confidence": "high", "notes": ""}
+  ]
+}
